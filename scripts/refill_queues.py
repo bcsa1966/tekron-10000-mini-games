@@ -25,7 +25,7 @@ _QUEUE_ROOT = ROOT / ("site" if (ROOT / "site").exists() else "")
 QUEUE_DIR = pathlib.Path(os.getenv("QUEUE_DIR", str(_QUEUE_ROOT / "queue")))
 IMAGE_DIR = QUEUE_DIR / "images"
 CATALOG = _QUEUE_ROOT / "gaming" / "catalog.json"
-SITE = os.getenv("SITE_URL", "https://bcsa1966.github.io/tekron-remote-worker").rstrip("/")
+SITE = os.getenv("SITE_URL", "https://bcsa1966.github.io/tekron-10000-mini-games").rstrip("/")
 TARGET = int(os.getenv("QUEUE_TARGET", "14"))
 
 # Payhip products (verified links from the deploy manifest).

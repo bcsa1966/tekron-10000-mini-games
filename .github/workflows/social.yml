@@ -103,7 +103,7 @@ jobs:
         run: |
           git config user.name "tekron-social-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add site/queue queue
+          git add queue || true
           git commit -m "chore: ${{ matrix.platform }} queue update $(date -u +%F-%H%M)" || echo "no changes"
           git pull --rebase || true
           git push || echo "nothing to push"
