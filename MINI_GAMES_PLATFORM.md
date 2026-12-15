@@ -86,8 +86,11 @@ Requires: Settings → Pages → Source = **GitHub Actions**. No secrets needed.
 
 `git init` + first commit done locally in `WEBSITE\` (branch `main`, local
 identity `tekron-agent <agent@tekron.local>`). Codes/secrets excluded via
-`.gitignore` + verified absent from the tree. **NOT pushed** (no network
-publishing without you). Note: the name you originally gave —
+`.gitignore` + verified absent from the tree. Remote `origin` added pointing
+at the URL above (2026-12-14), but **NOT pushed yet** — the GitHub repo does
+not exist yet (404) and push requires owner browser sign-in (Git Credential
+Manager timed out waiting; no `gh` CLI / stored credential on this PC).
+Note: the name you originally gave —
 `forbcsa1966/tekron-10000-mini-games.on` — returns 404; the account here is
 `bcsa1966`, and the repo exists only after your step 1 below.
 
