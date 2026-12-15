@@ -82,7 +82,7 @@ Requires: Settings → Pages → Source = **GitHub Actions**. No secrets needed.
 3. Keep both `catalog.json` copies in sync (WEBSITE + TEKRON_GAMING).
 4. No fabricated sales/revenue — log real orders in `analytics/revenue-log.csv`.
 
-## Repository: `bcsa1966/tekron-10000-mini-games` - PUSHED 2026-12-14
+## Repository: `bcsa1966/tekron-10000-mini-games` - LIVE (GitHub Pages) 2026-12-15
 
 `git init` + commits done locally in `WEBSITE\` (branch `main`, local
 identity `tekron-agent <agent@tekron.local>`). Codes/secrets excluded via
@@ -94,23 +94,27 @@ Initial commit (remote README init) -> `c9a6f9a8` Tekron site + 10,000
 games -> `8a641122` docs. Tracked files: 10,126; secrets tracked: 0
 (`git ls-files` secret scan NONE). No force-push used.
 Note: the name originally given, `forbcsa1966/tekron-10000-mini-games.on`,
-returns 404; the account here is `bcsa1966`. The repo is currently
-**Private** (owner-created with README init, so unauthenticated API
-returns 404). GitHub Pages on the free plan requires the repo **Public**.
+returns 404; the account here is `bcsa1966`. The repo was made **Public**
+by the owner on 2026-12-15, Pages enabled via API (build_type=workflow,
+Source=GitHub Actions), and the deploy run
+https://github.com/bcsa1966/tekron-10000-mini-games/actions/runs/49452563327
+completed **success** (Checkout/Configure Pages/Upload/Deploy all green).
+Live verification 2026-12-15: hub `/` 200, `gaming/catalog.json` 200
+(16 items, `tekron-10000-games` bundle, $9.99 + placeholder URL still
+flagged), `games/index.html` 200 (1,154,128 B, '10,000 Mini-Games'),
+sample game `00001-quick-tap-i-gold/` 200 with paywall gate present.
 
 ### Exact owner steps remaining (in order)
 
-1. **MAKE THE REPO PUBLIC:** repo Settings -> General -> Danger Zone ->
-   Change visibility -> Public. (Required for free GitHub Pages; a
-   private repo will not publish on the free plan.)
-2. **Enable Pages:** Settings -> Pages -> Source = **GitHub Actions**
-   (the automated `deploy-pages.yml` handles the rest; the push to main
-   may auto-trigger it, or use Actions -> 'Deploy Website to GitHub
-   Pages' -> Run workflow). Expected URL:
-   https://bcsa1966.github.io/tekron-10000-mini-games/
-3. **Verify live:** open the Pages URL -> `gaming\` catalog shows the
-   10,000 bundle, `games\` plays, paywall accepts a real issued code.
-   Report the result so the deployment status can be confirmed.
+1. ~~MAKE THE REPO PUBLIC~~ DONE 2026-12-15 (Settings -> General ->
+   Danger Zone -> Change visibility -> Public).
+2. ~~Enable Pages + deploy~~ DONE 2026-12-15: Pages enabled via API
+   (build_type=workflow), workflow run 49452563327 success.
+   LIVE URL: https://bcsa1966.github.io/tekron-10000-mini-games/
+3. **Verify live (owner):** open the Pages URL -> `gaming\` catalog
+   shows the 10,000 bundle, `games\` plays a game, paywall accepts a
+   real issued code (agent verified HTTP 200s + paywall markup late
+   2026-12-15; interactive play-through is yours to confirm).
 4. **Payhip product (owner approval required):** NO existing mini-games
    listing exists to update (11 LIVE products in
    `TEKRON_GAMING\products\PRODUCT_CATALOG.csv`; the only bundle is the
