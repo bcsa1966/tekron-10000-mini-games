@@ -132,3 +132,46 @@ The previous 1,000-game deploy is preserved at
 `C:\Users\sprub\tekron-backups\games_1000_deployed_2026-12-14\`.
 Swap `WEBSITE\games` back with it, revert the catalog item id to
 `tekron-1000-games`, commit, push.
+
+### Social rollout 2026-12-15 (Tekron 10,000 Mini-Games)
+
+Posted/seeded via the signed-in Edge session (UI automation, owner
+approved free global rollout). Queue entries `*-minigames-001` sit at
+the FRONT of all 7 `queue/*-queue.json` files; promo assets in
+`queue/images/tekron-minigames-promo.png` (+ `queue/videos/` MP4 is
+local-only, gitignored - CI re-renders it).
+
+- **Facebook POSTED** (AB Johnson personal profile, privacy left at
+  default 'Your friends' - NOT changed to Public) - headline + Payhip
+  link verified in feed. Queue marked sent, commit `584bf451`.
+- **YouTube POSTED** - Public Short https://youtube.com/shorts/457gjS_7d6s
+  ('Video published', checks clean, processing finished, live 200).
+  Queue marked sent, commit `33e74066`.
+- **LinkedIn POSTED** (Bryan Spruce profile) - verified on
+  /in/me/recent-activity/all/. Queue marked sent, commit `7d7607c2`.
+- **Pinterest POSTED** - Pin Builder publish, title + destination link
+  https://payhip.com/b/41k03 + 379-char description verified in
+  builder; Pin sighted on profile https://www.pinterest.com/sprubry/
+  (Created grid, board 'Ana Breeze Performance'). Queue marked sent,
+  commit `519ee926`.
+- **Instagram PENDING owner sign-in** - tab left open on the Meta
+  password form for 'bryancspruce' (saved-profile Continue still asks
+  for the password; agent never enters credentials). After owner
+  signs in: upload `queue/images/tekron-minigames-promo.png` (or the
+  MP4) with the instagram-minigames-001 caption, Share, verify on
+  profile grid, then mark that queue entry sent.
+- **X PENDING owner sign-in** - signed out ('Sign in / Already have an
+  account?'). After owner signs in: post the x-minigames-001 text
+  (contains the Payhip link), verify on profile, mark sent.
+- **TikTok PENDING owner sign-in** - signed out at browser level
+  (upload page open for owner once signed in). Manual-only platform
+  (API needs an audited app). Upload local
+  `queue/videos/youtube-minigames-001.mp4` with the tiktok-minigames-001
+  caption (150 chars, has the Payhip link + 'Link in bio' note).
+- **Durable 24/7 automation (owner-assisted):** create API tokens in
+  each dev console and add GitHub repo Settings -> Secrets -> Actions
+  values per `SOCIAL_SETUP.md` (META_PAGE_ID/TOKEN, IG_USER_ID,
+  PINTEREST_*, X_ACCESS_TOKEN, LINKEDIN_*, YT_*). Owner pastes values
+  into GitHub himself - never in chat. Then dispatch `social.yml` per
+  platform and confirm POSTED (not SKIP). TikTok stays manual.
+
