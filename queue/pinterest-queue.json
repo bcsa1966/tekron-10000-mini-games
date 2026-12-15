@@ -16,13 +16,16 @@
     },
     {
       "id": "pinterest-anasha-anasha-breenas-high-top-sneakers-men",
-      "sent": false,
+      "sent": true,
       "topic": "anasha-sneakers",
       "title": "Anasha Breenas High-Top Sneakers — Men $169.99",
       "description": "White canvas high-top with black toe and heel panels, gold accents and the gold crown mark. Cushioned memory-foam insole. Made to order. US sizes. $169.99 — shop: https://5dhudk-xg.myshopify.com/products/anasha-breenas-high-top-sneakers-men #AnashaBreenas #Sneakers #StreetStyle",
       "link": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-high-top-sneakers-men",
       "image_file": "anasha-anasha-breenas-high-top-sneakers-men.png",
-      "image_url": "https://bcsa1966.github.io/tekron-10000-mini-games/queue/images/anasha-anasha-breenas-high-top-sneakers-men.png"
+      "image_url": "https://bcsa1966.github.io/tekron-10000-mini-games/queue/images/anasha-anasha-breenas-high-top-sneakers-men.png",
+      "sent_at_utc": "2026-12-15",
+      "remote_id": "https://www.pinterest.com/sprubry/ (Pin: Anasha Breenas High-Top Sneakers - Men 169.99, board Ana Breeze Performance)",
+      "post_result": "POSTED via Pinterest Pin Builder UI automation (verified $ price in title, product link + 320-char desc verified in builder, Publish), VERIFIED sighted on profile sprubry Created grid"
     },
     {
       "id": "pinterest-anasha-anasha-breenas-high-top-sneakers-women",
