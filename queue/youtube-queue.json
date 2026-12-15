@@ -17,8 +17,11 @@
       "category_id": "22",
       "privacy": "public",
       "image_file": "tekron-minigames-promo.png",
-      "sent": false,
-      "video_file": "youtube-minigames-001.mp4"
+      "sent": true,
+      "video_file": "youtube-minigames-001.mp4",
+      "sent_at_utc": "2026-12-15",
+      "remote_id": "https://youtube.com/shorts/457gjS_7d6s",
+      "post_result": "POSTED via YouTube Studio UI upload (Public Short, checks clean, processing finished)"
     },
     {
       "id": "youtube-0001",
