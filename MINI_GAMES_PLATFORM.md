@@ -82,36 +82,51 @@ Requires: Settings → Pages → Source = **GitHub Actions**. No secrets needed.
 3. Keep both `catalog.json` copies in sync (WEBSITE + TEKRON_GAMING).
 4. No fabricated sales/revenue — log real orders in `analytics/revenue-log.csv`.
 
-## Repository: `bcsa1966/tekron-10000-mini-games` — prepared 2026-12-14
+## Repository: `bcsa1966/tekron-10000-mini-games` - PUSHED 2026-12-14
 
-`git init` + first commit done locally in `WEBSITE\` (branch `main`, local
+`git init` + commits done locally in `WEBSITE\` (branch `main`, local
 identity `tekron-agent <agent@tekron.local>`). Codes/secrets excluded via
-`.gitignore` + verified absent from the tree. Remote `origin` added pointing
-at the URL above (2026-12-14), but **NOT pushed yet** — the GitHub repo does
-not exist yet (404) and push requires owner browser sign-in (Git Credential
-Manager timed out waiting; no `gh` CLI / stored credential on this PC).
-Note: the name you originally gave —
-`forbcsa1966/tekron-10000-mini-games.on` — returns 404; the account here is
-`bcsa1966`, and the repo exists only after your step 1 below.
+`.gitignore` + verified absent from the tree. Remote `origin`:
+https://github.com/bcsa1966/tekron-10000-mini-games.git
+**PUSH SUCCEEDED 2026-12-14:** `aa46525e..8a641122 main -> main`, exit 0,
+upstream tracking set, `main...origin/main` synced. History: `aa46525e`
+Initial commit (remote README init) -> `c9a6f9a8` Tekron site + 10,000
+games -> `8a641122` docs. Tracked files: 10,126; secrets tracked: 0
+(`git ls-files` secret scan NONE). No force-push used.
+Note: the name originally given, `forbcsa1966/tekron-10000-mini-games.on`,
+returns 404; the account here is `bcsa1966`. The repo is currently
+**Private** (owner-created with README init, so unauthenticated API
+returns 404). GitHub Pages on the free plan requires the repo **Public**.
 
 ### Exact owner steps remaining (in order)
 
-1. **Create the repo:** github.com → New repository → owner `bcsa1966`,
-   name `tekron-10000-mini-games`, **Public**, do NOT add a README/.gitignore
-   (keep the first push fast and conflict-free).
-2. **Push (PowerShell, one line):**
-   `cd C:\Users\sprub\WEBSITE; git remote add origin https://github.com/bcsa1966/tekron-10000-mini-games.git; git push -u origin main`
-3. **Enable Pages:** repo Settings → Pages → Source = **GitHub Actions**
-   (the automated `deploy-pages.yml` handles the rest; ~1–2 min/provisioned).
-4. **Payhip product:** create the bundle product; paste its URL into both
-   `catalog.json` files (`url` field of `tekron-10000-games`) and set the
-   real price (delete the `price_status` / `product_url_status` placeholder
-   fields), then commit + push.
+1. **MAKE THE REPO PUBLIC:** repo Settings -> General -> Danger Zone ->
+   Change visibility -> Public. (Required for free GitHub Pages; a
+   private repo will not publish on the free plan.)
+2. **Enable Pages:** Settings -> Pages -> Source = **GitHub Actions**
+   (the automated `deploy-pages.yml` handles the rest; the push to main
+   may auto-trigger it, or use Actions -> 'Deploy Website to GitHub
+   Pages' -> Run workflow). Expected URL:
+   https://bcsa1966.github.io/tekron-10000-mini-games/
+3. **Verify live:** open the Pages URL -> `gaming\` catalog shows the
+   10,000 bundle, `games\` plays, paywall accepts a real issued code.
+   Report the result so the deployment status can be confirmed.
+4. **Payhip product (owner approval required):** NO existing mini-games
+   listing exists to update (11 LIVE products in
+   `TEKRON_GAMING\products\PRODUCT_CATALOG.csv`; the only bundle is the
+   '20-in-1 Micro-Apps Bundle' $29 `ukIpB`, not games). Package ready:
+   `C:\Users\sprub\tekron-backups\payhip-tekron-10000-mini-games.zip`
+   (10,003 entries incl. README-PLAY-FIRST.txt, 29.77 MiB, access codes
+   EXCLUDED, verified NONE). Create a NEW digital product uploading
+   that ZIP, set the real price (replace the $9.99 placeholder), get
+   the actual `https://payhip.com/b/<code>` URL, then paste it into
+   both `catalog.json` files (`url` of `tekron-10000-games`), delete
+   the `price_status` / `product_url_status` placeholder fields,
+   commit + push. Agent has NOT published anything or changed price.
 5. **Optional social:** add the META/X/LinkedIn/etc. secrets from
-   `SOCIAL_SETUP.md` under Settings → Secrets and variables → Actions so the
-   Social agent can post; until then it cleanly skips (no failures).
-6. **Verify live:** open the Pages URL → `gaming\` catalog shows the 10,000
-   bundle, `games\` plays, paywall accepts a real issued code.
+   `SOCIAL_SETUP.md` under Settings -> Secrets and variables -> Actions
+   so the Social agent can post; until then it cleanly skips.
+
 
 ### Rollback (if ever needed)
 
