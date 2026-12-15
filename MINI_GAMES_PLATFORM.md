@@ -99,6 +99,11 @@ by the owner on 2026-12-15, Pages enabled via API (build_type=workflow,
 Source=GitHub Actions), and the deploy run
 https://github.com/bcsa1966/tekron-10000-mini-games/actions/runs/49452563327
 completed **success** (Checkout/Configure Pages/Upload/Deploy all green).
+Fleet verified green 2026-12-15 (run ids): daily-research 49453256764,
+refill 49453595812, social (secret-less SKIP) 49453653873, pages-c1c93c8
+49453536662. Fleet fix `c1c93c8f`: workflows add root-level `queue/` only
+(there is no `site/` dir in this repo; old line failed the commit step),
+and refill SITE default now points at this repo's Pages URL.
 Live verification 2026-12-15: hub `/` 200, `gaming/catalog.json` 200
 (16 items, `tekron-10000-games` bundle, $9.99 + placeholder URL still
 flagged), `games/index.html` 200 (1,154,128 B, '10,000 Mini-Games'),
@@ -115,7 +120,9 @@ sample game `00001-quick-tap-i-gold/` 200 with paywall gate present.
    shows the 10,000 bundle, `games\` plays a game, paywall accepts a
    real issued code (agent verified HTTP 200s + paywall markup late
    2026-12-15; interactive play-through is yours to confirm).
-4. **Payhip product (owner approval required):** NO existing mini-games
+4. **Payhip product (owner upload required - no API exists for product
+   creation; see `tekron-backups\PAYHIP_LISTING_TEK.txt` for the exact
+   copy-paste listing text):** NO existing mini-games
    listing exists to update (11 LIVE products in
    `TEKRON_GAMING\products\PRODUCT_CATALOG.csv`; the only bundle is the
    '20-in-1 Micro-Apps Bundle' $29 `ukIpB`, not games). Package ready:
