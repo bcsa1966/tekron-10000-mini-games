@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANASHA BREENAS™ — Original Luxury Fashion</title>
+  <meta name="description" content="ANASHA BREENAS™ — original luxury fashion. Private, Signature, and Architect collections. Join the waitlist." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="#top">ANASHA <span>BREENAS</span></a>
+      <nav>
+        <a href="#private">Private</a>
+        <a href="#signature">Signature</a>
+        <a href="#architect">Architect</a>
+        <a class="cta" href="#waitlist">Join Waitlist</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">ORIGINAL LUXURY · MADE TO ORDER</p>
+      <h1>Obsidian.<br /><span>Gold. Intention.</span></h1>
+      <p class="lead">ANASHA BREENAS™ is an original fashion house built on structured silhouettes, rare materials, and restraint. Every piece is a concept awaiting production — join the waitlist to reserve first access.</p>
+      <a class="btn" href="#waitlist">Request First Access</a>
+      <p class="note">Pre-launch lookbook. No inventory is for sale yet. No copyrighted third-party designs are used.</p>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section id="private" class="collection">
+      <div class="col-head"><h2>Collection A — Private</h2><p>$390 – $15,000+</p></div>
+      <div class="grid" data-collection="private"></div>
+    </section>
+
+    <section id="signature" class="collection">
+      <div class="col-head"><h2>Collection B — Signature</h2><p>$85 – $2,600</p></div>
+      <div class="grid" data-collection="signature"></div>
+    </section>
+
+    <section id="architect" class="collection">
+      <div class="col-head"><h2>Collection C — Architect</h2><p>$40 – $480</p></div>
+      <div class="grid" data-collection="architect"></div>
+    </section>
+
+    <section id="waitlist" class="waitlist">
+      <h2>Join the ANASHA BREENAS™ waitlist</h2>
+      <p>Be first to know when pieces are available for reservation. This opens your email app with a pre-filled request — no data is stored on this site.</p>
+      <form id="wl">
+        <input id="email" type="email" placeholder="your@email.com" required />
+        <select id="interest">
+          <option>Private Collection</option>
+          <option>Signature Collection</option>
+          <option>Architect Collection</option>
+          <option>All collections</option>
+        </select>
+        <button class="btn" type="submit">Join Waitlist</button>
+      </form>
+      <p id="wlNote" class="note" hidden></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p><strong>ANASHA BREENAS™</strong> — an original concept brand of Tekron Robotics LLC.</p>
+      <p class="small">All designs, names, and marks are original. No affiliation with any third-party fashion house. Pre-launch; no products are currently in stock.</p>
+    </div>
+  </footer>
+
+  <script>
+    const catalog = {
+      private: [
+        ["The Sovereign Serialized Duffle", 650, "Full-grain Italian leather, serialized 24K gold plaque"],
+        ["The Executive Cashmere Over-Shirt", 420, "100% Mongolian cashmere"],
+        ["The Bespoke Hand-Patinated Chelsea Boot", 520, "French calfskin, Goodyear-welted"],
+        ["The Platinum-Accent Monogram Vault", 390, "RFID tech & jewelry secure carrier"],
+        ["The Empress Alligator Satchel", 7500, "Grade-A Himalayan alligator, black diamond pavé hardware"],
+        ["The Sovereign Python Trunk Case", 9500, "Rare iridescent python hard-shell travel trunk"],
+        ["The AB Grand Archive Minaudière", 12000, "Solid 24K gold frame with obsidian/spinel inlay"],
+        ["Aurelia Structured Mermaid Gown", 3500, "Bespoke internal corsetry and spine crystals"],
+        ["Sovereign Cape Gown", 4200, "Regal column gown with detachable silk chiffon cape"]
+      ],
+      signature: [
+        ["The Statement Gold-Script Hoodie", 145, "600 GSM organic French terry, metallic gold embroidery"],
+        ["The Monolith Bold-Logo Crewneck", 115, "Ultra-dense fleece with gold monogram applique"],
+        ["The Signature Logo Tee", 85, "Combed organic cotton luxury daily basic"],
+        ["The Structured Branding Track Suit", 380, "Heavyweight French terry, gold-threaded taping"],
+        ["The Monolith Wool-Cashmere Chesterfield", 800, "Italian wool-cashmere overcoat"],
+        ["The Sovereign Double-Faced Cashmere Overcoat", 1850, "Unlined hand-stitched Mongolian cashmere"],
+        ["The Onyx Shearling & Leather Bomber", 2600, "Italian calfskin with black shearling"]
+      ],
+      architect: [
+        ["The Aurelia Court Low", 180, "Matte obsidian calfskin, gold-foil tongue stamp"],
+        ["The Vanguard Luxury Runner", 240, "Italian suede, ballistic nylon, micro-gold eyelets"],
+        ["The Monolith Architectural High-Top", 310, "Dual-strap high-top with crown buckles"],
+        ["The Atelier Crossbody Pouch", 240, "Minimalist day-bag with magnetic flap"],
+        ["The Monolith Everyday Tote", 350, "Geometric professional & casual tote"],
+        ["The Sovereign Weekender Duffle", 800, "Hand-burnished vegetable-tanned leather"],
+        ["Crown Lapel Pin", 40, "Brushed antique gold 5-point crown detail"],
+        ["Minimalist RFID Cardholder", 65, "Milled aluminum core, Italian calfskin"],
+        ["Monolith 35mm Structural Belt", 165, "Calfskin with crown-relief brass buckle"],
+        ["Monolith Geometric Square Sunglasses", 250, "Thick-gauge Italian acetate, polarized lenses"]
+      ]
+    };
+
+    const money = n => "$" + n.toLocaleString("en-US") + (n >= 390 ? "+" : "");
+    document.querySelectorAll("[data-collection]").forEach(grid => {
+      const items = catalog[grid.dataset.collection] || [];
+      grid.innerHTML = items.map(([name, price, desc], i) => `
+        <article class="card">
+          <div class="art art-${grid.dataset.collection}-${i % 4}"><span class="mark">AB</span></div>
+          <div class="body">
+            <h3>${name}</h3>
+            <p>${desc}</p>
+            <span class="price">${money(price)}</span>
+          </div>
+        </article>`).join("");
+    });
+
+    document.getElementById("wl").addEventListener("submit", e => {
+      e.preventDefault();
+      const email = document.getElementById("email").value.trim();
+      const interest = document.getElementById("interest").value;
+      if (!email) return;
+      const subject = encodeURIComponent("ANASHA BREENAS waitlist: " + interest);
+      const body = encodeURIComponent("Please add me to the ANASHA BREENAS waitlist.\n\nEmail: " + email + "\nInterest: " + interest);
+      window.location.href = "mailto:waitlist@anashabreenas.com?subject=" + subject + "&body=" + body;
+      const note = document.getElementById("wlNote");
+      note.hidden = false;
+      note.textContent = "Opening your email app… If nothing opens, email waitlist@anashabreenas.com with your interest.";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quick Whack IV - Gold</title>
+<style>
+:root{--bg:#0b0b10;--fg:#f5f1e8;--accent:#f2c14e;--panel:#16161f;--muted:#a8a294}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:18px}
+header{text-align:center;margin-bottom:10px}
+h1{margin:0;font-size:clamp(22px,5vw,34px);letter-spacing:.4px}
+.sub{color:var(--muted);margin:6px 0 0;font-size:14px}
+main{width:100%;max-width:600px}
+.panel{background:var(--panel);border:1px solid #ffffff22;border-radius:16px;padding:16px;box-shadow:0 12px 40px #0007}
+.bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.pill{background:#ffffff10;border:1px solid #ffffff22;border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+.pill b{color:var(--accent)}
+button{cursor:pointer;font:inherit}
+.btn{background:var(--accent);color:#0b0b10;border:0;border-radius:10px;padding:11px 20px;font-weight:800}
+.btn.sec{background:#ffffff18;color:var(--fg);border:1px solid #ffffff33}
+.center{text-align:center}
+.grid{display:grid;gap:8px;justify-content:center}
+footer{color:var(--muted);font-size:12px;margin-top:18px;text-align:center}
+#board button{aspect-ratio:1;border-radius:14px;background:#ffffff10;border:1px solid #ffffff22;font-size:42px;color:transparent;display:grid;place-items:center}
+#board button.up{background:var(--accent);color:#0b0b10;transform:scale(1.03)}
+#pw{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:18px;background:#000000cc;backdrop-filter:blur(6px)}
+#pw .pwbox{width:100%;max-width:420px;background:var(--panel);border:1px solid #ffffff33;border-radius:18px;padding:22px;text-align:center;box-shadow:0 20px 60px #000a}
+.pwtag{display:inline-block;font-size:11px;letter-spacing:2px;font-weight:800;color:#0b0b10;background:var(--accent);border-radius:999px;padding:4px 12px}
+#pw h2{margin:12px 0 6px;font-size:22px}
+#pw p{color:var(--muted);font-size:14px;line-height:1.45;margin:0 0 12px}
+#pwcode{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #ffffff33;background:#00000055;color:var(--fg);font:inherit;text-align:center;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+#pwmsg{min-height:20px;font-size:13px;color:var(--accent)}
+#pw .pwbuy{font-size:12px;margin:8px 0 0}
+#pw a{color:var(--accent)}
+</style></head><body>
+<header><h1>Quick Whack IV - Gold</h1><p class="sub">Whack the 🐬 for 60 seconds.</p></header>
+<main><div class="panel"><div class="bar"><div class="pill">Score <b id="score">0</b></div><div class="pill">Time <b id="time">60</b></div></div>
+<div id="board" class="grid" style="grid-template-columns:repeat(3,1fr);max-width:360px;margin:0 auto"></div>
+<p class="center" id="msg">Tap the 🐬 when it pops up!</p>
+<p class="center"><button class="btn" id="start">Start</button></p></div></main>
+<footer>Tekron Mini-Games &middot; paid offline mini-game</footer>
+<div id="pw"><div class="pwbox"><span class="pwtag">PAY TO PLAY</span><h2>Access code required</h2><p>This game is a paid product. Enter the code from your purchase receipt to unlock it on this device.</p><input id="pwcode" autocomplete="off" spellcheck="false" placeholder="TK-XXXXXX-XXXX"><button class="btn" id="pwbtn">Unlock game</button><p id="pwmsg"></p><p class="pwbuy">No code yet? <a href="https://payhip.com/reachhigherthanbefore" target="_blank" rel="noopener">Buy access</a></p></div></div>
+<script>/* pay-to-play gate */
+(function(){
+var KEY='tekron_unlock_v1';
+function h(s){var x=5381;for(var i=0;i<s.length;i++){x=((x<<5)+x+s.charCodeAt(i))>>>0}return x}
+function ok(c){c=String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length===12&&c.slice(0,2)==='TK')c=c.slice(2);if(c.length!==10)return false;var t=h(c.slice(0,6)).toString(36).toUpperCase();while(t.length<4)t='0'+t;return c.slice(6)===t.slice(-4)}
+var gate=document.getElementById('pw'),msg=document.getElementById('pwmsg'),inp=document.getElementById('pwcode');
+function setLocked(on){window.__locked=on;document.documentElement.classList.toggle('pwlocked',on);gate.style.display=on?'flex':'none'}
+window.__unlock=function(c){if(ok(c)){try{localStorage.setItem(KEY,String(c).toUpperCase().replace(/[^A-Z0-9]/g,''))}catch(e){}setLocked(false);return true}return false};
+var saved='';try{saved=localStorage.getItem(KEY)||''}catch(e){}
+setLocked(!ok(saved));
+document.getElementById('pwbtn').addEventListener('click',function(){
+  if(window.__unlock(inp.value)){msg.textContent='Unlocked - have fun!'}else{msg.textContent='Invalid code. Check your receipt or buy access below.'}
+});
+inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('pwbtn').click()}});
+function block(e){if(window.__locked){var t=e.target;if(t&&t.nodeType===1&&gate.contains(t))return;e.stopImmediatePropagation();e.preventDefault()}}
+window.addEventListener('keydown',block,true);
+window.addEventListener('pointerdown',block,true);
+window.addEventListener('click',block,true);
+})();
+const holes=[];const board=document.getElementById('board'),scoreEl=document.getElementById('score'),timeEl=document.getElementById('time'),msg=document.getElementById('msg');
+let score=0,left=60,running=false,timer=null,spawner=null,active=-1,hideTimer=null;
+for(let i=0;i<9;i++){const b=document.createElement('button');b.dataset.i=i;b.textContent="\ud83d\udc2c";b.onclick=function(){if(!running||active!==i)return;score++;scoreEl.textContent=score;b.classList.remove('up');clearTimeout(hideTimer);active=-1;};board.appendChild(b);holes.push(b);}
+function spawn(){if(!running)return;if(active>=0)holes[active].classList.remove('up');clearTimeout(hideTimer);active=Math.floor(Math.random()*9);holes[active].classList.add('up');hideTimer=setTimeout(function(){if(active>=0)holes[active].classList.remove('up');active=-1;},665);}
+function end(){running=false;clearInterval(timer);clearInterval(spawner);clearTimeout(hideTimer);if(active>=0)holes[active].classList.remove('up');active=-1;msg.textContent='Time! You scored '+score+'.';document.getElementById('start').textContent='Play again';}
+function start(){score=0;left=60;scoreEl.textContent='0';timeEl.textContent=left;msg.textContent='Go!';running=true;clearInterval(timer);clearInterval(spawner);timer=setInterval(function(){left--;timeEl.textContent=left;if(left<=0)end();},1000);spawner=setInterval(spawn,735);spawn();}
+document.getElementById('start').onclick=start;</script>
+</body></html>

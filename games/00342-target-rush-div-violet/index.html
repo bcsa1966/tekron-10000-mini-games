@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Target Rush DIV - Violet</title>
+<style>
+:root{--bg:#120b18;--fg:#f6e9ff;--accent:#c084fc;--panel:#211330;--muted:#a98bbd}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:18px}
+header{text-align:center;margin-bottom:10px}
+h1{margin:0;font-size:clamp(22px,5vw,34px);letter-spacing:.4px}
+.sub{color:var(--muted);margin:6px 0 0;font-size:14px}
+main{width:100%;max-width:600px}
+.panel{background:var(--panel);border:1px solid #ffffff22;border-radius:16px;padding:16px;box-shadow:0 12px 40px #0007}
+.bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.pill{background:#ffffff10;border:1px solid #ffffff22;border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+.pill b{color:var(--accent)}
+button{cursor:pointer;font:inherit}
+.btn{background:var(--accent);color:#0b0b10;border:0;border-radius:10px;padding:11px 20px;font-weight:800}
+.btn.sec{background:#ffffff18;color:var(--fg);border:1px solid #ffffff33}
+.center{text-align:center}
+.grid{display:grid;gap:8px;justify-content:center}
+footer{color:var(--muted);font-size:12px;margin-top:18px;text-align:center}
+.area{position:relative;height:340px;border-radius:12px;background:#00000033;border:1px dashed #ffffff33;overflow:hidden}
+.target{position:absolute;display:grid;place-items:center;border-radius:50%;background:var(--accent);color:#0b0b10;border:0;box-shadow:0 0 0 6px #ffffff12}
+#pw{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:18px;background:#000000cc;backdrop-filter:blur(6px)}
+#pw .pwbox{width:100%;max-width:420px;background:var(--panel);border:1px solid #ffffff33;border-radius:18px;padding:22px;text-align:center;box-shadow:0 20px 60px #000a}
+.pwtag{display:inline-block;font-size:11px;letter-spacing:2px;font-weight:800;color:#0b0b10;background:var(--accent);border-radius:999px;padding:4px 12px}
+#pw h2{margin:12px 0 6px;font-size:22px}
+#pw p{color:var(--muted);font-size:14px;line-height:1.45;margin:0 0 12px}
+#pwcode{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #ffffff33;background:#00000055;color:var(--fg);font:inherit;text-align:center;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+#pwmsg{min-height:20px;font-size:13px;color:var(--accent)}
+#pw .pwbuy{font-size:12px;margin:8px 0 0}
+#pw a{color:var(--accent)}
+</style></head><body>
+<header><h1>Target Rush DIV - Violet</h1><p class="sub">Tap the 🌟 before it vanishes.</p></header>
+<main><div class="panel"><div class="bar"><div class="pill">Score <b id="score">0</b></div><div class="pill">Time <b id="time">56</b></div></div>
+<div id="area" class="area"><div class="center" style="padding-top:120px"><button class="btn" id="start">Start</button></div></div>
+<p class="center" id="msg">Tap the 🌟 as fast as you can.</p></div></main>
+<footer>Tekron Mini-Games &middot; paid offline mini-game</footer>
+<div id="pw"><div class="pwbox"><span class="pwtag">PAY TO PLAY</span><h2>Access code required</h2><p>This game is a paid product. Enter the code from your purchase receipt to unlock it on this device.</p><input id="pwcode" autocomplete="off" spellcheck="false" placeholder="TK-XXXXXX-XXXX"><button class="btn" id="pwbtn">Unlock game</button><p id="pwmsg"></p><p class="pwbuy">No code yet? <a href="https://payhip.com/reachhigherthanbefore" target="_blank" rel="noopener">Buy access</a></p></div></div>
+<script>/* pay-to-play gate */
+(function(){
+var KEY='tekron_unlock_v1';
+function h(s){var x=5381;for(var i=0;i<s.length;i++){x=((x<<5)+x+s.charCodeAt(i))>>>0}return x}
+function ok(c){c=String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length===12&&c.slice(0,2)==='TK')c=c.slice(2);if(c.length!==10)return false;var t=h(c.slice(0,6)).toString(36).toUpperCase();while(t.length<4)t='0'+t;return c.slice(6)===t.slice(-4)}
+var gate=document.getElementById('pw'),msg=document.getElementById('pwmsg'),inp=document.getElementById('pwcode');
+function setLocked(on){window.__locked=on;document.documentElement.classList.toggle('pwlocked',on);gate.style.display=on?'flex':'none'}
+window.__unlock=function(c){if(ok(c)){try{localStorage.setItem(KEY,String(c).toUpperCase().replace(/[^A-Z0-9]/g,''))}catch(e){}setLocked(false);return true}return false};
+var saved='';try{saved=localStorage.getItem(KEY)||''}catch(e){}
+setLocked(!ok(saved));
+document.getElementById('pwbtn').addEventListener('click',function(){
+  if(window.__unlock(inp.value)){msg.textContent='Unlocked - have fun!'}else{msg.textContent='Invalid code. Check your receipt or buy access below.'}
+});
+inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('pwbtn').click()}});
+function block(e){if(window.__locked){var t=e.target;if(t&&t.nodeType===1&&gate.contains(t))return;e.stopImmediatePropagation();e.preventDefault()}}
+window.addEventListener('keydown',block,true);
+window.addEventListener('pointerdown',block,true);
+window.addEventListener('click',block,true);
+})();
+const area=document.getElementById('area'),scoreEl=document.getElementById('score'),timeEl=document.getElementById('time'),msg=document.getElementById('msg');
+let score=0,left=56,timer=null,running=false;
+function endGame(){running=false;clearInterval(timer);area.innerHTML='<div class="center" style="padding-top:120px"><button class="btn" id="start">Play again</button></div>';document.getElementById('start').onclick=start;msg.textContent='Time! Score '+score+'.';}
+function spawn(){if(!running)return;const old=area.querySelector('.target');if(old)old.remove();const b=document.createElement('button');b.className='target';b.textContent="\ud83c\udf1f";const w=78;b.style.width=w+'px';b.style.height=w+'px';b.style.fontSize=Math.round(w*0.55)+'px';b.style.left=(Math.random()*Math.max(1,area.clientWidth-w))+'px';b.style.top=(Math.random()*Math.max(1,area.clientHeight-w))+'px';b.onclick=function(){if(!running)return;score++;scoreEl.textContent=score;spawn();};area.appendChild(b);}
+function start(){score=0;left=56;scoreEl.textContent='0';timeEl.textContent=left;msg.textContent='Go!';running=true;area.innerHTML='';spawn();clearInterval(timer);timer=setInterval(function(){left--;timeEl.textContent=left;if(left<=0)endGame();},1000);}
+document.getElementById('start').onclick=start;</script>
+</body></html>

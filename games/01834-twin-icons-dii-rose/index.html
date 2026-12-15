@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twin Icons DII - Rose</title>
+<style>
+:root{--bg:#180b0b;--fg:#ffecec;--accent:#fb7185;--panel:#2a1111;--muted:#c08d8d}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:18px}
+header{text-align:center;margin-bottom:10px}
+h1{margin:0;font-size:clamp(22px,5vw,34px);letter-spacing:.4px}
+.sub{color:var(--muted);margin:6px 0 0;font-size:14px}
+main{width:100%;max-width:600px}
+.panel{background:var(--panel);border:1px solid #ffffff22;border-radius:16px;padding:16px;box-shadow:0 12px 40px #0007}
+.bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.pill{background:#ffffff10;border:1px solid #ffffff22;border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+.pill b{color:var(--accent)}
+button{cursor:pointer;font:inherit}
+.btn{background:var(--accent);color:#0b0b10;border:0;border-radius:10px;padding:11px 20px;font-weight:800}
+.btn.sec{background:#ffffff18;color:var(--fg);border:1px solid #ffffff33}
+.center{text-align:center}
+.grid{display:grid;gap:8px;justify-content:center}
+footer{color:var(--muted);font-size:12px;margin-top:18px;text-align:center}
+#grid{max-width:420px;margin:0 auto;width:100%}
+.card{width:100%;aspect-ratio:1;border-radius:10px;background:#ffffff18;border:1px solid #ffffff22;font-size:32px;display:grid;place-items:center;color:transparent;transition:background .15s}
+.card.open{background:var(--accent);color:#0b0b10}
+.card.done{background:#22c55e;color:#0b0b10}
+#pw{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:18px;background:#000000cc;backdrop-filter:blur(6px)}
+#pw .pwbox{width:100%;max-width:420px;background:var(--panel);border:1px solid #ffffff33;border-radius:18px;padding:22px;text-align:center;box-shadow:0 20px 60px #000a}
+.pwtag{display:inline-block;font-size:11px;letter-spacing:2px;font-weight:800;color:#0b0b10;background:var(--accent);border-radius:999px;padding:4px 12px}
+#pw h2{margin:12px 0 6px;font-size:22px}
+#pw p{color:var(--muted);font-size:14px;line-height:1.45;margin:0 0 12px}
+#pwcode{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #ffffff33;background:#00000055;color:var(--fg);font:inherit;text-align:center;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+#pwmsg{min-height:20px;font-size:13px;color:var(--accent)}
+#pw .pwbuy{font-size:12px;margin:8px 0 0}
+#pw a{color:var(--accent)}
+</style></head><body>
+<header><h1>Twin Icons DII - Rose</h1><p class="sub">Flip and match 13 pairs.</p></header>
+<main><div class="panel"><div class="bar"><div class="pill">Moves <b id="moves">0</b></div><div class="pill">Pairs <b id="pairs">0</b>/13</div></div>
+<div id="grid" class="grid"></div>
+<p class="center" style="margin-top:14px"><button class="btn" id="restart">New game</button></p>
+<p class="center" id="msg">Match all 13 pairs.</p></div></main>
+<footer>Tekron Mini-Games &middot; paid offline mini-game</footer>
+<div id="pw"><div class="pwbox"><span class="pwtag">PAY TO PLAY</span><h2>Access code required</h2><p>This game is a paid product. Enter the code from your purchase receipt to unlock it on this device.</p><input id="pwcode" autocomplete="off" spellcheck="false" placeholder="TK-XXXXXX-XXXX"><button class="btn" id="pwbtn">Unlock game</button><p id="pwmsg"></p><p class="pwbuy">No code yet? <a href="https://payhip.com/reachhigherthanbefore" target="_blank" rel="noopener">Buy access</a></p></div></div>
+<script>/* pay-to-play gate */
+(function(){
+var KEY='tekron_unlock_v1';
+function h(s){var x=5381;for(var i=0;i<s.length;i++){x=((x<<5)+x+s.charCodeAt(i))>>>0}return x}
+function ok(c){c=String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length===12&&c.slice(0,2)==='TK')c=c.slice(2);if(c.length!==10)return false;var t=h(c.slice(0,6)).toString(36).toUpperCase();while(t.length<4)t='0'+t;return c.slice(6)===t.slice(-4)}
+var gate=document.getElementById('pw'),msg=document.getElementById('pwmsg'),inp=document.getElementById('pwcode');
+function setLocked(on){window.__locked=on;document.documentElement.classList.toggle('pwlocked',on);gate.style.display=on?'flex':'none'}
+window.__unlock=function(c){if(ok(c)){try{localStorage.setItem(KEY,String(c).toUpperCase().replace(/[^A-Z0-9]/g,''))}catch(e){}setLocked(false);return true}return false};
+var saved='';try{saved=localStorage.getItem(KEY)||''}catch(e){}
+setLocked(!ok(saved));
+document.getElementById('pwbtn').addEventListener('click',function(){
+  if(window.__unlock(inp.value)){msg.textContent='Unlocked - have fun!'}else{msg.textContent='Invalid code. Check your receipt or buy access below.'}
+});
+inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('pwbtn').click()}});
+function block(e){if(window.__locked){var t=e.target;if(t&&t.nodeType===1&&gate.contains(t))return;e.stopImmediatePropagation();e.preventDefault()}}
+window.addEventListener('keydown',block,true);
+window.addEventListener('pointerdown',block,true);
+window.addEventListener('click',block,true);
+})();
+const grid=document.getElementById('grid'),movesEl=document.getElementById('moves'),pairsEl=document.getElementById('pairs'),msg=document.getElementById('msg');
+const ICONS=["\ud83d\ude00", "\ud83d\ude80", "\ud83c\udf1f", "\ud83d\udd25", "\ud83d\udc8e", "\ud83c\udfaf", "\ud83c\udfb2", "\ud83c\udfb8", "\ud83d\udc51", "\ud83c\udf08", "\ud83c\udf4e", "\ud83c\udf66", "\ud83d\udc1d"];
+let deck=[],first=null,lock=false,moves=0,found=0;
+function shuffle(a){for(let i=a.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[a[i],a[k]]=[a[k],a[i]];}return a;}
+function build(){deck=shuffle(ICONS.concat(ICONS));first=null;lock=false;moves=0;found=0;movesEl.textContent='0';pairsEl.textContent='0';msg.textContent='Match all 13 pairs.';grid.style.gridTemplateColumns='repeat(6,1fr)';grid.innerHTML='';deck.forEach(function(ic,i){const d=document.createElement('button');d.className='card';d.dataset.i=i;d.textContent=ic;d.onclick=function(){flip(d,i);};grid.appendChild(d);});}
+function flip(el,i){if(lock||el.classList.contains('open')||el.classList.contains('done'))return;el.classList.add('open');if(first===null){first={el:el,i:i};return;}moves++;movesEl.textContent=moves;if(deck[first.i]===deck[i]){first.el.classList.add('done');el.classList.add('done');found++;pairsEl.textContent=found;first=null;if(found===13)msg.textContent='You won in '+moves+' moves!';}else{lock=true;const a=first;first=null;setTimeout(function(){a.el.classList.remove('open');el.classList.remove('open');lock=false;},825);}}
+document.getElementById('restart').onclick=build;build();</script>
+</body></html>

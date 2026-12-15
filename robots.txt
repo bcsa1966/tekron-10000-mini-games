@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bcsa1966.github.io/tekron-remote-worker/sitemap.xml

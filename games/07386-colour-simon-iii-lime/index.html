@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colour Simon III - Lime</title>
+<style>
+:root{--bg:#101010;--fg:#f4f4f5;--accent:#a3e635;--panel:#1c1c1f;--muted:#9a9aa2}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:18px}
+header{text-align:center;margin-bottom:10px}
+h1{margin:0;font-size:clamp(22px,5vw,34px);letter-spacing:.4px}
+.sub{color:var(--muted);margin:6px 0 0;font-size:14px}
+main{width:100%;max-width:600px}
+.panel{background:var(--panel);border:1px solid #ffffff22;border-radius:16px;padding:16px;box-shadow:0 12px 40px #0007}
+.bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.pill{background:#ffffff10;border:1px solid #ffffff22;border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+.pill b{color:var(--accent)}
+button{cursor:pointer;font:inherit}
+.btn{background:var(--accent);color:#0b0b10;border:0;border-radius:10px;padding:11px 20px;font-weight:800}
+.btn.sec{background:#ffffff18;color:var(--fg);border:1px solid #ffffff33}
+.center{text-align:center}
+.grid{display:grid;gap:8px;justify-content:center}
+footer{color:var(--muted);font-size:12px;margin-top:18px;text-align:center}
+.pad{aspect-ratio:1;border:0;border-radius:16px;opacity:.55;transition:opacity .1s,transform .1s}
+.p0{background:#ef4444}.p1{background:#22c55e}.p2{background:#3b82f6}.p3{background:#eab308}
+.pad.on{opacity:1;transform:scale(1.04);box-shadow:0 0 0 5px #ffffff55}
+#pw{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:18px;background:#000000cc;backdrop-filter:blur(6px)}
+#pw .pwbox{width:100%;max-width:420px;background:var(--panel);border:1px solid #ffffff33;border-radius:18px;padding:22px;text-align:center;box-shadow:0 20px 60px #000a}
+.pwtag{display:inline-block;font-size:11px;letter-spacing:2px;font-weight:800;color:#0b0b10;background:var(--accent);border-radius:999px;padding:4px 12px}
+#pw h2{margin:12px 0 6px;font-size:22px}
+#pw p{color:var(--muted);font-size:14px;line-height:1.45;margin:0 0 12px}
+#pwcode{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #ffffff33;background:#00000055;color:var(--fg);font:inherit;text-align:center;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+#pwmsg{min-height:20px;font-size:13px;color:var(--accent)}
+#pw .pwbuy{font-size:12px;margin:8px 0 0}
+#pw a{color:var(--accent)}
+</style></head><body>
+<header><h1>Colour Simon III - Lime</h1><p class="sub">Repeat the growing colour sequence.</p></header>
+<main><div class="panel"><div class="bar"><div class="pill">Level <b id="lvl">0</b></div></div>
+<div id="pads" class="grid" style="grid-template-columns:repeat(2,1fr);max-width:340px;margin:0 auto">
+<button class="pad p0" data-i="0"></button><button class="pad p1" data-i="1"></button><button class="pad p2" data-i="2"></button><button class="pad p3" data-i="3"></button></div>
+<p class="center" id="msg">Press Start, then repeat the sequence.</p>
+<p class="center"><button class="btn" id="start">Start</button></p></div></main>
+<footer>Tekron Mini-Games &middot; paid offline mini-game</footer>
+<div id="pw"><div class="pwbox"><span class="pwtag">PAY TO PLAY</span><h2>Access code required</h2><p>This game is a paid product. Enter the code from your purchase receipt to unlock it on this device.</p><input id="pwcode" autocomplete="off" spellcheck="false" placeholder="TK-XXXXXX-XXXX"><button class="btn" id="pwbtn">Unlock game</button><p id="pwmsg"></p><p class="pwbuy">No code yet? <a href="https://payhip.com/reachhigherthanbefore" target="_blank" rel="noopener">Buy access</a></p></div></div>
+<script>/* pay-to-play gate */
+(function(){
+var KEY='tekron_unlock_v1';
+function h(s){var x=5381;for(var i=0;i<s.length;i++){x=((x<<5)+x+s.charCodeAt(i))>>>0}return x}
+function ok(c){c=String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length===12&&c.slice(0,2)==='TK')c=c.slice(2);if(c.length!==10)return false;var t=h(c.slice(0,6)).toString(36).toUpperCase();while(t.length<4)t='0'+t;return c.slice(6)===t.slice(-4)}
+var gate=document.getElementById('pw'),msg=document.getElementById('pwmsg'),inp=document.getElementById('pwcode');
+function setLocked(on){window.__locked=on;document.documentElement.classList.toggle('pwlocked',on);gate.style.display=on?'flex':'none'}
+window.__unlock=function(c){if(ok(c)){try{localStorage.setItem(KEY,String(c).toUpperCase().replace(/[^A-Z0-9]/g,''))}catch(e){}setLocked(false);return true}return false};
+var saved='';try{saved=localStorage.getItem(KEY)||''}catch(e){}
+setLocked(!ok(saved));
+document.getElementById('pwbtn').addEventListener('click',function(){
+  if(window.__unlock(inp.value)){msg.textContent='Unlocked - have fun!'}else{msg.textContent='Invalid code. Check your receipt or buy access below.'}
+});
+inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('pwbtn').click()}});
+function block(e){if(window.__locked){var t=e.target;if(t&&t.nodeType===1&&gate.contains(t))return;e.stopImmediatePropagation();e.preventDefault()}}
+window.addEventListener('keydown',block,true);
+window.addEventListener('pointerdown',block,true);
+window.addEventListener('click',block,true);
+})();
+const pads=[...document.querySelectorAll('.pad')],msg=document.getElementById('msg'),lvlEl=document.getElementById('lvl');
+let seq=[],idx=0,turn=false,level=0,showing=false;
+function light(i,ms){pads[i].classList.add('on');setTimeout(function(){pads[i].classList.remove('on');},ms);}
+function next(){level++;lvlEl.textContent=level;msg.textContent='Watch...';seq.push(Math.floor(Math.random()*4));play();}
+function play(){turn=false;showing=true;let i=0;const t=setInterval(function(){if(i>=seq.length){clearInterval(t);showing=false;turn=true;idx=0;msg.textContent='Your turn';return;}light(seq[i],668*0.55);i++;},668);}
+function press(i){if(!turn||showing)return;light(i,180);if(seq[idx]!==i){turn=false;msg.textContent='Wrong! You reached level '+level+'.';return;}idx++;if(idx===seq.length){msg.textContent='Nice!';setTimeout(next,450);}}
+pads.forEach(function(b){b.onclick=function(){press(+b.dataset.i);};});
+document.getElementById('start').onclick=function(){seq=[];level=0;lvlEl.textContent='0';next();};</script>
+</body></html>

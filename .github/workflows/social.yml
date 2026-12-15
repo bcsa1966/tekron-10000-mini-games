@@ -1,0 +1,109 @@
+name: Social Distribution
+
+# Each platform posts the next item from its own queue, on GitHub's servers.
+# Missing secrets = clean SKIP (no failure), so this is safe to enable now.
+#
+# Secrets to add (Repo -> Settings -> Secrets -> Actions):
+#   Facebook : META_PAGE_ID, META_PAGE_ACCESS_TOKEN
+#   Instagram: IG_USER_ID (same META_PAGE_ACCESS_TOKEN)
+#   Pinterest: PINTEREST_ACCESS_TOKEN, PINTEREST_BOARD_ID
+#   X        : X_ACCESS_TOKEN
+#   LinkedIn : LINKEDIN_ACCESS_TOKEN, LINKEDIN_AUTHOR_URN
+#   YouTube  : YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+#   TikTok   : none yet (API needs an audited app; posts are skipped)
+on:
+  schedule:
+    - cron: "30 12 * * 1-5"    # LinkedIn, weekdays
+    - cron: "30 13,17,21 * * *" # X
+    - cron: "0 14,18,22 * * *"  # Facebook
+    - cron: "30 15 * * *"       # Instagram
+    - cron: "30 16 * * *"       # Pinterest
+    - cron: "0 17 * * *"        # YouTube
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: "Platform to post one item for"
+        required: true
+        default: facebook
+        type: choice
+        options: [facebook, instagram, pinterest, x, linkedin, youtube, tiktok]
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [facebook, instagram, pinterest, x, linkedin, youtube, tiktok]
+    concurrency:
+      group: social-${{ matrix.platform }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Pick platform
+        id: pick
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ inputs.platform }}" = "${{ matrix.platform }}" ]; then
+              echo "run=yes" >> "$GITHUB_OUTPUT"
+            else
+              echo "run=no" >> "$GITHUB_OUTPUT"
+            fi
+            exit 0
+          fi
+          case "${{ matrix.platform }}" in
+            linkedin)  CRON="30 12 * * 1-5" ;;
+            x)         CRON="30 13,17,21 * * *" ;;
+            facebook)  CRON="0 14,18,22 * * *" ;;
+            instagram) CRON="30 15 * * *" ;;
+            pinterest) CRON="30 16 * * *" ;;
+            youtube)   CRON="0 17 * * *" ;;
+            *)         CRON="never" ;;
+          esac
+          if [ "${{ github.event.schedule }}" = "$CRON" ]; then
+            echo "run=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=no" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Prepare video (YouTube only)
+        if: steps.pick.outputs.run == 'yes' && matrix.platform == 'youtube'
+        run: |
+          pip install pillow
+          python scripts/refill_queues.py
+          python scripts/make_youtube_video.py
+
+      - name: Post next queued item
+        if: steps.pick.outputs.run == 'yes'
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PINTEREST_ACCESS_TOKEN: ${{ secrets.PINTEREST_ACCESS_TOKEN }}
+          PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_AUTHOR_URN: ${{ secrets.LINKEDIN_AUTHOR_URN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/social_post.py ${{ matrix.platform }}
+
+      - name: Commit queue update
+        if: steps.pick.outputs.run == 'yes'
+        run: |
+          git config user.name "tekron-social-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/queue queue
+          git commit -m "chore: ${{ matrix.platform }} queue update $(date -u +%F-%H%M)" || echo "no changes"
+          git pull --rebase || true
+          git push || echo "nothing to push"

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tekron Gaming — Game Deals & Digital Tools</title>
+  <meta name="description" content="Tekron Gaming: verified game release info, PC deals, and instant digital tools from Tekron Robotics LLC." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark">T</span>
+        <span class="logo-text">TEKRON <em>GAMING</em></span>
+      </a>
+      <nav class="nav">
+        <button class="nav-link" data-filter="All">All</button>
+        <button class="nav-link" data-filter="AAA Games">Games</button>
+        <button class="nav-link" data-filter="Digital Tools">Digital Tools</button>
+      </nav>
+      <div class="header-actions">
+        <input id="search" class="search" type="search" placeholder="Search games or tools…" aria-label="Search" />
+        <button id="cartBtn" class="cart-btn" aria-label="Open cart">Cart <span id="cartCount" class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">TEKRON ROBOTICS LLC</p>
+      <h1>Verified game info.<br /><span>Real prices. No hype.</span></h1>
+      <p class="hero-sub">Release-checked AAA titles, legitimate PC deals, and instant digital tools built for makers and freelancers.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-filter="AAA Games">Browse Games</button>
+        <button class="btn btn-ghost" data-filter="Digital Tools">Shop Digital Tools</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <h2 id="sectionTitle">All Products</h2>
+      <span id="resultCount" class="muted"></span>
+    </div>
+    <div id="grid" class="grid" aria-live="polite"></div>
+    <p id="empty" class="empty" hidden>No results. Try another search.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">TEKRON GAMING</p>
+        <p class="muted small">A project of Tekron Robotics LLC. Game names and trademarks belong to their respective owners.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../games/index.html">Play the 10,000 Mini-Games</a> &middot; <a href="https://payhip.com/reachhigherthanbefore" target="_blank" rel="noopener">Full Digital Store</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+    <div class="wrap disclosure">
+      <strong>Affiliate disclosure:</strong> Some game links may be affiliate links; we may earn a commission at no extra cost to you. Prices change — always confirm on the retailer page. Digital tools are sold securely through Payhip. No game keys are sold here.
+    </div>
+  </footer>
+
+  <aside id="cart" class="cart-drawer" aria-hidden="true">
+    <div class="cart-head">
+      <h3>Your Cart</h3>
+      <button id="closeCart" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-foot">
+      <div class="cart-total">Total <span id="cartTotal">$0.00</span></div>
+      <button id="checkout" class="btn btn-primary full">Checkout</button>
+      <p class="muted small">Game deals open on the retailer. Digital items open secure Payhip checkout.</p>
+    </div>
+  </aside>
+  <div id="overlay" class="overlay" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cash Runway &amp; Break-Even Calculator (GBP) — The United Kingdom</title>
+<meta name="description" content="Free cash runway &amp; break-even calculator for the United Kingdom in GBP. See how many months you have, and when you break even." />
+<link rel="canonical" href="https://bcsa1966.github.io/tekron-remote-worker/tools/runway-calculator/uk/" />
+<meta property="og:title" content="Cash Runway &amp; Break-Even Calculator (GBP) — The United Kingdom" />
+<meta property="og:description" content="Free cash runway &amp; break-even calculator for the United Kingdom in GBP. See how many months you have, and when you break even." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://bcsa1966.github.io/tekron-remote-worker/tools/runway-calculator/uk/" />
+<link rel="stylesheet" href="../../tools.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Cash Runway & Break-Even Calculator (GBP)", "url": "https://bcsa1966.github.io/tekron-remote-worker/tools/runway-calculator/uk/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "description": "Free cash runway & break-even calculator for the United Kingdom in GBP. See how many months you have, and when you break even.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is cash runway?", "acceptedAnswer": {"@type": "Answer", "text": "Runway is how long your available cash lasts before it runs out, given your current spending and income. It is usually measured in months."}}, {"@type": "Question", "name": "What does break-even mean here?", "acceptedAnswer": {"@type": "Answer", "text": "Break-even is the first month where monthly revenue meets or exceeds monthly expenses, so you stop burning cash. It is different from profitability once you add taxes and one-off costs."}}, {"@type": "Question", "name": "How accurate is the growth assumption?", "acceptedAnswer": {"@type": "Answer", "text": "It is only as good as your input. Test a conservative 0% case and a realistic case; plan against the conservative one and be pleasantly surprised by the other."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bcsa1966.github.io/tekron-remote-worker/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://bcsa1966.github.io/tekron-remote-worker/tools/"}, {"@type": "ListItem", "position": 3, "name": "Cash Runway & Break-Even Calculator", "item": "https://bcsa1966.github.io/tekron-remote-worker/tools/runway-calculator/uk/"}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="crumbs"><a href="../../../">Tekron</a> / <a href="../../">Free Tools</a> / Cash Runway &amp; Break-Even Calculator (GBP)</div>
+  <p class="eyebrow">FREE TOOL &middot; THE UNITED KINGDOM</p>
+  <h1>Cash Runway &amp; Break-Even Calculator <span style="color:var(--muted)">(GBP)</span></h1>
+  <p class="lead">See how many months your savings last at your current burn, and roughly when revenue catches up to expenses, in GBP. Runway is the single number that decides how aggressively you can build.</p>
+
+  <form class="card" id="calc-form">
+    <div class="grid">
+      <div><label for="savings">Cash / savings available</label>
+<input id="savings" type="number" inputmode="decimal" value="18000" step="any" min="0" /></div><div><label for="expenses">Monthly expenses (personal + business)</label>
+<input id="expenses" type="number" inputmode="decimal" value="3000" step="any" min="0" /></div><div><label for="revenue">Current monthly revenue</label>
+<input id="revenue" type="number" inputmode="decimal" value="1500" step="any" min="0" /></div><div><label for="growth">Expected monthly revenue growth (%)</label>
+<input id="growth" type="number" inputmode="decimal" value="8" step="any" min="0" /></div>
+    </div>
+    <div style="margin-top:18px"><button class="btn" type="submit">Calculate</button></div>
+    <div class="results">
+      <div class="result"><div class="k">Runway</div><div class="v" id="out-runway">&mdash;</div></div>
+<div class="result"><div class="k">Break-even point</div><div class="v" id="out-breakeven">&mdash;</div></div>
+<div class="result"><div class="k">Net burn per month now</div><div class="v" id="out-net">&mdash;</div></div>
+    </div>
+  </form>
+
+  <div class="card">
+    <h2 style="margin-top:0">Worked example</h2>
+    <p>Using typical inputs for the United Kingdom in GBP:</p>
+    <ul><li><strong>Cash available:</strong> £18,000</li><li><strong>Monthly expenses:</strong> £3,000</li><li><strong>Starting net burn:</strong> £-148,886</li><li><strong>Runway:</strong> 60 months</li></ul>
+  </div>
+
+  <div class="card cta">
+    <h2 style="margin-top:0">Want the full version?</h2>
+    <p>This free calculator gives you the headline number. The <strong>Freelance Cash Runway &amp; Break-Even Calculator</strong> adds ready-made templates, tax-ready tracking and the scenarios the free tool leaves out.</p>
+    <p style="margin-top:14px"><a class="btn" href="https://payhip.com/b/y6nwp" target="_blank" rel="noopener">Get it on Payhip &middot; $15</a></p>
+  </div>
+
+  <h2>How this is calculated</h2>
+  <p>The tool simulates month by month: revenue grows by your expected rate, cash changes by revenue minus expenses, and runway ends when cash goes negative. Break-even is the first month revenue covers expenses. Real life is lumpier, so treat this as a planning model.</p>
+
+  <h2>Other markets</h2>
+  <div class="tool-links"><a class="chip" href="../us/">the United States (USD)</a><a class="chip" href="../eu/">the Eurozone (EUR)</a><a class="chip" href="../canada/">Canada (CAD)</a><a class="chip" href="../australia/">Australia (AUD)</a><a class="chip" href="../india/">India (INR)</a><a class="chip" href="../nigeria/">Nigeria (NGN)</a><a class="chip" href="../brazil/">Brazil (BRL)</a><a class="chip" href="../philippines/">the Philippines (PHP)</a><a class="chip" href="../southafrica/">South Africa (ZAR)</a><a class="chip" href="../mexico/">Mexico (MXN)</a><a class="chip" href="../singapore/">Singapore (SGD)</a></div>
+
+  <h2>Other free tools</h2>
+  <div class="tool-links"><a class="chip" href="../../rate-calculator/uk/">Rate calculator</a><a class="chip" href="../../tax-estimator/uk/">Tax estimator</a><a class="chip" href="../../profit-calculator/uk/">Profit calculator</a></div>
+
+  <h2>Frequently asked questions</h2>
+  <h3>What is cash runway?</h3><p>Runway is how long your available cash lasts before it runs out, given your current spending and income. It is usually measured in months.</p>
+<h3>What does break-even mean here?</h3><p>Break-even is the first month where monthly revenue meets or exceeds monthly expenses, so you stop burning cash. It is different from profitability once you add taxes and one-off costs.</p>
+<h3>How accurate is the growth assumption?</h3><p>It is only as good as your input. Test a conservative 0% case and a realistic case; plan against the conservative one and be pleasantly surprised by the other.</p>
+
+  <p class="disclaimer">Estimates only, not financial, tax or legal advice. Currency formatting follows en-GB. Tax rules differ by country and change over time; confirm with a qualified local professional before acting. Tekron Robotics LLC.</p>
+</div>
+<footer><div class="wrap">Tekron Robotics LLC &middot; <a href="https://payhip.com/reachhigherthanbefore">Digital store</a></div></footer>
+<script>window.TEK={tool:"runway",currency:"GBP",locale:"en-GB",symbol:"£"};</script>
+<script src="../../calculator.js"></script>
+</body>
+</html>

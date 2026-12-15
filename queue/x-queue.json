@@ -1,0 +1,90 @@
+{
+  "next_id": 15,
+  "cursor": 14,
+  "posts": [
+    {
+      "id": "x-0001",
+      "sent": false,
+      "topic": "gta6",
+      "text": "Grand Theft Auto VI: Released Nov 19, 2026. Standard $79.99, Ultimate $99.99. No PC version announced. Boxed edition is a code, not a disc. $79.99. https://www.rockstargames.com/VI"
+    },
+    {
+      "id": "x-0002",
+      "sent": false,
+      "topic": "nba2k27",
+      "text": "NBA 2K27: Released Sep 4, 2026. Standard $69.99, Deluxe $99.99, Ultra $149.99. $69.99. https://nba.2k.com/"
+    },
+    {
+      "id": "x-0003",
+      "sent": false,
+      "topic": "re9",
+      "text": "Resident Evil Requiem: Released Feb 27, 2026. Standard $69.99, Deluxe $79.99. PC via Steam and Epic. $69.99. https://www.residentevil.com/requiem/"
+    },
+    {
+      "id": "x-0004",
+      "sent": false,
+      "topic": "codmw4",
+      "text": "Call of Duty: Modern Warfare 4: Released Oct 23, 2026. Standard $69.99, Vault $99.99. $69.99. https://www.callofduty.com/"
+    },
+    {
+      "id": "x-0005",
+      "sent": false,
+      "topic": "p-runway",
+      "text": "Freelance Cash Runway & Break-Even Calculator: Plan how many months your savings last and the exact revenue you need to break even. $15. https://payhip.com/b/y6nwp"
+    },
+    {
+      "id": "x-0006",
+      "sent": false,
+      "topic": "p-retainer",
+      "text": "Retainer Pricing & Client Value Calculator: Price retainers from real client value instead of guessing. $12. https://payhip.com/b/YRjKd"
+    },
+    {
+      "id": "x-0007",
+      "sent": false,
+      "topic": "p-scope",
+      "text": "Scope Creep Change-Order Generator: Turn out-of-scope requests into paid change orders in minutes. $12. https://payhip.com/b/vEuWY"
+    },
+    {
+      "id": "x-0008",
+      "sent": false,
+      "topic": "p-invoice",
+      "text": "Freelance Invoice & Late-Payment Follow-Up Kit: Invoice templates plus polite-but-firm late-payment sequences. $12. https://payhip.com/b/I7DT6"
+    },
+    {
+      "id": "x-0009",
+      "sent": false,
+      "topic": "p-taxcheck",
+      "text": "Freelancer Quarterly Tax Checklist & Tracker: Free checklist to stay ahead of quarterly taxes. Free. https://payhip.com/b/Qdqrw"
+    },
+    {
+      "id": "x-0010",
+      "sent": false,
+      "topic": "p-taxest",
+      "text": "Freelancer Tax & Quarterly Expense Estimator: Estimate quarterly taxes and expenses without a spreadsheet headache. $19. https://payhip.com/b/EBp9Z"
+    },
+    {
+      "id": "x-0011",
+      "sent": false,
+      "topic": "p-rate",
+      "text": "Freelance Rate & Project Quote Calculator: Quote projects from your real target hourly rate. $15. https://payhip.com/b/QNqpo"
+    },
+    {
+      "id": "x-0012",
+      "sent": false,
+      "topic": "p-sidehustle",
+      "text": "2026 Side-Hustle Profit & Tax-Ready Excel Tracker: Track side-hustle income and expenses in one tax-ready sheet. $5. https://payhip.com/b/KXtnh"
+    },
+    {
+      "id": "x-0013",
+      "sent": false,
+      "topic": "p-bundle",
+      "text": "20-in-1 Micro-Apps Bundle (Finance, 3D Printing, Home & Creator Tools): 20 offline-ready calculators and micro-apps for freelancers, makers, and creators. $29. https://payhip.com/b/ukIpB"
+    },
+    {
+      "id": "x-0014",
+      "sent": false,
+      "topic": "p-agent",
+      "text": "Free Local AI Browser Agent Setup Guide (Windows + Chrome): Step-by-step setup for a local AI browser agent. $5. https://payhip.com/b/OFmp0"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tekron Holdings — Gaming & Anasha Breenas</title>
+  <style>
+    :root { --bg:#07080c; --panel:#121620; --line:#232a3a; --text:#e8ecf5; --muted:#8b96ad; --gold:#f5b301; --cyan:#38bdf8; }
+    * { box-sizing: border-box; }
+    body { margin:0; background: radial-gradient(900px 500px at 15% -10%, rgba(56,189,248,.10), transparent 60%), var(--bg); color:var(--text); font-family:"Segoe UI",Inter,system-ui,sans-serif; min-height:100vh; }
+    .wrap { width:min(1100px,92vw); margin:0 auto; padding:64px 0; }
+    .eyebrow { color:var(--gold); letter-spacing:3px; font-size:12px; font-weight:700; margin:0 0 14px; }
+    h1 { font-size:clamp(2rem,5vw,3.6rem); margin:0 0 14px; letter-spacing:-1px; }
+    h1 span { color:var(--muted); }
+    p.sub { color:var(--muted); max-width:640px; font-size:1.05rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; margin-top:40px; }
+    .card { background:linear-gradient(180deg,var(--panel),#0d1017); border:1px solid var(--line); border-radius:16px; padding:26px; text-decoration:none; color:inherit; transition:transform .15s, border-color .15s; display:block; }
+    .card:hover { transform:translateY(-3px); border-color:#37415a; }
+    .card h2 { margin:0 0 8px; font-size:1.35rem; }
+    .card p { color:var(--muted); font-size:14px; margin:0 0 18px; }
+    .tag { display:inline-block; font-size:11px; font-weight:800; letter-spacing:.6px; padding:4px 9px; border-radius:999px; border:1px solid var(--line); color:var(--gold); }
+    .go { color:var(--cyan); font-weight:700; font-size:14px; }
+    footer { border-top:1px solid var(--line); margin-top:60px; padding-top:22px; color:var(--muted); font-size:12px; }
+    a.plain { color:var(--cyan); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">TEKRON ROBOTICS LLC</p>
+    <h1>Two brands.<br /><span>One live hub.</span></h1>
+    <p class="sub">Verified game info and digital tools, plus the ANASHA BREENAS™ fashion house lookbook and waitlist. Built to deploy free, run in the cloud, and stay honest about what is actually live.</p>
+
+    <div class="grid">
+      <a class="card" href="./tools/">
+        <span class="tag">FREE · 48 PAGES</span>
+        <h2>Free Global Calculators</h2>
+        <p>Rate, tax, runway and profit calculators localized to 12 currencies. Free, no signup.</p>
+        <span class="go">Use the tools →</span>
+      </a>
+      <a class="card" href="./gaming/">
+        <span class="tag">LIVE STORE</span>
+        <h2>Tekron Gaming</h2>
+        <p>AAA release facts, PC deals, and 11 instant digital products with secure Payhip checkout.</p>
+        <span class="go">Enter Gaming →</span>
+      </a>
+      <a class="card" href="./anasha/">
+        <span class="tag">LOOKBOOK + WAITLIST</span>
+        <h2>ANASHA BREENAS™</h2>
+        <p>Original luxury fashion catalog: private, signature, and footwear collections. Join the waitlist.</p>
+        <span class="go">View Anasha →</span>
+      </a>
+      <a class="card" href="https://payhip.com/reachhigherthanbefore" target="_blank" rel="noopener">
+        <span class="tag">VERIFIED LIVE</span>
+        <h2>Payhip Store</h2>
+        <p>11 products, live today. Secure checkout and instant delivery handled by Payhip.</p>
+        <span class="go">Open Payhip →</span>
+      </a>
+    </div>
+
+    <footer>
+      <p>Tekron Robotics LLC. Game names and trademarks belong to their respective owners. ANASHA BREENAS™ is an original concept brand. Affiliate links, where present, are disclosed. Prices change — confirm on the retailer page.</p>
+      <p><a class="plain" href="https://payhip.com/reachhigherthanbefore">Payhip</a></p>
+    </footer>
+  </main>
+</body>
+</html>

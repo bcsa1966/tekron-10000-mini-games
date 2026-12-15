@@ -1,0 +1,17 @@
+# Generated YouTube videos are built on the runner and uploaded; never commit them.
+queue/videos/*
+!queue/videos/.gitkeep
+
+# Local noise
+__pycache__/
+*.pyc
+.DS_Store
+
+# Access codes & secrets — NEVER commit/publish
+**/access_codes.csv
+access_codes.csv
+*.pem
+*.key
+.env
+.env.*
+games_1000_backup*/

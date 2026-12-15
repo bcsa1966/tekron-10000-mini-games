@@ -1,0 +1,146 @@
+{
+  "next_id": 15,
+  "cursor": 14,
+  "posts": [
+    {
+      "id": "pinterest-0001",
+      "sent": false,
+      "topic": "gta6",
+      "title": "Grand Theft Auto VI",
+      "description": "Released Nov 19, 2026. Standard $79.99, Ultimate $99.99. No PC version announced. Boxed edition is a code, not a disc. $79.99",
+      "link": "https://www.rockstargames.com/VI",
+      "image_file": "images/pinterest-0001.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0001.png"
+    },
+    {
+      "id": "pinterest-0002",
+      "sent": false,
+      "topic": "nba2k27",
+      "title": "NBA 2K27",
+      "description": "Released Sep 4, 2026. Standard $69.99, Deluxe $99.99, Ultra $149.99. $69.99",
+      "link": "https://nba.2k.com/",
+      "image_file": "images/pinterest-0002.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0002.png"
+    },
+    {
+      "id": "pinterest-0003",
+      "sent": false,
+      "topic": "re9",
+      "title": "Resident Evil Requiem",
+      "description": "Released Feb 27, 2026. Standard $69.99, Deluxe $79.99. PC via Steam and Epic. $69.99",
+      "link": "https://www.residentevil.com/requiem/",
+      "image_file": "images/pinterest-0003.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0003.png"
+    },
+    {
+      "id": "pinterest-0004",
+      "sent": false,
+      "topic": "codmw4",
+      "title": "Call of Duty: Modern Warfare 4",
+      "description": "Released Oct 23, 2026. Standard $69.99, Vault $99.99. $69.99",
+      "link": "https://www.callofduty.com/",
+      "image_file": "images/pinterest-0004.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0004.png"
+    },
+    {
+      "id": "pinterest-0005",
+      "sent": false,
+      "topic": "p-runway",
+      "title": "Freelance Cash Runway & Break-Even Calculator",
+      "description": "Plan how many months your savings last and the exact revenue you need to break even. $15",
+      "link": "https://payhip.com/b/y6nwp",
+      "image_file": "images/pinterest-0005.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0005.png"
+    },
+    {
+      "id": "pinterest-0006",
+      "sent": false,
+      "topic": "p-retainer",
+      "title": "Retainer Pricing & Client Value Calculator",
+      "description": "Price retainers from real client value instead of guessing. $12",
+      "link": "https://payhip.com/b/YRjKd",
+      "image_file": "images/pinterest-0006.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0006.png"
+    },
+    {
+      "id": "pinterest-0007",
+      "sent": false,
+      "topic": "p-scope",
+      "title": "Scope Creep Change-Order Generator",
+      "description": "Turn out-of-scope requests into paid change orders in minutes. $12",
+      "link": "https://payhip.com/b/vEuWY",
+      "image_file": "images/pinterest-0007.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0007.png"
+    },
+    {
+      "id": "pinterest-0008",
+      "sent": false,
+      "topic": "p-invoice",
+      "title": "Freelance Invoice & Late-Payment Follow-Up Kit",
+      "description": "Invoice templates plus polite-but-firm late-payment sequences. $12",
+      "link": "https://payhip.com/b/I7DT6",
+      "image_file": "images/pinterest-0008.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0008.png"
+    },
+    {
+      "id": "pinterest-0009",
+      "sent": false,
+      "topic": "p-taxcheck",
+      "title": "Freelancer Quarterly Tax Checklist & Tracker",
+      "description": "Free checklist to stay ahead of quarterly taxes. Free",
+      "link": "https://payhip.com/b/Qdqrw",
+      "image_file": "images/pinterest-0009.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0009.png"
+    },
+    {
+      "id": "pinterest-0010",
+      "sent": false,
+      "topic": "p-taxest",
+      "title": "Freelancer Tax & Quarterly Expense Estimator",
+      "description": "Estimate quarterly taxes and expenses without a spreadsheet headache. $19",
+      "link": "https://payhip.com/b/EBp9Z",
+      "image_file": "images/pinterest-0010.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0010.png"
+    },
+    {
+      "id": "pinterest-0011",
+      "sent": false,
+      "topic": "p-rate",
+      "title": "Freelance Rate & Project Quote Calculator",
+      "description": "Quote projects from your real target hourly rate. $15",
+      "link": "https://payhip.com/b/QNqpo",
+      "image_file": "images/pinterest-0011.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0011.png"
+    },
+    {
+      "id": "pinterest-0012",
+      "sent": false,
+      "topic": "p-sidehustle",
+      "title": "2026 Side-Hustle Profit & Tax-Ready Excel Tracker",
+      "description": "Track side-hustle income and expenses in one tax-ready sheet. $5",
+      "link": "https://payhip.com/b/KXtnh",
+      "image_file": "images/pinterest-0012.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0012.png"
+    },
+    {
+      "id": "pinterest-0013",
+      "sent": false,
+      "topic": "p-bundle",
+      "title": "20-in-1 Micro-Apps Bundle (Finance, 3D Printing, Home & Creator Tools)",
+      "description": "20 offline-ready calculators and micro-apps for freelancers, makers, and creators. $29",
+      "link": "https://payhip.com/b/ukIpB",
+      "image_file": "images/pinterest-0013.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0013.png"
+    },
+    {
+      "id": "pinterest-0014",
+      "sent": false,
+      "topic": "p-agent",
+      "title": "Free Local AI Browser Agent Setup Guide (Windows + Chrome)",
+      "description": "Step-by-step setup for a local AI browser agent. $5",
+      "link": "https://payhip.com/b/OFmp0",
+      "image_file": "images/pinterest-0014.png",
+      "image_url": "https://bcsa1966.github.io/tekron-remote-worker/queue/images/pinterest-0014.png"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+name: Tekron Daily Gaming Research
+
+# Runs on GitHub's servers, so it keeps working when your PC is off.
+on:
+  schedule:
+    - cron: "0 13 * * *"   # 13:00 UTC daily (~9am ET)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run daily research
+        run: python scripts/daily_research.py
+
+      - name: Commit log
+        run: |
+          git config user.name "tekron-research-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add logs analytics || true
+          git commit -m "chore: daily gaming research $(date -u +%F)" || echo "no changes"
+          git push || echo "nothing to push"

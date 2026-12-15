@@ -1,0 +1,80 @@
+{
+  "posts": [
+    {
+      "id": "fb-001",
+      "sent": false,
+      "message": "GTA VI is officially out (Nov 19, 2026) on PS5 and Xbox Series X|S. Standard $79.99 / Ultimate $99.99. No PC version announced yet, and the boxed edition is a code \u2014 not a disc. Full verified breakdown on the site. #GTA6 #Gaming"
+    },
+    {
+      "id": "fb-002",
+      "sent": false,
+      "message": "NBA 2K27 is out now: PS5, Xbox Series X|S, Switch 2, and PC. Standard $69.99, Deluxe $99.99, Ultra $149.99. No last-gen versions this year. #NBA2K27 #Gaming"
+    },
+    {
+      "id": "fb-003",
+      "sent": false,
+      "message": "Resident Evil Requiem launched Feb 27, 2026 on PS5, Xbox, PC, and Switch 2. Standard $69.99. If you're a survival-horror fan, this is the one. #ResidentEvil #RE9"
+    },
+    {
+      "id": "fb-004",
+      "sent": false,
+      "message": "Call of Duty: Modern Warfare 4 is live (Oct 23, 2026) on PS5, Xbox, PC, and Switch 2. Standard $69.99 / Vault $99.99. #CallOfDuty #MW4"
+    },
+    {
+      "id": "fb-005",
+      "sent": false,
+      "message": "I built a 20-in-1 micro-app bundle for freelancers, 3D-printing makers, and creators \u2014 finance calculators, quote tools, and home utilities. $29, instant download, works offline. Link in comments. #Freelance #DigitalProducts"
+    },
+    {
+      "id": "fb-006",
+      "sent": false,
+      "message": "Freelancers: can you see how many months of cash you actually have? This single-file tool calculates runway, break-even revenue, and months to break-even. No account, no tracking. $15. #FreelanceLife"
+    },
+    {
+      "id": "fb-007",
+      "sent": false,
+      "message": "New: 3D Printing Fit & Tolerance Cheat Sheet for FDM and resin. Stop guessing clearances \u2014 get the numbers that print right the first time. $5 instant download. #3DPrinting"
+    },
+    {
+      "id": "fb-008",
+      "sent": false,
+      "message": "ANASHA BREENAS\u2122 \u2014 an original luxury fashion house. Obsidian, gold, and structured silhouettes. Private, Signature, and Architect collections are in pre-launch. Join the waitlist for first access. #Fashion #Luxury"
+    },
+    {
+      "id": "fb-009",
+      "sent": false,
+      "message": "Reality check for new game resellers: buying new AAA games at MSRP to flip them usually loses money after fees and shipping. The math is on the site. Sell what you own, or use affiliate links \u2014 don't buy inventory first. #ResellerTips"
+    },
+    {
+      "id": "fb-010",
+      "sent": false,
+      "message": "Tekron Gaming is live: verified release info, real prices, and instant digital tools. No hype, no fake stock. Check it out. #Gaming #DigitalTools"
+    },
+    {
+      "id": "facebook-0001",
+      "sent": false,
+      "topic": "gta6",
+      "message": "Grand Theft Auto VI\n\nReleased Nov 19, 2026. Standard $79.99, Ultimate $99.99. No PC version announced. Boxed edition is a code, not a disc.\n\n$79.99 - instant download.\n\nhttps://www.rockstargames.com/VI\n\n#Freelance #DigitalTools #Gaming"
+    },
+    {
+      "id": "facebook-0002",
+      "sent": false,
+      "topic": "nba2k27",
+      "message": "NBA 2K27\n\nReleased Sep 4, 2026. Standard $69.99, Deluxe $99.99, Ultra $149.99.\n\n$69.99 - instant download.\n\nhttps://nba.2k.com/\n\n#Freelance #DigitalTools #Gaming"
+    },
+    {
+      "id": "facebook-0003",
+      "sent": false,
+      "topic": "re9",
+      "message": "Resident Evil Requiem\n\nReleased Feb 27, 2026. Standard $69.99, Deluxe $79.99. PC via Steam and Epic.\n\n$69.99 - instant download.\n\nhttps://www.residentevil.com/requiem/\n\n#Freelance #DigitalTools #Gaming"
+    },
+    {
+      "id": "facebook-0004",
+      "sent": false,
+      "topic": "codmw4",
+      "message": "Call of Duty: Modern Warfare 4\n\nReleased Oct 23, 2026. Standard $69.99, Vault $99.99.\n\n$69.99 - instant download.\n\nhttps://www.callofduty.com/\n\n#Freelance #DigitalTools #Gaming"
+    }
+  ],
+  "cursor": 4,
+  "next_id": 5
+}

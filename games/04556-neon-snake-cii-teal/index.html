@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Snake CII - Teal</title>
+<style>
+:root{--bg:#0a1214;--fg:#e6fbff;--accent:#2dd4bf;--panel:#102023;--muted:#7fa8a3}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:18px}
+header{text-align:center;margin-bottom:10px}
+h1{margin:0;font-size:clamp(22px,5vw,34px);letter-spacing:.4px}
+.sub{color:var(--muted);margin:6px 0 0;font-size:14px}
+main{width:100%;max-width:600px}
+.panel{background:var(--panel);border:1px solid #ffffff22;border-radius:16px;padding:16px;box-shadow:0 12px 40px #0007}
+.bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.pill{background:#ffffff10;border:1px solid #ffffff22;border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+.pill b{color:var(--accent)}
+button{cursor:pointer;font:inherit}
+.btn{background:var(--accent);color:#0b0b10;border:0;border-radius:10px;padding:11px 20px;font-weight:800}
+.btn.sec{background:#ffffff18;color:var(--fg);border:1px solid #ffffff33}
+.center{text-align:center}
+.grid{display:grid;gap:8px;justify-content:center}
+footer{color:var(--muted);font-size:12px;margin-top:18px;text-align:center}
+canvas{display:block;margin:0 auto;background:#0b0b10;border-radius:12px;max-width:100%;height:auto;touch-action:none}
+#pw{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:18px;background:#000000cc;backdrop-filter:blur(6px)}
+#pw .pwbox{width:100%;max-width:420px;background:var(--panel);border:1px solid #ffffff33;border-radius:18px;padding:22px;text-align:center;box-shadow:0 20px 60px #000a}
+.pwtag{display:inline-block;font-size:11px;letter-spacing:2px;font-weight:800;color:#0b0b10;background:var(--accent);border-radius:999px;padding:4px 12px}
+#pw h2{margin:12px 0 6px;font-size:22px}
+#pw p{color:var(--muted);font-size:14px;line-height:1.45;margin:0 0 12px}
+#pwcode{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #ffffff33;background:#00000055;color:var(--fg);font:inherit;text-align:center;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+#pwmsg{min-height:20px;font-size:13px;color:var(--accent)}
+#pw .pwbuy{font-size:12px;margin:8px 0 0}
+#pw a{color:var(--accent)}
+</style></head><body>
+<header><h1>Neon Snake CII - Teal</h1><p class="sub">Classic snake on a 25x25 board.</p></header>
+<main><div class="panel"><div class="bar"><div class="pill">Score <b id="score">0</b></div><div class="pill">Best <b id="best">0</b></div></div>
+<canvas id="c" width="400" height="400"></canvas>
+<p class="center" id="msg">Press Start or an arrow key.</p>
+<p class="center"><button class="btn" id="start">Start</button> <button class="btn sec" id="pause">Pause</button></p></div></main>
+<footer>Tekron Mini-Games &middot; paid offline mini-game</footer>
+<div id="pw"><div class="pwbox"><span class="pwtag">PAY TO PLAY</span><h2>Access code required</h2><p>This game is a paid product. Enter the code from your purchase receipt to unlock it on this device.</p><input id="pwcode" autocomplete="off" spellcheck="false" placeholder="TK-XXXXXX-XXXX"><button class="btn" id="pwbtn">Unlock game</button><p id="pwmsg"></p><p class="pwbuy">No code yet? <a href="https://payhip.com/reachhigherthanbefore" target="_blank" rel="noopener">Buy access</a></p></div></div>
+<script>/* pay-to-play gate */
+(function(){
+var KEY='tekron_unlock_v1';
+function h(s){var x=5381;for(var i=0;i<s.length;i++){x=((x<<5)+x+s.charCodeAt(i))>>>0}return x}
+function ok(c){c=String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length===12&&c.slice(0,2)==='TK')c=c.slice(2);if(c.length!==10)return false;var t=h(c.slice(0,6)).toString(36).toUpperCase();while(t.length<4)t='0'+t;return c.slice(6)===t.slice(-4)}
+var gate=document.getElementById('pw'),msg=document.getElementById('pwmsg'),inp=document.getElementById('pwcode');
+function setLocked(on){window.__locked=on;document.documentElement.classList.toggle('pwlocked',on);gate.style.display=on?'flex':'none'}
+window.__unlock=function(c){if(ok(c)){try{localStorage.setItem(KEY,String(c).toUpperCase().replace(/[^A-Z0-9]/g,''))}catch(e){}setLocked(false);return true}return false};
+var saved='';try{saved=localStorage.getItem(KEY)||''}catch(e){}
+setLocked(!ok(saved));
+document.getElementById('pwbtn').addEventListener('click',function(){
+  if(window.__unlock(inp.value)){msg.textContent='Unlocked - have fun!'}else{msg.textContent='Invalid code. Check your receipt or buy access below.'}
+});
+inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('pwbtn').click()}});
+function block(e){if(window.__locked){var t=e.target;if(t&&t.nodeType===1&&gate.contains(t))return;e.stopImmediatePropagation();e.preventDefault()}}
+window.addEventListener('keydown',block,true);
+window.addEventListener('pointerdown',block,true);
+window.addEventListener('click',block,true);
+})();
+const cv=document.getElementById('c'),x=cv.getContext('2d'),N=25,S=400/N;
+let snake,dir={x:1,y:0},nextDir,food,score,timer=null,paused=false,over=true;
+let best=+localStorage.getItem('snake_04556')||0;
+function speed(){return Math.max(60,141-Math.floor(score/50)*8)}
+function place(){do{food={x:(Math.random()*N)|0,y:(Math.random()*N)|0};}while(snake.some(function(s){return s.x===food.x&&s.y===food.y;}));}
+function upd(){document.getElementById('score').textContent=score;document.getElementById('best').textContent=best;}
+function reset(){snake=[{x:(N/2)|0,y:(N/2)|0}];snake.push({x:snake[0].x-1,y:snake[0].y});snake.push({x:snake[0].x-2,y:snake[0].y});dir={x:1,y:0};nextDir=dir;score=0;paused=false;over=false;place();upd();clearInterval(timer);timer=setInterval(tick,speed());document.getElementById('msg').textContent='Go!';draw();}
+function tick(){if(paused)return;dir=nextDir;const h={x:snake[0].x+dir.x,y:snake[0].y+dir.y};
+if(h.x<0||h.y<0||h.x>=N||h.y>=N||snake.some(function(s){return s.x===h.x&&s.y===h.y;}))return end();
+snake.unshift(h);if(h.x===food.x&&h.y===food.y){score+=10;if(score>best){best=score;localStorage.setItem('snake_04556',best)}place();clearInterval(timer);timer=setInterval(tick,speed());}else snake.pop();upd();draw();}
+function end(){over=true;clearInterval(timer);draw();document.getElementById('msg').textContent='Game over! Score '+score+'.';}
+function draw(){x.fillStyle='#0b0b10';x.fillRect(0,0,400,400);x.strokeStyle='#ffffff10';for(let i=0;i<=N;i++){x.beginPath();x.moveTo(i*S,0);x.lineTo(i*S,400);x.stroke();x.beginPath();x.moveTo(0,i*S);x.lineTo(400,i*S);x.stroke();}
+x.fillStyle='#ef4444';x.beginPath();x.arc(food.x*S+S/2,food.y*S+S/2,Math.max(4,S*0.4),0,7);x.fill();
+snake.forEach(function(s,i){x.fillStyle=i?"#2dd4bf":"#2dd4bf";x.beginPath();x.roundRect(s.x*S+1,s.y*S+1,S-2,S-2,5);x.fill();});
+x.fillStyle='#fff';const ex=snake[0].x*S+(dir.x?(dir.x>0?S*0.65:S*0.2):S*0.35),ey=snake[0].y*S+(dir.y?(dir.y>0?S*0.65:S*0.2):S*0.35);x.beginPath();x.arc(ex,ey,Math.max(2,S*0.1),0,7);x.fill();
+if(paused&&!over){x.fillStyle='#0009';x.fillRect(0,0,400,400);x.fillStyle='#fff';x.font='bold 30px sans-serif';x.textAlign='center';x.fillText('PAUSED',200,200);}}
+const KEYS={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0],w:[0,-1],s:[0,1],a:[-1,0],d:[1,0],W:[0,-1],S:[0,1],A:[-1,0],D:[1,0]};
+addEventListener('keydown',function(e){if(KEYS[e.key]){e.preventDefault();if(over)reset();const n=KEYS[e.key];if(n[0]!==-dir.x||n[1]!==-dir.y)nextDir={x:n[0],y:n[1]};}else if(e.key===' '){e.preventDefault();reset();}});
+function togglePause(){if(over)return;paused=!paused;draw();}
+document.getElementById('start').onclick=reset;document.getElementById('pause').onclick=togglePause;
+snake=[{x:10,y:10},{x:9,y:10}];food={x:15,y:10};upd();draw();</script>
+</body></html>

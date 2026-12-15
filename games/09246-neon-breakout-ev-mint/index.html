@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Breakout EV - Mint</title>
+<style>
+:root{--bg:#0d1410;--fg:#eafff2;--accent:#4ade80;--panel:#13231a;--muted:#8fb39d}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:18px}
+header{text-align:center;margin-bottom:10px}
+h1{margin:0;font-size:clamp(22px,5vw,34px);letter-spacing:.4px}
+.sub{color:var(--muted);margin:6px 0 0;font-size:14px}
+main{width:100%;max-width:600px}
+.panel{background:var(--panel);border:1px solid #ffffff22;border-radius:16px;padding:16px;box-shadow:0 12px 40px #0007}
+.bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.pill{background:#ffffff10;border:1px solid #ffffff22;border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+.pill b{color:var(--accent)}
+button{cursor:pointer;font:inherit}
+.btn{background:var(--accent);color:#0b0b10;border:0;border-radius:10px;padding:11px 20px;font-weight:800}
+.btn.sec{background:#ffffff18;color:var(--fg);border:1px solid #ffffff33}
+.center{text-align:center}
+.grid{display:grid;gap:8px;justify-content:center}
+footer{color:var(--muted);font-size:12px;margin-top:18px;text-align:center}
+canvas{display:block;margin:0 auto;background:#0b0b10;border-radius:12px;max-width:100%;height:auto;touch-action:none}
+#pw{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:18px;background:#000000cc;backdrop-filter:blur(6px)}
+#pw .pwbox{width:100%;max-width:420px;background:var(--panel);border:1px solid #ffffff33;border-radius:18px;padding:22px;text-align:center;box-shadow:0 20px 60px #000a}
+.pwtag{display:inline-block;font-size:11px;letter-spacing:2px;font-weight:800;color:#0b0b10;background:var(--accent);border-radius:999px;padding:4px 12px}
+#pw h2{margin:12px 0 6px;font-size:22px}
+#pw p{color:var(--muted);font-size:14px;line-height:1.45;margin:0 0 12px}
+#pwcode{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #ffffff33;background:#00000055;color:var(--fg);font:inherit;text-align:center;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+#pwmsg{min-height:20px;font-size:13px;color:var(--accent)}
+#pw .pwbuy{font-size:12px;margin:8px 0 0}
+#pw a{color:var(--accent)}
+</style></head><body>
+<header><h1>Neon Breakout EV - Mint</h1><p class="sub">Smash 3 rows of bricks.</p></header>
+<main><div class="panel"><div class="bar"><div class="pill">Score <b id="score">0</b></div><div class="pill">Lives <b id="lives">3</b></div></div>
+<canvas id="c" width="400" height="400"></canvas>
+<p class="center" id="msg">Move the paddle. Click or press Space to launch.</p>
+<p class="center"><button class="btn" id="start">Start</button></p></div></main>
+<footer>Tekron Mini-Games &middot; paid offline mini-game</footer>
+<div id="pw"><div class="pwbox"><span class="pwtag">PAY TO PLAY</span><h2>Access code required</h2><p>This game is a paid product. Enter the code from your purchase receipt to unlock it on this device.</p><input id="pwcode" autocomplete="off" spellcheck="false" placeholder="TK-XXXXXX-XXXX"><button class="btn" id="pwbtn">Unlock game</button><p id="pwmsg"></p><p class="pwbuy">No code yet? <a href="https://payhip.com/reachhigherthanbefore" target="_blank" rel="noopener">Buy access</a></p></div></div>
+<script>/* pay-to-play gate */
+(function(){
+var KEY='tekron_unlock_v1';
+function h(s){var x=5381;for(var i=0;i<s.length;i++){x=((x<<5)+x+s.charCodeAt(i))>>>0}return x}
+function ok(c){c=String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length===12&&c.slice(0,2)==='TK')c=c.slice(2);if(c.length!==10)return false;var t=h(c.slice(0,6)).toString(36).toUpperCase();while(t.length<4)t='0'+t;return c.slice(6)===t.slice(-4)}
+var gate=document.getElementById('pw'),msg=document.getElementById('pwmsg'),inp=document.getElementById('pwcode');
+function setLocked(on){window.__locked=on;document.documentElement.classList.toggle('pwlocked',on);gate.style.display=on?'flex':'none'}
+window.__unlock=function(c){if(ok(c)){try{localStorage.setItem(KEY,String(c).toUpperCase().replace(/[^A-Z0-9]/g,''))}catch(e){}setLocked(false);return true}return false};
+var saved='';try{saved=localStorage.getItem(KEY)||''}catch(e){}
+setLocked(!ok(saved));
+document.getElementById('pwbtn').addEventListener('click',function(){
+  if(window.__unlock(inp.value)){msg.textContent='Unlocked - have fun!'}else{msg.textContent='Invalid code. Check your receipt or buy access below.'}
+});
+inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('pwbtn').click()}});
+function block(e){if(window.__locked){var t=e.target;if(t&&t.nodeType===1&&gate.contains(t))return;e.stopImmediatePropagation();e.preventDefault()}}
+window.addEventListener('keydown',block,true);
+window.addEventListener('pointerdown',block,true);
+window.addEventListener('click',block,true);
+})();
+const cv=document.getElementById('c'),z=cv.getContext('2d'),W=400,H=400;
+let paddle={w:80,h:10,x:160,y:380},ball={x:200,y:360,dx:0,dy:0,r:6},bricks=[],score=0,lives=3,running=false;
+const ROWS=3,COLS=6,BH=16,BW=W/COLS-6;
+function buildBricks(){bricks=[];for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++)bricks.push({x:c*(BW+6)+3,y:50+r*(BH+6),w:BW,h:BH,alive:true});}
+function resetBall(){ball.x=paddle.x+paddle.w/2;ball.y=paddle.y-ball.r-2;ball.dx=0;ball.dy=0;}
+function start(){buildBricks();score=0;lives=3;running=true;paddle.x=160;resetBall();document.getElementById('score').textContent='0';document.getElementById('lives').textContent='3';document.getElementById('msg').textContent='Move the paddle. Click or press Space to launch.';draw();}
+function launch(){if(!running||ball.dy)return;ball.dx=2.8;ball.dy=-2.8;document.getElementById('msg').textContent='';}
+function move(e){const r=cv.getBoundingClientRect();const cx=(e.touches?e.touches[0].clientX:e.clientX)-r.left;paddle.x=Math.max(0,Math.min(W-paddle.w,cx*W/r.width-paddle.w/2));}
+cv.addEventListener('mousemove',move);cv.addEventListener('touchmove',function(e){e.preventDefault();move(e);},{passive:false});
+cv.addEventListener('click',launch);
+addEventListener('keydown',function(e){if(e.key===' '){e.preventDefault();launch();}});
+function step(){if(!running)return;
+if(ball.dy){ball.x+=ball.dx;ball.y+=ball.dy;
+if(ball.x<ball.r||ball.x>W-ball.r)ball.dx*=-1;
+if(ball.y<ball.r)ball.dy*=-1;
+if(ball.y>H){lives--;document.getElementById('lives').textContent=lives;if(lives<=0){running=false;document.getElementById('msg').textContent='Game over! Score '+score+'.';}else{resetBall();document.getElementById('msg').textContent='Click to launch again.';}}
+if(ball.y+ball.r>=paddle.y&&ball.y<paddle.y+paddle.h&&ball.x>paddle.x&&ball.x<paddle.x+paddle.w&&ball.dy>0){ball.dy*=-1;ball.dx=((ball.x-(paddle.x+paddle.w/2))/(paddle.w/2))*3;}
+bricks.forEach(function(b){if(!b.alive)return;if(ball.x>b.x-ball.r&&ball.x<b.x+b.w+ball.r&&ball.y>b.y-ball.r&&ball.y<b.y+b.h+ball.r){b.alive=false;ball.dy*=-1;score+=10;document.getElementById('score').textContent=score;}});}
+draw();requestAnimationFrame(function loop(){step();requestAnimationFrame(loop);});}
+function draw(){z.fillStyle='#0b0b10';z.fillRect(0,0,W,H);
+bricks.forEach(function(b){if(!b.alive)return;z.fillStyle="#4ade80";z.fillRect(b.x,b.y,b.w,b.h);});
+z.fillStyle='#fff';z.fillRect(paddle.x,paddle.y,paddle.w,paddle.h);
+z.beginPath();z.arc(ball.x,ball.y,ball.r,0,7);z.fill();}
+document.getElementById('start').onclick=start;buildBricks();draw();</script>
+</body></html>
