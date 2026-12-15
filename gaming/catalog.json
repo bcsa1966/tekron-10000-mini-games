@@ -201,14 +201,12 @@
       "brand": "Tekron Mini-Games",
       "category": "Digital Tools",
       "platform": "Web browser (any device)",
-      "price": 9.99,
-      "badge": "10,000 GAMES",
+      "price": 39.99,
+      "badge": "$39.99",
       "type": "digital",
-      "url": "https://payhip.com/reachhigherthanbefore",
+      "url": "https://payhip.com/b/41k03",
       "desc": "10,000 paid mini-games in 8 genres (reaction, memory, math quiz, snake, whack-a-mole, Simon, tic-tac-toe, breakout). Buy once — one access code unlocks every game on your device, forever. No downloads, no ads.",
-      "accent": "#f2c14e",
-      "price_status": "PLACEHOLDER PRICE ($9.99) — OWNER REVIEW REQUIRED before launch",
-      "product_url_status": "PLACEHOLDER URL — replace with the real Payhip product URL before launch"
+      "accent": "#f2c14e"
     }
   ]
 }

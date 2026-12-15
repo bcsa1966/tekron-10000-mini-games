@@ -10,7 +10,7 @@ pay-to-play mini-games. Read this before touching the games.
 | 10,000-game library (**deployed set**, audit-passed) | `WEBSITE\games\` (this repo), source `Documents\tekron-agent\workspace\games_10000\` | 10,000 games — **0 audit failures** (see §Audit) |
 | 1,000-game library (backup) | `tekron-backups\games_1000_deployed_2026-12-14\` + source `games_1000\` | 1,000 games, superseded |
 | Manifest (source of truth) | `MANIFEST.csv` in each library | `index,type,title,theme,param,path` |
-| Storefront bundle item | `gaming\catalog.json` + `TEKRON_GAMING\storefront\catalog.json` | id `tekron-10000-games`, **$9.99 PLACEHOLDER — owner review** |
+| Storefront bundle item | `gaming\catalog.json` + `TEKRON_GAMING\storefront\catalog.json` | id `tekron-10000-games`, LIVE $39.99, https://payhip.com/b/41k03 |
 | Access keys (250) | `games_1000\access_codes.csv` / `games_10000\access_codes.csv` | **NEVER publish or commit; absent from `WEBSITE\`** |
 
 ## Audit (run 2026-12-14 — all passed, 0 failures)
@@ -120,20 +120,7 @@ sample game `00001-quick-tap-i-gold/` 200 with paywall gate present.
    shows the 10,000 bundle, `games\` plays a game, paywall accepts a
    real issued code (agent verified HTTP 200s + paywall markup late
    2026-12-15; interactive play-through is yours to confirm).
-4. **Payhip product (owner upload required - no API exists for product
-   creation; see `tekron-backups\PAYHIP_LISTING_TEK.txt` for the exact
-   copy-paste listing text):** NO existing mini-games
-   listing exists to update (11 LIVE products in
-   `TEKRON_GAMING\products\PRODUCT_CATALOG.csv`; the only bundle is the
-   '20-in-1 Micro-Apps Bundle' $29 `ukIpB`, not games). Package ready:
-   `C:\Users\sprub\tekron-backups\payhip-tekron-10000-mini-games.zip`
-   (10,003 entries incl. README-PLAY-FIRST.txt, 29.77 MiB, access codes
-   EXCLUDED, verified NONE). Create a NEW digital product uploading
-   that ZIP, set the real price (replace the $9.99 placeholder), get
-   the actual `https://payhip.com/b/<code>` URL, then paste it into
-   both `catalog.json` files (`url` of `tekron-10000-games`), delete
-   the `price_status` / `product_url_status` placeholder fields,
-   commit + push. Agent has NOT published anything or changed price.
+4. ~~Payhip product~~ DONE 2026-12-15: agent created the product in the owner's signed-in Payhip session (no API exists for product creation). **LIVE: https://payhip.com/b/41k03** - 'Tekron 10,000 Mini-Games - Lifetime Bundle', $39.99, Visible, ZIP attached (payhip-tekron-10000-mini-games.zip, 29.8 MB, access codes EXCLUDED), full description set. Both catalog.json files now carry the real URL + $39.99 (placeholder fields removed). Owner may change price anytime in Payhip; after each sale, email the next unused code from access_codes.csv and mark it used + order_ref (see tekron-backups\PAYHIP_LISTING_TEK.txt).
 5. **Optional social:** add the META/X/LinkedIn/etc. secrets from
    `SOCIAL_SETUP.md` under Settings -> Secrets and variables -> Actions
    so the Social agent can post; until then it cleanly skips.
