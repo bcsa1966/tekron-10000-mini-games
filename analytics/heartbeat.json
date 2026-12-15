@@ -1,0 +1,73 @@
+{
+  "last_run_utc": "2026-12-15T03:13:46Z",
+  "payhip": {
+    "status": "blocked",
+    "reachable": null,
+    "http_code": 403,
+    "url": "https://payhip.com/reachhigherthanbefore",
+    "note": "bot-protection may block automated checks; 403 does not mean the store is down"
+  },
+  "headline_count": 15,
+  "headlines": [
+    {
+      "source": "IGN",
+      "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
+      "link": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
+      "date": "Tue, 15 Dec 2026 00:43:38 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+      "link": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "date": "Tue, 15 Dec 2026 00:17:02 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
+      "link": "https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
+      "date": "Mon, 14 Dec 2026 21:42:22 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Infinity Ward Co-Studio Head Jack O'Hara Talks Call of Duty Live-Service, Remasters, and Much More",
+      "link": "https://www.ign.com/articles/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-live-service-remasters-and-much-more",
+      "date": "Mon, 14 Dec 2026 21:04:11 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Former Claire Redfield Actor Alyson Court Faces Backlash Over Shady Tweet Toward Character's New Resident Evil Veronica Performer",
+      "link": "https://www.ign.com/articles/former-claire-redfield-actor-alyson-court-faces-backlash-over-shady-tweet-toward-characters-new-resident-evil-veronica-performer",
+      "date": "Mon, 14 Dec 2026 19:09:43 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "You Can Now Preorder The Stunning Duskbloods Limited Edition Nintendo Switch 2 In The UK",
+      "link": "https://www.ign.com/articles/duskbloods-limited-edition-nintendo-switch-2-preorders-uk",
+      "date": "Mon, 14 Dec 2026 16:27:51 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
+      "link": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
+      "date": "Mon, 14 Dec 2026 16:24:32 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 Players Have Already Found a Way To Break the Game's Physics and Go Flying Into the Air",
+      "link": "https://www.ign.com/articles/gta-6-exploit-flying-physics-broken",
+      "date": "Mon, 14 Dec 2026 15:53:10 +0000"
+    },
+    {
+      "source": "PC Gamer",
+      "title": "Steam Frame owner uses Gemini to fix 6 GHz wireless connection issues, hardware writer forced to admit AI can be useful sometimes once again",
+      "link": "https://www.pcgamer.com/hardware/vr-hardware/steam-frame-owner-uses-gemini-to-fix-6-ghz-wireless-connection-issues-hardware-writer-forced-to-admit-ai-can-be-useful-sometimes-once-again/",
+      "date": "Mon, 14 Dec 2026 17:59:07 +0000"
+    },
+    {
+      "source": "PC Gamer",
+      "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
+      "link": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+      "date": "Mon, 14 Dec 2026 01:00:46 +0000"
+    }
+  ]
+}
