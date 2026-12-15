@@ -1442,8 +1442,11 @@
       "image_path": "C:\\Users\\sprub\\WEBSITE\\queue\\images\\anasha-anasha-breenas-quilted-handbag.png",
       "link": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-quilted-handbag",
       "board": "Ana Breeze Performance",
-      "sent": false,
-      "source": "anasha-full-catalog"
+      "sent": true,
+      "source": "anasha-full-catalog",
+      "sent_at_utc": "2026-12-15T06:15:24Z",
+      "remote_id": "https://www.pinterest.com/sprubry/ (Pin: Anasha Breenas Quilted Handbag 89.99, board Ana Breeze Performance)",
+      "post_result": "POSTED via Pinterest Pin Builder UI automation (title/link/desc verified in builder pre-publish), VERIFIED sighted on profile sprubry Created grid (Anasha Breenas Quilted Handbag 89.99)"
     },
     {
       "id": "pinterest-anasha-breenas-sherpa-blanket-001",
@@ -1591,8 +1594,11 @@
       "image_path": "C:\\Users\\sprub\\WEBSITE\\queue\\images\\anasha-anasha-breenas-signature-mug.png",
       "link": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-signature-mug",
       "board": "Ana Breeze Performance",
-      "sent": false,
-      "source": "anasha-full-catalog"
+      "sent": true,
+      "source": "anasha-full-catalog",
+      "sent_at_utc": "2026-12-15T06:17:01Z",
+      "remote_id": "https://www.pinterest.com/sprubry/ (Pin: Anasha Breenas Signature Mug 24.99, board Ana Breeze Performance)",
+      "post_result": "POSTED via Pinterest Pin Builder UI automation (title/link/desc verified in builder pre-publish), VERIFIED sighted on profile sprubry Created grid (Anasha Breenas Signature Mug 24.99)"
     },
     {
       "id": "pinterest-anasha-breenas-signature-tee-001",
@@ -1616,8 +1622,11 @@
       "image_path": "C:\\Users\\sprub\\WEBSITE\\queue\\images\\anasha-anasha-breenas-signature-tote.png",
       "link": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-signature-tote",
       "board": "Ana Breeze Performance",
-      "sent": false,
-      "source": "anasha-full-catalog"
+      "sent": true,
+      "source": "anasha-full-catalog",
+      "sent_at_utc": "2026-12-15T06:12:14Z",
+      "remote_id": "https://www.pinterest.com/sprubry/ (Pin: Anasha Breenas Signature Tote 34.99, board Ana Breeze Performance)",
+      "post_result": "POSTED via Pinterest Pin Builder UI automation (title/link/desc verified in builder pre-publish), VERIFIED sighted on profile sprubry Created grid (Anasha Breenas Signature Tote 34.99)"
     },
     {
       "id": "pinterest-anasha-breenas-sovereign-cape-gown-001",
@@ -1737,8 +1746,11 @@
       "image_path": "C:\\Users\\sprub\\WEBSITE\\queue\\images\\anasha-anasha-breenas-weekender-bag.png",
       "link": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-weekender-bag",
       "board": "Ana Breeze Performance",
-      "sent": false,
-      "source": "anasha-full-catalog"
+      "sent": true,
+      "source": "anasha-full-catalog",
+      "sent_at_utc": "2026-12-15T06:13:52Z",
+      "remote_id": "https://www.pinterest.com/sprubry/ (Pin: Anasha Breenas Weekender Bag 119.99, board Ana Breeze Performance)",
+      "post_result": "POSTED via Pinterest Pin Builder UI automation (title/link/desc verified in builder pre-publish), VERIFIED sighted on profile sprubry Created grid (Anasha Breenas Weekender Bag 119.99)"
     }
   ]
 }
