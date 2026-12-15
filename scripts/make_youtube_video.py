@@ -7,6 +7,7 @@ skips if ffmpeg is missing. The resulting file is uploaded by social_post.py.
 from __future__ import annotations
 
 import json
+import os
 import pathlib
 import shutil
 import subprocess
