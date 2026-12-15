@@ -175,3 +175,17 @@ local-only, gitignored - CI re-renders it).
   into GitHub himself - never in chat. Then dispatch `social.yml` per
   platform and confirm POSTED (not SKIP). TikTok stays manual.
 
+### Visibility fixes 2026-12-15 (owner: 'game not showing')
+- **Payhip storefront pin:** reordered the dashboard product list
+  (keyboard Space/Arrows on the row drag handle) so
+  'Tekron 10,000 Mini-Games - Lifetime Bundle' is now FIRST on
+  payhip.com/reachhigherthanbefore (verified: storefront link order
+  position 1). Direct page payhip.com/b/41k03 unchanged ($39.99, ZIP,
+  auto license delivery).
+- **Facebook pin:** used the post's 'Actions for this post' (⋯) menu
+  -> 'Pin post' on the AB Johnson profile post. Verified after reload:
+  'Pinned post' marker + headline at top of timeline
+  (facebook.com/profile.php?id=61551487527146). Previously the post
+  only appeared after scrolling (lazy-load), which read as 'not
+  showing'.
+
