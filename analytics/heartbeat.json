@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-16T06:11:41Z",
+  "last_run_utc": "2026-12-16T21:26:59Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -11,39 +11,51 @@
   "headlines": [
     {
       "source": "GameSpot",
-      "title": "GTA 6 Gets A $10 Discount On PS5",
-      "link": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
-      "date": "Tue, 15 Dec 2026 20:29:46 +0000"
+      "title": "GTA 6 Is The Perfect Relationship Litmus Test",
+      "link": "https://www.gamespot.com/articles/gta-6-is-the-perfect-relationship-litmus-test/",
+      "date": "Wed, 16 Dec 2026 17:01:14 +0000"
     },
     {
       "source": "GameSpot",
-      "title": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts",
-      "link": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/",
-      "date": "Tue, 15 Dec 2026 19:49:55 +0000"
-    },
-    {
-      "source": "GameSpot",
-      "title": "The Best Xbox Games Of 2026 According To Metacritic",
-      "link": "https://www.gamespot.com/articles/the-best-xbox-games-of-2026-according-to-metacritic/",
-      "date": "Tue, 15 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "source": "GameSpot",
-      "title": "GTA 6\u2019s Crudest Achievement Is Getting Xbox Players Banned",
-      "link": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/",
-      "date": "Tue, 15 Dec 2026 15:50:54 +0000"
-    },
-    {
-      "source": "GameSpot",
-      "title": "Call Of Duty Dev Infinity Ward Has \u201cDefinitely\u201d Discussed Single-Player Expansions",
-      "link": "https://www.gamespot.com/articles/call-of-duty-dev-infinity-ward-has-definitely-discussed-single-player-expansions/",
-      "date": "Tue, 15 Dec 2026 15:07:51 +0000"
+      "title": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It\u2019s Carnage",
+      "link": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
+      "date": "Wed, 16 Dec 2026 16:14:06 +0000"
     },
     {
       "source": "IGN",
-      "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
-      "link": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
-      "date": "Tue, 15 Dec 2026 19:42:01 +0000"
+      "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
+      "link": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
+      "date": "Wed, 16 Dec 2026 18:10:55 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "What to Expect from GTA 6 in 2027",
+      "link": "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
+      "date": "Wed, 16 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "GTA V Is $9.99 Today Only in Best Buy\u2019s 12 Days of Gaming Sale",
+      "link": "https://www.ign.com/articles/gta-v-is-on-sale-today-only-in-best-buys-12-days-of-gaming-sale",
+      "date": "Wed, 16 Dec 2026 17:20:43 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
+      "link": "https://www.ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits",
+      "date": "Wed, 16 Dec 2026 11:29:36 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point",
+      "link": "https://www.ign.com/articles/missing-chapter-1s-carefree-vibe-in-gta-6-thats-the-point",
+      "date": "Wed, 16 Dec 2026 10:13:06 +0000"
+    },
+    {
+      "source": "PC Gamer",
+      "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
+      "date": "Wed, 16 Dec 2026 16:30:39 +0000"
     },
     {
       "source": "PC Gamer",
@@ -56,18 +68,6 @@
       "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
       "link": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
       "date": "Tue, 15 Dec 2026 20:18:58 +0000"
-    },
-    {
-      "source": "PC Gamer",
-      "title": "Xbox Labs' first project is a faster PC app, which the company claims improves initial load times by up to 60%",
-      "link": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
-      "date": "Tue, 15 Dec 2026 17:38:10 +0000"
-    },
-    {
-      "source": "PC Gamer",
-      "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
-      "date": "Tue, 15 Dec 2026 15:00:46 +0000"
     }
   ]
 }
