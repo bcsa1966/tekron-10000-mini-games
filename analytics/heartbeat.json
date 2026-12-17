@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-16T21:26:59Z",
+  "last_run_utc": "2026-12-17T18:08:01Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -7,67 +7,67 @@
     "url": "https://payhip.com/reachhigherthanbefore",
     "note": "bot-protection may block automated checks; 403 does not mean the store is down"
   },
-  "headline_count": 13,
+  "headline_count": 18,
   "headlines": [
     {
       "source": "GameSpot",
-      "title": "GTA 6 Is The Perfect Relationship Litmus Test",
-      "link": "https://www.gamespot.com/articles/gta-6-is-the-perfect-relationship-litmus-test/",
-      "date": "Wed, 16 Dec 2026 17:01:14 +0000"
+      "title": "First Person Fighter Jet Gameplay In GTA 6",
+      "link": "https://www.gamespot.com/videos/first-person-fighter-jet-gameplay-in-gta-6/",
+      "date": "Thu, 17 Dec 2026 18:00:00 +0000"
     },
     {
       "source": "GameSpot",
-      "title": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It\u2019s Carnage",
-      "link": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
-      "date": "Wed, 16 Dec 2026 16:14:06 +0000"
+      "title": "China\u2019s GTA 6 Ban Expands After Taiwan Flag Controversy",
+      "link": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+      "date": "Thu, 17 Dec 2026 16:36:54 +0000"
+    },
+    {
+      "source": "GameSpot",
+      "title": "Witcher 4 Dev \u201cIn Awe\u201d Of GTA 6, Won\u2019t Try To Replicate It",
+      "link": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
+      "date": "Thu, 17 Dec 2026 16:19:16 +0000"
+    },
+    {
+      "source": "GameSpot",
+      "title": "I\u2019ve Stopped Robbing Banks In GTA 6 To Become A Dressmaker, And You Can Too Now That It\u2019s Cheaper Than Ever",
+      "link": "https://www.gamespot.com/articles/ive-stopped-robbing-banks-in-gta-6-to-become-a-dressmaker-and-you-can-too-now-that-its-cheaper-than-ever/",
+      "date": "Thu, 17 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "GameSpot",
+      "title": "The Rock Would Love To Be In A GTA Movie, But Will It Ever Happen?",
+      "link": "https://www.gamespot.com/articles/the-rock-would-love-to-be-in-a-gta-movie-but-will-it-ever-happen/",
+      "date": "Thu, 17 Dec 2026 14:27:27 +0000"
+    },
+    {
+      "source": "GameSpot",
+      "title": "GTA 6 Is The No. 1 Best-Selling Game Of 2026 In The US So Far (See The Rest Here)",
+      "link": "https://www.gamespot.com/gallery/top-20-best-selling-games-of-2026-so-far-in-the-us/2900-7514/",
+      "date": "Wed, 22 Apr 2026 13:00:00 +0000"
+    },
+    {
+      "source": "GameSpot",
+      "title": "GTA 6 And Zelda Basically Carried The US Gaming Industry Through November",
+      "link": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
+      "date": "Thu, 17 Dec 2026 14:00:00 +0000"
     },
     {
       "source": "IGN",
-      "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
-      "link": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
-      "date": "Wed, 16 Dec 2026 18:10:55 +0000"
+      "title": "GTA 6 Trading Card Preorders Open December 18, With Limited Stock Coming to IGN Store",
+      "link": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
+      "date": "Thu, 17 Dec 2026 17:00:00 +0000"
     },
     {
       "source": "IGN",
-      "title": "What to Expect from GTA 6 in 2027",
-      "link": "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
-      "date": "Wed, 16 Dec 2026 18:00:00 +0000"
+      "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
+      "link": "https://www.ign.com/articles/china-bans-gta-6-livestreaming",
+      "date": "Thu, 17 Dec 2026 14:46:57 +0000"
     },
     {
       "source": "IGN",
-      "title": "GTA V Is $9.99 Today Only in Best Buy\u2019s 12 Days of Gaming Sale",
-      "link": "https://www.ign.com/articles/gta-v-is-on-sale-today-only-in-best-buys-12-days-of-gaming-sale",
-      "date": "Wed, 16 Dec 2026 17:20:43 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
-      "link": "https://www.ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits",
-      "date": "Wed, 16 Dec 2026 11:29:36 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point",
-      "link": "https://www.ign.com/articles/missing-chapter-1s-carefree-vibe-in-gta-6-thats-the-point",
-      "date": "Wed, 16 Dec 2026 10:13:06 +0000"
-    },
-    {
-      "source": "PC Gamer",
-      "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
-      "date": "Wed, 16 Dec 2026 16:30:39 +0000"
-    },
-    {
-      "source": "PC Gamer",
-      "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
-      "link": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
-      "date": "Tue, 15 Dec 2026 23:32:02 +0000"
-    },
-    {
-      "source": "PC Gamer",
-      "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
-      "link": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-      "date": "Tue, 15 Dec 2026 20:18:58 +0000"
+      "title": "GTA 6 US Sales Performance Revealed, PS5 and Xbox Series X and S Boost Confirmed",
+      "link": "https://www.ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed",
+      "date": "Thu, 17 Dec 2026 14:00:00 +0000"
     }
   ]
 }
