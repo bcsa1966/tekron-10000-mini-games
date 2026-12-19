@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-18T17:56:36Z",
+  "last_run_utc": "2026-12-19T17:24:49Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -7,7 +7,7 @@
     "url": "https://payhip.com/reachhigherthanbefore",
     "note": "bot-protection may block automated checks; 403 does not mean the store is down"
   },
-  "headline_count": 18,
+  "headline_count": 19,
   "headlines": [
     {
       "source": "GameSpot",
@@ -28,22 +28,34 @@
       "date": "Fri, 18 Dec 2026 16:10:22 +0000"
     },
     {
-      "source": "GameSpot",
-      "title": "GTA 6: 10 Of The Best Lucia Outfits And Where To Find Them",
-      "link": "https://www.gamespot.com/articles/gta-6-10-of-the-best-lucia-outfits-and-where-to-find-them/",
-      "date": "Fri, 18 Dec 2026 15:08:06 +0000"
+      "source": "IGN",
+      "title": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
+      "link": "https://www.ign.com/articles/best-deals-for-december-19-2026",
+      "date": "Sat, 19 Dec 2026 15:17:14 +0000"
     },
     {
-      "source": "GameSpot",
-      "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
-      "link": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
-      "date": "Fri, 18 Dec 2026 14:54:50 +0000"
+      "source": "IGN",
+      "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+      "link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "date": "Sat, 19 Dec 2026 02:25:34 +0000"
     },
     {
-      "source": "GameSpot",
-      "title": "Nexus Mods Has A Message For GTA 6\u2019s Eager Modding Community: Chill",
-      "link": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
-      "date": "Fri, 18 Dec 2026 13:27:06 +0000"
+      "source": "IGN",
+      "title": "Professor Layton and the New World of Steam Review",
+      "link": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
+      "date": "Sat, 19 Dec 2026 01:15:26 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "How to Play the Grand Theft Auto Games in Order",
+      "link": "https://www.ign.com/articles/gta-games-in-order",
+      "date": "Fri, 18 Dec 2026 21:19:00 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
+      "link": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+      "date": "Fri, 18 Dec 2026 21:17:48 +0000"
     },
     {
       "source": "IGN",
@@ -56,18 +68,6 @@
       "title": "'Competition Keeps You Sharp' \u2014 IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
       "link": "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
       "date": "Fri, 18 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
-      "link": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
-      "date": "Fri, 18 Dec 2026 09:17:05 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
-      "link": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
-      "date": "Thu, 17 Dec 2026 22:14:34 +0000"
     }
   ]
 }
