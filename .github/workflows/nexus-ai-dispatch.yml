@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: tekron-repo-write
+  cancel-in-progress: false
+
 jobs:
   dispatch:
     runs-on: ubuntu-latest
@@ -24,15 +28,6 @@ jobs:
           OPENROUTER_MODEL: ${{ secrets.OPENROUTER_MODEL || 'openrouter/free' }}
         run: python scripts/ai_dispatch.py
       - name: Commit analysis
-        shell: bash
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add deal-desk/ai-matches.json deal-desk/ai-matches.md
-          if git diff --staged --quiet; then
-            echo "No analysis changes to commit."
-            exit 0
-          fi
-          git commit -m "chore: nexus AI deal analysis $(date -u +%F-%H%M)"
-          git pull --rebase origin main
-          git push origin HEAD:main
+        env:
+          COMMIT_MESSAGE: "chore: nexus AI deal analysis $(date -u +%F-%H%M)"
+        run: bash scripts/git_push_retry.sh deal-desk/ai-matches.json deal-desk/ai-matches.md

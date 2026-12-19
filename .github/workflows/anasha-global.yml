@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: anasha-global
+  group: tekron-repo-write
   cancel-in-progress: false
 
 jobs:
@@ -35,14 +35,6 @@ jobs:
       # This workflow only regenerates verified local launch assets; it does not publish to platforms.
 
       - name: Commit changed anasha files
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add anasha/global-launch.md anasha/product-catalog-verified.json anasha/queue-boost.json anasha/GLOBAL_STATUS.md
-          if git diff --staged --quiet; then
-            echo "No anasha global changes to commit."
-            exit 0
-          fi
-          git commit -m "chore: refresh anasha global launch assets"
-          git pull --rebase origin ${{ github.ref_name }}
-          git push origin HEAD:${{ github.ref_name }}
+        env:
+          COMMIT_MESSAGE: "chore: refresh anasha global launch assets"
+        run: bash scripts/git_push_retry.sh anasha/global-launch.md anasha/product-catalog-verified.json anasha/queue-boost.json anasha/GLOBAL_STATUS.md

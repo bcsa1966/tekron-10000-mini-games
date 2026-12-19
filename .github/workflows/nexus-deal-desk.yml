@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: nexus-deal-desk
+  group: tekron-repo-write
   cancel-in-progress: false
 
 jobs:
@@ -38,15 +38,6 @@ jobs:
       # - This workflow only discovers public leads; it does not verify deals, send messages, or fabricate contacts.
 
       - name: Commit and push deal desk updates
-        shell: bash
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add deal-desk
-          if git diff --staged --quiet; then
-            echo "No deal desk changes to commit."
-            exit 0
-          fi
-          git commit -m "chore(deal-desk): refresh discovered leads [automated]"
-          git pull --rebase origin main
-          git push origin HEAD:main
+        env:
+          COMMIT_MESSAGE: "chore(deal-desk): refresh discovered leads [automated]"
+        run: bash scripts/git_push_retry.sh deal-desk
