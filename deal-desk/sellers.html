@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seller Intake — Tekron Nexus</title>
+  <style>
+    :root{--bg:#07080c;--panel:#121620;--line:#232a3a;--text:#e8ecf5;--muted:#8b96ad;--gold:#f5b301;--cyan:#38bdf8}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Inter,system-ui,sans-serif}
+    .wrap{width:min(900px,92vw);margin:0 auto;padding:40px 0} h1{margin:0 0 8px} .muted{color:var(--muted);line-height:1.6}
+    .card{background:#121620;border:1px solid var(--line);border-radius:14px;padding:22px;margin:16px 0}
+    label{display:block;margin:12px 0 4px;font-weight:600} input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #334;background:#0d1017;color:var(--text)}
+    textarea{min-height:90px} .btn{display:inline-block;background:var(--gold);color:#111;font-weight:800;padding:12px 18px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;margin-top:14px}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px} @media(max-width:700px){.row{grid-template-columns:1fr}} a{color:var(--cyan)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="./index.html">← Deal Desk</a></p>
+    <h1>Seller / Supplier Intake</h1>
+    <p class="muted">List what you sell or supply. Tekron Nexus matches you with qualified buyers worldwide. Any broker fee is agreed in writing before introduction.</p>
+    <div class="card">
+      <form id="f">
+        <div class="row"><div><label>Full name *</label><input name="name" required></div><div><label>Company *</label><input name="company" required></div></div>
+        <div class="row"><div><label>Email *</label><input name="email" type="email" required></div><div><label>Phone/WhatsApp</label><input name="phone"></div></div>
+        <div class="row"><div><label>Country *</label><input name="country" required></div><div><label>Category *</label>
+          <select name="category" required><option value="">Select...</option><option>Commercial/industrial equipment</option><option>Wholesale/bulk inventory</option><option>Real estate/property</option><option>Business for sale/acquisition</option><option>Manufacturer/distributor/supplier</option><option>Government/private contract</option><option>Import/export</option><option>Services/partnership/licensing</option><option>Other</option></select></div></div>
+        <label>What are you selling/offering? *</label><textarea name="offer" required placeholder="Products/services, specs, quantity/capacity, condition, certifications, location..."></textarea>
+        <div class="row"><div><label>Price / terms</label><input name="price"></div><div><label>Availability / timeline *</label><input name="timeline" required></div></div>
+        <div class="row"><div><label>Minimum order / deal size</label><input name="moq"></div><div><label>Can provide proof of ownership/authority?</label><select name="proof"><option>Yes</option><option>In progress</option><option>No</option></select></div></div>
+        <label>Additional details</label><textarea name="details" placeholder="Export capability, regions served, documents available, etc."></textarea>
+        <label><input type="checkbox" required style="width:auto"> I confirm I am authorized to offer this and agree to be contacted about qualified buyer matches.</label>
+        <button class="btn" type="submit">Generate Seller Intake Email</button>
+      </form>
+      <p class="muted" id="msg" style="margin-top:12px"></p>
+    </div>
+  </main>
+  <script>
+    document.getElementById('f').addEventListener('submit', function(e){
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(e.target).entries());
+      const body = `SELLER INTAKE (Tekron Nexus)\n\nName: ${d.name}\nCompany: ${d.company}\nEmail: ${d.email}\nPhone: ${d.phone||''}\nCountry: ${d.country}\nCategory: ${d.category}\nOffer: ${d.offer}\nPrice/terms: ${d.price||''}\nTimeline: ${d.timeline}\nMOQ/deal size: ${d.moq||''}\nProof/authority: ${d.proof||''}\nDetails: ${d.details||''}\n\nSource: deal-desk seller intake`;
+      window.location.href = `mailto:tekronrobotics@gmail.com?subject=${encodeURIComponent('SELLER INTAKE: '+d.category+' - '+d.country)}&body=${encodeURIComponent(body)}`;
+      document.getElementById('msg').textContent = 'Your email client was opened with the intake details. If it did not open, email tekronrobotics@gmail.com with the same info.';
+    });
+  </script>
+</body>
+</html>

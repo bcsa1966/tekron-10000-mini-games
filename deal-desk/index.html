@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tekron Nexus — Global Deal Desk</title>
+  <style>
+    :root{--bg:#07080c;--panel:#121620;--line:#232a3a;--text:#e8ecf5;--muted:#8b96ad;--gold:#f5b301;--cyan:#38bdf8;--ok:#22c55e;--warn:#f59e0b}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 500px at 10% -10%,rgba(245,179,1,.09),transparent 60%),var(--bg);color:var(--text);font-family:"Segoe UI",Inter,system-ui,sans-serif}
+    .wrap{width:min(1100px,92vw);margin:0 auto;padding:44px 0}h1{margin:0 0 8px;font-size:clamp(28px,5vw,46px)}h2{margin-top:0}.tag{font-size:11px;color:var(--gold);letter-spacing:2px;font-weight:800}
+    .muted{color:var(--muted);line-height:1.7}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:22px 0}
+    .card{background:linear-gradient(180deg,var(--panel),#0d1017);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--text);display:block}
+    .card:hover{border-color:var(--gold)}.card h2{font-size:19px;margin:8px 0}.card p{color:var(--muted);font-size:14px;margin:0;line-height:1.6}
+    .card .go{display:inline-block;color:var(--gold);font-weight:700;margin-top:12px;font-size:13px}.badge{font-size:10px;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--cyan)}
+    .rules{background:#0d1017;border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:20px}.rules ol{color:var(--muted);line-height:1.9}
+    .warn{border-left:4px solid var(--warn);background:#1a1608;color:#fcd34d;padding:12px 14px;border-radius:8px;margin-top:16px}
+    a{color:var(--cyan)}footer{border-top:1px solid var(--line);margin-top:34px;padding-top:18px;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="tag">TEKRON NEXUS · WORLDWIDE BROKERAGE</p>
+    <h1>Global Deal Desk</h1>
+    <p class="muted">Tekron Nexus matches real buyers and sellers worldwide, verifies both sides, agrees a written referral / introduction / success fee before any introduction, and tracks every deal to close. This is a brokerage desk — not a storefront for Tekron products.</p>
+
+    <div class="grid">
+      <a class="card" href="./buyers.html"><span class="badge">BUYERS</span><h2>I want to buy / source</h2><p>Submit a requirement. We find verified sellers and suppliers globally. No fee to submit.</p><span class="go">Buyer intake →</span></a>
+      <a class="card" href="./sellers.html"><span class="badge">SELLERS</span><h2>I want to sell / supply</h2><p>List what you offer. We match you to qualified buyers. Fee agreed in writing first.</p><span class="go">Seller intake →</span></a>
+      <a class="card" href="./manufacturers.html"><span class="badge">ENGINEERING</span><h2>Manufacturing partner</h2><p>Concept-stage Tekron products. Non-confidential inquiry first, signed NDA before any CAD.</p><span class="go">Partner intake →</span></a>
+      <a class="card" href="./pipeline.html"><span class="badge">LIVE</span><h2>Deal pipeline</h2><p>Cloud-updated board: intake → qualified → matched → negotiation → closed. Verified records only.</p><span class="go">Open pipeline →</span></a>
+      <a class="card" href="./daily-report.md"><span class="badge">AUTOMATED</span><h2>Discovery report</h2><p>Public leads found by the cloud agent every 6 hours. Clearly marked unverified.</p><span class="go">Read report →</span></a>
+      <a class="card" href="./outreach-drafts.md"><span class="badge">AUTOMATED</span><h2>Outreach drafts</h2><p>Factual, non-spammy intro templates generated for top leads. No invented contacts.</p><span class="go">Read drafts →</span></a>
+      <a class="card" href="./ai-matches.md"><span class="badge">AI</span><h2>Match analysis</h2><p>Candidate buyer/seller pairs scored by the cloud agent. Candidates are not deals.</p><span class="go">Read analysis →</span></a>
+      <a class="card" href="./README.md"><span class="badge">HOW IT WORKS</span><h2>Operating rules</h2><p>How the desk runs 24/7 in GitHub Actions with the laptop off, and what still needs owner approval.</p><span class="go">Read rules →</span></a>
+    </div>
+
+    <div class="rules">
+      <h2>Fee &amp; verification rules</h2>
+      <ol>
+        <li>Submit an inquiry — no fee, no obligation.</li>
+        <li>We verify identity, authority, and that the asset/service is real. Public leads are only leads until verified.</li>
+        <li>A written referral / introduction / success fee agreement is signed <b>before</b> any introduction.</li>
+        <li>We introduce the matched parties and track the deal through negotiation to close.</li>
+        <li>Fee becomes due exactly as the written agreement states. No verbal fee claims.</li>
+      </ol>
+    </div>
+
+    <div class="warn"><strong>IP protection:</strong> Tekron product work uses a non-confidential capability inquiry first. Confidential briefs, drawings, and CAD are released only after an authorized representative signs an NDA. No AI may forge a signature or claim a CAD package is complete.</div>
+
+    <footer>Tekron Robotics LLC / Tekron Nexus. <a href="../">← Back to hub</a> · <a href="../ops/">Command Center</a></footer>
+  </main>
+</body>
+</html>

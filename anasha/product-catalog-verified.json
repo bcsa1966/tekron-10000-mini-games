@@ -1,0 +1,110 @@
+{
+  "generated_at_utc": "2026-12-19T13:20:38+00:00",
+  "source": {
+    "store_url": "https://5dhudk-xg.myshopify.com/",
+    "campaign_doc": "ANASHA_CAMPAIGN.md",
+    "verification_note": "Product names/prices/URLs taken from repo-verified campaign data (Shopify product JSON checked 2026-12-15 per ANASHA_CAMPAIGN.md). This file does not claim live inventory beyond that verification note; re-verify before publishing changes."
+  },
+  "products": [
+    {
+      "handle": "anasha-breenas-high-top-sneakers-men",
+      "title": "High-Top Sneakers - Men",
+      "price_usd": 169.99,
+      "currency": "USD",
+      "url": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-high-top-sneakers-men",
+      "collection": "Anasha Breenas",
+      "availability_note": "First sampled variant available per Shopify JSON check noted in ANASHA_CAMPAIGN.md (2026-12-15). Live availability can change; verify before fulfillment.",
+      "image_note": "Real Shopify product photo referenced in repo queue/images."
+    },
+    {
+      "handle": "anasha-breenas-high-top-sneakers-women",
+      "title": "High-Top Sneakers - Women",
+      "price_usd": 169.99,
+      "currency": "USD",
+      "url": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-high-top-sneakers-women",
+      "collection": "Anasha Breenas",
+      "availability_note": "First sampled variant available per Shopify JSON check noted in ANASHA_CAMPAIGN.md (2026-12-15). Live availability can change; verify before fulfillment.",
+      "image_note": "Real Shopify product photo referenced in repo queue/images."
+    },
+    {
+      "handle": "anasha-breenas-leather-sneakers-men",
+      "title": "Leather Sneakers - Men",
+      "price_usd": 149.99,
+      "currency": "USD",
+      "url": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-leather-sneakers-men",
+      "collection": "Anasha Breenas",
+      "availability_note": "First sampled variant available per Shopify JSON check noted in ANASHA_CAMPAIGN.md (2026-12-15). Live availability can change; verify before fulfillment.",
+      "image_note": "Real Shopify product photo referenced in repo queue/images."
+    },
+    {
+      "handle": "anasha-breenas-leather-sneakers-women",
+      "title": "Leather Sneakers - Women",
+      "price_usd": 149.99,
+      "currency": "USD",
+      "url": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-leather-sneakers-women",
+      "collection": "Anasha Breenas",
+      "availability_note": "First sampled variant available per Shopify JSON check noted in ANASHA_CAMPAIGN.md (2026-12-15). Live availability can change; verify before fulfillment.",
+      "image_note": "Real Shopify product photo referenced in repo queue/images."
+    },
+    {
+      "handle": "anasha-breenas-low-top-sneakers-men",
+      "title": "Low-Top Sneakers - Men",
+      "price_usd": 149.99,
+      "currency": "USD",
+      "url": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-low-top-sneakers-men",
+      "collection": "Anasha Breenas",
+      "availability_note": "First sampled variant available per Shopify JSON check noted in ANASHA_CAMPAIGN.md (2026-12-15). Live availability can change; verify before fulfillment.",
+      "image_note": "Real Shopify product photo referenced in repo queue/images."
+    },
+    {
+      "handle": "anasha-breenas-low-top-sneakers-women",
+      "title": "Low-Top Sneakers - Women",
+      "price_usd": 149.99,
+      "currency": "USD",
+      "url": "https://5dhudk-xg.myshopify.com/products/anasha-breenas-low-top-sneakers-women",
+      "collection": "Anasha Breenas",
+      "availability_note": "First sampled variant available per Shopify JSON check noted in ANASHA_CAMPAIGN.md (2026-12-15). Live availability can change; verify before fulfillment.",
+      "image_note": "Real Shopify product photo referenced in repo queue/images."
+    },
+    {
+      "handle": "13teens-custom-tongue-high-top",
+      "title": "13Teens Custom Tongue High-Top",
+      "price_usd": 89.0,
+      "currency": "USD",
+      "url": "https://5dhudk-xg.myshopify.com/products/13teens-custom-tongue-high-top",
+      "collection": "13Teens",
+      "availability_note": "First sampled variant available per Shopify JSON check noted in ANASHA_CAMPAIGN.md (2026-12-15). Live availability can change; verify before fulfillment.",
+      "image_note": "Store had no product photo per ANASHA_CAMPAIGN.md; use honest branded poster if needed."
+    },
+    {
+      "handle": "13teens-high-top-canvas",
+      "title": "13Teens High-Top Canvas",
+      "price_usd": 79.0,
+      "currency": "USD",
+      "url": "https://5dhudk-xg.myshopify.com/products/13teens-high-top-canvas",
+      "collection": "13Teens",
+      "availability_note": "First sampled variant available per Shopify JSON check noted in ANASHA_CAMPAIGN.md (2026-12-15). Live availability can change; verify before fulfillment.",
+      "image_note": "Store had no product photo per ANASHA_CAMPAIGN.md; use honest branded poster if needed."
+    },
+    {
+      "handle": "13teens-low-top-canvas",
+      "title": "13Teens Low-Top Canvas",
+      "price_usd": 69.0,
+      "currency": "USD",
+      "url": "https://5dhudk-xg.myshopify.com/products/13teens-low-top-canvas",
+      "collection": "13Teens",
+      "availability_note": "First sampled variant available per Shopify JSON check noted in ANASHA_CAMPAIGN.md (2026-12-15). Live availability can change; verify before fulfillment.",
+      "image_note": "Store had no product photo per ANASHA_CAMPAIGN.md; use honest branded poster if needed."
+    },
+    {
+      "handle": "13teens-slide",
+      "title": "13Teens Slide",
+      "price_usd": 49.0,
+      "currency": "USD",
+      "url": "https://5dhudk-xg.myshopify.com/products/13teens-slide",
+      "collection": "13Teens",
+      "availability_note": "First sampled variant available per Shopify JSON check noted in ANASHA_CAMPAIGN.md (2026-12-15). Live availability can change; verify before fulfillment.",
+      "image_note": "Store had no product photo per ANASHA_CAMPAIGN.md; use honest branded poster if needed."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+name: Tekron Engineering Packets
+
+# Generates Tekron product engineering/CAD + NDA workflow artifacts.
+# Runs on GitHub's servers so it works with the PC off.
+#
+# IMPORTANT (human/authorized signatory required):
+# - NO AI/automation may sign, forge, imitate, or imply a human signature.
+# - NO binding commitment, quote acceptance, or legal agreement may be made by automation.
+# - Mutual NDA must be signed by an AUTHORIZED HUMAN SIGNATORY and signer authority verified
+#   before any confidential/proprietary package is released.
+# - Do not mark CAD/prototype/NDA complete unless verified files/signatures exist.
+on:
+  schedule:
+    - cron: "20 13 * * 1,4"   # twice weekly (Mon/Thu) 13:20 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  engineering-packets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate engineering/NDA workflow artifacts
+        run: python scripts/tekron_engineering.py
+
+      - name: Commit engineering artifacts
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deal-desk/products
+          if git diff --staged --quiet; then
+            echo "No engineering changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh tekron engineering packets $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main

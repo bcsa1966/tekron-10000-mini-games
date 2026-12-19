@@ -1,0 +1,35 @@
+name: Tekron Command Center
+
+# Builds the single daily dashboard from verifiable artifacts produced by
+# the other cloud agents. Runs on GitHub servers with the laptop off.
+on:
+  schedule:
+    - cron: "15 0,6,12,18 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build status dashboard
+        run: python scripts/ops_status.py
+      - name: Commit dashboard
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ops reports/OPS_STATUS.md
+          if git diff --staged --quiet; then
+            echo "No status changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: command center status $(date -u +%F-%H%M)"
+          git pull --rebase origin main
+          git push origin HEAD:main

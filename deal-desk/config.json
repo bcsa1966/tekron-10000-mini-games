@@ -1,0 +1,22 @@
+{
+  "updated": "2026-12-19",
+  "model": "global deal brokerage (match buyers and sellers; Tekron is broker, not product seller)",
+  "revenue": "negotiated referral/introduction/success fee agreed in writing before introduction; commission tracked to close",
+  "rules": [
+    "Verify both sides are legitimate and interested before introduction",
+    "Record fee terms in writing before introduction",
+    "No binding commitments without owner approval",
+    "No fabricated contacts, deals, or revenue",
+    "Track negotiations/offers/agreements/closing/payment"
+  ],
+  "categories": [
+    "Commercial/industrial equipment",
+    "Wholesale products and bulk inventory",
+    "Real estate and commercial properties",
+    "Businesses for sale and acquisition opportunities",
+    "Manufacturers, distributors, suppliers, retailers",
+    "Government and private-sector contracts",
+    "International import/export opportunities",
+    "Services, partnerships, licensing deals"
+  ]
+}

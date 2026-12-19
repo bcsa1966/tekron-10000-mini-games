@@ -1,0 +1,52 @@
+name: Tekron Nexus Deal Desk
+
+on:
+  # Runs every 6 hours (UTC). Keeps the brokerage deal desk scanning with the laptop off.
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nexus-deal-desk
+  cancel-in-progress: false
+
+jobs:
+  scan-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run deal desk scanner
+        run: python scripts/nexus_deal_desk.py
+
+      # 24-48-72h operating rules (brokerage desk):
+      # - 24h: Review new discovered leads, discard obvious mismatches, flag candidates for verification.
+      # - 48h: Respond to real inbound inquiries within 2 business days. Outreach must be factual, non-spammy, and personalized to the public lead.
+      # - 72h: Follow up once on qualified leads, then move on. Do not harass. Do not claim deals or sales.
+      # - Always: written fee agreement before any introduction. Verify identity/authority/asset before progress is logged as verified.
+      # - This workflow only discovers public leads; it does not verify deals, send messages, or fabricate contacts.
+
+      - name: Commit and push deal desk updates
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deal-desk
+          if git diff --staged --quiet; then
+            echo "No deal desk changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(deal-desk): refresh discovered leads [automated]"
+          git pull --rebase origin main
+          git push origin HEAD:main

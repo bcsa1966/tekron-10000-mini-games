@@ -1,0 +1,38 @@
+name: Nexus AI Dispatch
+
+# Delegates discovery analysis to an external AI model when OPENROUTER_API_KEY
+# is available; otherwise uses deterministic matching so the farm never stops.
+on:
+  schedule:
+    - cron: "20 */6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run AI deal analysis
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ secrets.OPENROUTER_MODEL || 'openrouter/free' }}
+        run: python scripts/ai_dispatch.py
+      - name: Commit analysis
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deal-desk/ai-matches.json deal-desk/ai-matches.md
+          if git diff --staged --quiet; then
+            echo "No analysis changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: nexus AI deal analysis $(date -u +%F-%H%M)"
+          git pull --rebase origin main
+          git push origin HEAD:main

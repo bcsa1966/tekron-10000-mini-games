@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buyer Intake — Tekron Nexus</title>
+  <style>
+    :root{--bg:#07080c;--panel:#121620;--line:#232a3a;--text:#e8ecf5;--muted:#8b96ad;--gold:#f5b301;--cyan:#38bdf8}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Inter,system-ui,sans-serif}
+    .wrap{width:min(900px,92vw);margin:0 auto;padding:40px 0} h1{margin:0 0 8px} .muted{color:var(--muted);line-height:1.6}
+    .card{background:#121620;border:1px solid var(--line);border-radius:14px;padding:22px;margin:16px 0}
+    label{display:block;margin:12px 0 4px;font-weight:600} input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #334;background:#0d1017;color:var(--text)}
+    textarea{min-height:90px} .btn{display:inline-block;background:var(--gold);color:#111;font-weight:800;padding:12px 18px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;margin-top:14px}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px} @media(max-width:700px){.row{grid-template-columns:1fr}} a{color:var(--cyan)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="./index.html">← Deal Desk</a></p>
+    <h1>Buyer Intake</h1>
+    <p class="muted">Tell us what you need. Tekron Nexus matches you with verified sellers/suppliers worldwide. No fee to submit requirements. Any broker fee is agreed in writing before introduction.</p>
+    <div class="card">
+      <form id="f">
+        <div class="row"><div><label>Full name *</label><input name="name" required></div><div><label>Company</label><input name="company"></div></div>
+        <div class="row"><div><label>Email *</label><input name="email" type="email" required></div><div><label>Phone/WhatsApp</label><input name="phone"></div></div>
+        <div class="row"><div><label>Country *</label><input name="country" required></div><div><label>Category *</label>
+          <select name="category" required><option value="">Select...</option><option>Commercial/industrial equipment</option><option>Wholesale/bulk inventory</option><option>Real estate/property</option><option>Business for sale/acquisition</option><option>Manufacturer/distributor/supplier</option><option>Government/private contract</option><option>Import/export</option><option>Services/partnership/licensing</option><option>Other</option></select></div></div>
+        <label>What are you looking to buy/source? *</label><textarea name="need" required placeholder="Product/service, specs, quantity, condition (new/used), certifications needed..."></textarea>
+        <div class="row"><div><label>Target price/budget</label><input name="budget"></div><div><label>Timeline *</label><input name="timeline" required placeholder="e.g. ASAP, 30 days, Q3 2026"></div></div>
+        <div class="row"><div><label>Delivery location</label><input name="location"></div><div><label>Decision-maker authority?</label><select name="authority"><option>Yes - I can decide/approve</option><option>I influence the decision</option><option>Need to consult</option></select></div></div>
+        <label>Additional details</label><textarea name="details" placeholder="Preferred brands, Incoterms, compliance needs, etc."></textarea>
+        <label><input type="checkbox" required style="width:auto"> I confirm this is a real inquiry and I agree to be contacted about matching opportunities.</label>
+        <button class="btn" type="submit">Generate Buyer Intake Email</button>
+      </form>
+      <p class="muted" id="msg" style="margin-top:12px"></p>
+    </div>
+    <div class="card"><h3>What happens next</h3><ol class="muted"><li>We review your requirement and verify contact/authority.</li><li>We search/match verified sellers globally.</li><li>We confirm fee terms in writing before any introduction.</li><li>We introduce matched parties and track to close.</li></ol></div>
+  </main>
+  <script>
+    document.getElementById('f').addEventListener('submit', function(e){
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(e.target).entries());
+      const body = `BUYER INTAKE (Tekron Nexus)\n\nName: ${d.name}\nCompany: ${d.company||''}\nEmail: ${d.email}\nPhone: ${d.phone||''}\nCountry: ${d.country}\nCategory: ${d.category}\nNeed: ${d.need}\nBudget: ${d.budget||''}\nTimeline: ${d.timeline}\nDelivery location: ${d.location||''}\nAuthority: ${d.authority||''}\nDetails: ${d.details||''}\n\nSource: deal-desk buyer intake`;
+      window.location.href = `mailto:tekronrobotics@gmail.com?subject=${encodeURIComponent('BUYER INTAKE: '+d.category+' - '+d.country)}&body=${encodeURIComponent(body)}`;
+      document.getElementById('msg').textContent = 'Your email client was opened with the intake details. If it did not open, email tekronrobotics@gmail.com with the same info.';
+    });
+  </script>
+</body>
+</html>

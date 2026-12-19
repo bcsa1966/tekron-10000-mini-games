@@ -12,6 +12,10 @@ machine needed.
 | **Research Agent** | `.github/workflows/daily-research.yml` | Daily 13:00 UTC | Pulls gaming news, checks the Payhip store, writes `logs/` + `analytics/heartbeat.json`, commits | Nothing |
 | **Refill Agent** | `.github/workflows/refill-queues.yml` | Daily 11:00 UTC | Regenerates every social queue from the catalog and renders branded images. Queues never run dry. | Nothing (installs Pillow) |
 | **Social Agent** | `.github/workflows/social.yml` | See schedule below | Posts the next queued item to Facebook, Instagram, Pinterest, X, LinkedIn, YouTube | Per-platform secrets (optional) |
+| **Nexus Deal Desk Agent** | `.github/workflows/nexus-deal-desk.yml` | Every 6 hours | Discovers worldwide buyer/seller opportunities, writes reports and outreach drafts | None (public sources) |
+| **Engineering Agent** | `.github/workflows/tekron-engineering.yml` | Twice weekly | Refreshes NDA-first engineering packets and CAD deliverables checklists | None |
+| **Anasha Global Agent** | `.github/workflows/anasha-global.yml` | Daily | Refreshes verified catalog and cross-platform launch/status files | None |
+| **Command Center** | `.github/workflows/ops-status.yml` | Every 6 hours | Builds one verifiable daily status dashboard | None |
 
 ### Social schedule (UTC)
 
