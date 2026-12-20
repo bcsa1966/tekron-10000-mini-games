@@ -1,9 +1,21 @@
 {
-  "generated_utc": "2026-12-20T12:28:28Z",
+  "generated_utc": "2026-12-20T21:42:37Z",
   "disclaimer": "Discovered public leads only. Not verified deals. No outreach sent automatically.",
   "count": 120,
   "warnings": [],
   "opportunities": [
+    {
+      "id": "d260bd2cae2ead9b",
+      "title": "FTAs open new growth avenues for India's electronics, digital services: ESC - Business Standard",
+      "category": "import_export",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVjhsdC03ZVp5T3prMDJwUWZqVmtySTR5UGdRSFYzY0RzQ3lhcW84elVLb29XQnhuNVhhQWkxU3VsMUVjOWpmQmg2VVFZelNabkdVUW9Xa25fbnJtWURIcWVIOEFhWmltVF94Z3dobWlXSzVISGR5aW5jbEVWcmE1Q0d4ekppZGtjcTI5OEVzdWtIWjZaamdlSlBqS3FnT25SX1AtLXNHM2tQREVLeDZLWXFwTnNwek1CUFQyczgzYnFYTXVRT1QxWi1aSEp5T18yVnpTbVRsY9IB3AFBVV95cUxOZFJXejc5SHJ1RVRRXzJ0eUFWUm4zbjJzTnBGVGtGeFFpMWlWWEZiNGlfLVQ3YnF0U1ZCYkxlNkFFaHRRVVNZalZzTFozT2ZuT1BYNzlPcXNVazY3SW5USUVnaUtscWZ6TFNLN1R0M3M5M1g1YUI5bFBlaGMzNXpVejYxVnJBdVJvWnNPbHBSVHNsckZ5RE0tUmtieUgzdDNFVlYzV0Z3R0huMTR2SjVYenJ3aF9FdEhnU2RyQ3NnV2ZtRURCQkM4N0c0QkhiazZFMWdEQXNCLW9yOTk4",
+      "published": "2026-12-20T07:19:52Z",
+      "summary": "FTAs open new growth avenues for India's electronics, digital services: ESC Business Standard",
+      "discovery_utc": "2026-12-20T21:42:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
     {
       "id": "9091fb4c57b41379",
       "title": "AI, Drug Discovery , Precision Med , French Breakfast Startup Pitch Session - Superpower Daily",
@@ -12,7 +24,7 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZlR0cnAzSHV6RHJUN28xM0VLcm5YT0hSYmg5WHBXaFFSbENsdUh3aWVRYW9lcHZwd285bDFNaDBYVGNNN3cyOGV0VlVwV00tMHhsSmM4S2MxTUpnQ1JwVDB6c25CRFRVdjhESkpScmN4UTRGTXNTeHE3ZmpzMVlQcUFYakI5bGpCeFpVSWJZdkFRMWNPdXBMRXBCaWNsMFVOLVB6a19EOE1lLVBMWnlzdW54SU5ONDdjQkFBN1Z1RnZHa08xdm95elZCYm5heTZXOU1lck1ESFNudw",
       "published": "2026-12-19T12:54:24Z",
       "summary": "AI, Drug Discovery , Precision Med , French Breakfast Startup Pitch Session Superpower Daily",
-      "discovery_utc": "2026-12-20T05:11:42Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -24,7 +36,19 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeGhLV2NVbjlsNW5LNHByX2dJNmZDdWtabzE0ZW5kbHlBXy1Fb2NZcW85OURqTFpYTi1MX1JQazV6MTV4dUVYSi1tUTROU1VHZVk2eU5rSG5nVFV1cXVLS3oxanRYZXhPNHFIQ3ZraWdrR2dqaXdBR1RlNUl6ZG5iRWZ6TXM1SWtvc3U3dW8yaU5OMFphN2xtUGx5UHhQZlpMMXZzMm1qMjZkcnlYQmVSWW96RTA5M1h1dHRiQmY4NDExZ0wtWk1LbmhoekprMnZfblVwTnZPNm52SS1NSnVVcjAzckY5bl9keEE",
       "published": "2026-12-19T11:48:29Z",
       "summary": "Gov. Sherrill signs law expanding state construction contracting opportunities for small, veteran-, minority- and women-owned businesses WRNJ Radio",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "cf3b03d3bb7e223e",
+      "title": "Palm Kernel Shell Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
+      "category": "import_export",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tbzVRdHJsaU4zZHV2aTB6SmZ5YnQ4amE0a0FqTkNjOEYycDc1SDVmZ3pXMTNfZkdheWtsU1ZCMEl0ZFFrOUMyVExjY2ZETmRuMzFid0JnRHdUOVQxUWp5V3lPLVFiREU",
+      "published": "2026-12-19T08:00:00Z",
+      "summary": "Palm Kernel Shell Suppliers, Trade & Prices — Market Overview 2026 Tridge",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -49,6 +73,18 @@
       "published": "2026-12-18T20:47:56Z",
       "summary": "Sherrill signs law to expand contracting opportunities for small businesses New Jersey Globe",
       "discovery_utc": "2026-12-19T21:30:44Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "bb92db720634bff9",
+      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc94331484880042f13b974e591&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
+      "published": "2026-12-18T20:15:00Z",
+      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -96,7 +132,7 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVh0RHZmak9Ha3pZakN3a1U3Rl9fLW8xQkNoYWxRUzZlN0d5bVlaM3huR0kzT3BiY09zU293UmxHZ0V5bkZuYXBCWlNNT29kZG9sY1d1NWtaRzRNaFVRNlZCUHJHUFdsLXRaQ05XRWYzWmxjOGVoc2U1OGc2S3VFNnpQQlZvaTQ",
       "published": "2026-12-18T18:39:09Z",
       "summary": "Sherrill signs law to help small businesses win NJ Transit contracts NJBIZ",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -109,6 +145,18 @@
       "published": "2026-12-18T15:05:29Z",
       "summary": "Orchid Pharma expands Arcera licensing deal to 6 new markets with $31 million revenue opportunity scanx.trade",
       "discovery_utc": "2026-12-19T21:30:44Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "63b53a68e7fb004b",
+      "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc94331484880042f13b974e591&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us",
+      "published": "2026-12-18T10:37:00Z",
+      "summary": "Gov. Mikie Sherrill signed legislation creating mentorship programs at NJ Transit and the NJ Turnpike Authority for small and disabled veteran-owned businesses.",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -168,7 +216,19 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT3cycWFXZm0weHNidFQyQ0t4N3VOTlhadVB2V3ZqRVFkMzdUM21vWjc5ZFZtaVRYQmpSeDc0dHc1V0Nha0JrWm5TdTI0emhEa0g1bU9FekhZYjJQMjhFcXl4UHh0TkxtRERGMFkyUkp0LWVOQVVfNElNdmdJQWdDeTZzSFlFM2o5ckdNcjNqc0Y0Vm5HOVdpd1owUV84ZEJuWklPZmo2eEJzeWtWT2VrQ0ZjaS1ta2JxTkZHRC10Wkl4SXlDTG9VNjkxcGZBQTd1T01pWl9iSzA5WldlblRpNHJNSkZrVlYxbGpSMXFR",
       "published": "2026-12-18T09:52:03Z",
       "summary": "Ecer.com Introduces E-E-A-T Trust-Building Service to Help Exporters Strengthen Website Credibility in AI-Powered Search Kosmo Online",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "2f0cc11bb25319f9",
+      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc7ce2b4514b3fd6ad7d3e19535&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
+      "published": "2026-12-18T06:47:00Z",
+      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -216,7 +276,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdVQxaHhPbmc2ajF6TnBkeC1IaHdjNFc0QVhRZWdFU2VFYmZ6bk13czNRR0NpblhrQXlWaWN4U3BwbGsyTlM2d1UzNlhTckdCTEVlS1dTc2g5YnJqRHVnbW9uMS0tbGNzaFJQN2VrUUNVTTlSQzJvQzJGY0ZXOUNMTWZ2a25ETVlmWHlLM1Jn",
       "published": "2026-12-17T18:26:00Z",
       "summary": "Ford in talks to sell massive old engine plant in Macomb County Crain's Detroit Business",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -228,7 +288,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVC1ZN0ZyNEphR3BXSXdvV3pabHlZb2RuRTJlWjN5RjVEVHZmLXhPWkVpLTBLamxBT0dFRU9LYl9VbHRhbzZoX1VLdG5CTzh1bVVZbWYycHg4NHRXZndoNVY2YmVMU2ZPaVVQZ2x5aDd5TU9fNVRsR3h6YVE4V0pRckItYjh0dVpHTHVTeWFiSlZjdnl5N1lsQXVnUHZJazc2eUNBekJMRGlLV19sLWszQ0E0MkgtbjR6UXl3TmZMSmxRXzE5VDhfZW9xcl90SXM",
       "published": "2026-12-17T18:02:56Z",
       "summary": "Friend Commercial Real Estate Brokers Sale of Class A Industrial Condominiums in Upper Marlboro citybiz",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -241,6 +301,18 @@
       "published": "2026-12-17T17:32:38Z",
       "summary": "Wholesale Restaurant Retailer Moves Forward With Worcester Land Purchase Patch",
       "discovery_utc": "2026-12-20T05:11:42Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "f9e433109d4adbbf",
+      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc94331484880042f13b974e591&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
+      "published": "2026-12-17T16:00:00Z",
+      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -288,7 +360,7 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sMXhLNzl4ZVVMa2tLaXZvUGtNNWV3RU5ESDV6b1NWSzFtV1dxaEs4ODBHRHlodzEteFk1V1ZoZmcwNkxHZFU2YVpiRDZDX1lBbjg4c2ZxM25CaEF4NVBoN08tSHd0NFlFT0hDUmZobU9Gb0tDWVBvNg",
       "published": "2026-12-17T12:56:00Z",
       "summary": "PIB Backgrounder Press Information Bureau",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -312,7 +384,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkE0UndqZ1ZhbWhmRjAxQy1rUEFITXhzREhqQzFJTW1RSEVqT1UtZFJnZnlnUUZRWktXYVZ1d0pQbXkxSnI0VU1BNlNmLXcyeWFzc3RtTmlOQ1h5TDhUS2R6RXkxOXdxbDd1SVNmZUU2ZHU4OUhOdks3SS1xcWZhMEs0RjA3TmdYQlFXYWNqZi1kOGY5SmxxckFkeXVDVW1EUkstZFRTZWFjbThDdHZNSjdtWDJ1aUxwNVFnYkgyaHU4dDBkbDA5QndfTnI2Vk9pSHc",
       "published": "2026-12-16T23:36:57Z",
       "summary": "Small Business Contracting Opportunities Continue To Expand Legal 500",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -325,6 +397,30 @@
       "published": "2026-12-16T19:08:52Z",
       "summary": "Industrial Tenant Becomes Owner in 26,769 SF Robstown Property Sale The Des Moines Register",
       "discovery_utc": "2026-12-20T12:28:16Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "67f02521d1cd5844",
+      "title": "Industrial Tenant Becomes Owner in 26,769 SF Robstown Property Sale - Detroit Free Press",
+      "category": "real_estate_commercial_property",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa1JCYnU0NTBsM25VYkxTN0RrVjB5NGoxTnphQlFuWFo5U1VUQWRFWUVJVnQyTE1ReDN2ZnJrZWUtYXluQW43MWhtc2F4d1RneWJoZm5iMjllR0VCNmNZQXU4NkNqMGxaOENReHNmbXJSa1RWc041THZuR1YzY0FzYWVlN0JiNmR4U1hHaE9Db2Y2ZnFtUUxtbFdaOXZtQ2V6STFZelJhSnpnbERtNDlhNHZZZDU5Tnc",
+      "published": "2026-12-16T17:18:56Z",
+      "summary": "Industrial Tenant Becomes Owner in 26,769 SF Robstown Property Sale Detroit Free Press",
+      "discovery_utc": "2026-12-20T21:42:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "76269b2eea78a38a",
+      "title": "Comparing Financial Businesses for Sale and Preparing an Acquisition Brief",
+      "category": "business_for_sale_acquisition",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc683f8458ebb95139afdeda9c3&url=https%3A%2F%2Ffinchannel.com%2Fcomparing-financial-businesses-for-sale-and-preparing-an-acquisition-brief%2F145434%2Fpersonal-finance%2F2026%2F12%2F&c=3014288767351998786&mkt=en-us",
+      "published": "2026-12-16T12:50:00Z",
+      "summary": "A financial business acquisition starts with a description of what the buyer wants to operate. Without that description, a shortlist can mix companies with different activities, contractual ...",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -432,7 +528,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV01fVDlLenU5emZGWlMwUV9kdFNURm9acE96U2c2dnNnV1djeXRvcE42eUdlOVlhZHlSWXptQ3NlSGRnVFlNZnd1R29vYkFXZ3RtcklNaFM4RkM0eTIwa0RwVVljWTdVY0JHb2ZUWTRJTDNySXRmRlFMcnA5U0NaOEMzSmdkZEdJeGxyZjJNVHFnVERLc1E",
       "published": "2026-12-15T14:00:00Z",
       "summary": "Happy Popper Publishes Restaurant Sourcing Guide and Full Delivery Rates for Wholesale Food Supplies in Malaysia Yahoo! Finance Canada",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -473,6 +569,18 @@
       "verification": "unverified"
     },
     {
+      "id": "38ea5855e460dea8",
+      "title": "South And South Trade Cooperation: ASEAN And Africa – Analysis",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bccf3344ab8a36ef3b78f370df6&url=https%3A%2F%2Fwww.eurasiareview.com%2F15122026-south-and-south-trade-cooperation-asean-and-africa-analysis%2F&c=5697105854666832802&mkt=en-us",
+      "published": "2026-12-14T20:31:00Z",
+      "summary": "Despite the geopolitical challenges to the global multilateral trading system, more trade blocks are seeking trade linkages to move forward. For example, ...",
+      "discovery_utc": "2026-12-20T21:42:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "a3c231dc44332fde",
       "title": "Global Imports Reshaping America’s Produce Departments",
       "category": "import_export",
@@ -492,7 +600,7 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeWU1aEZLVnZpZ21FbW5DS191ZHNWVGVvVklMOGJMM2R5TElhalo2aTVFVFYxck5UU2ZKdjR5N0JVUkhFUUVoakhld1VYWWg4SGJtbTZZSWoyMzF3dEdtZC1lTDBQeVhHVDR3Y0c2eDM1dGRtVUJTS3FFM1BxSVMtWTBUQkIxM29lbk9zYWx6cGMzSEhXT0o5N3NDS0J0cVljZHp5VlF2OVEyazZzUnFTSTg1VWF3WEYwZzhGRlZhSXpUY0dvRXJ6WHhpVUt1NGVocm16cWUyN1k",
       "published": "2026-12-14T10:00:00Z",
       "summary": "SBA Doubles Federal Contracting Goal to Improve Veteran-Owned Small Business Opportunities The Presidential Prayer Team",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -505,6 +613,18 @@
       "published": "2026-12-14T09:19:00Z",
       "summary": "OLAMAK LLC, founded by Olamide Makanjuola, helps businesses strengthen cybersecurity, manage risks, improve compliance ...",
       "discovery_utc": "2026-12-20T12:28:16Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "4f12481508d54bf0",
+      "title": "6 reasons your business should have strategic partnerships",
+      "category": "services_partnerships_licensing",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bcc76a24433808786ec038a0689&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fgeneral%2F6-reasons-your-business-should-have-strategic-partnerships%2Far-AA2jyqVv&c=5915222677041239694&mkt=en-us",
+      "published": "2026-12-14T09:05:11Z",
+      "summary": "Strategic partnerships help businesses share costs, reach new customers and build trust. See six benefits, six risks and learn how to create a collaboration.",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -553,6 +673,18 @@
       "published": "2026-12-14T09:05:11Z",
       "summary": "Strategic partnerships help businesses share costs, reach new customers and build trust. See six benefits, six risks and learn how to create a collaboration.",
       "discovery_utc": "2026-12-19T13:20:07Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "c812be820403bf2c",
+      "title": "Before You Sell Equity, Ask What Your Business Really Needs",
+      "category": "business_for_sale_acquisition",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc683f8458ebb95139afdeda9c3&url=https%3A%2F%2Fwww.forbes.com%2Fcouncils%2Fforbesbusinesscouncil%2F2026%2F12%2F14%2Fbefore-you-sell-equity-ask-what-your-business-really-needs%2F&c=5822378163087990988&mkt=en-us",
+      "published": "2026-12-14T07:45:00Z",
+      "summary": "Small-business owners should consider fractional executives, operating partners and acquisition investors before making major ownership decisions.",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -624,7 +756,7 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85bzViSWp2ZlhwQmxmYWlST2ZhYmFRVjUwZzFDX2o4MzRKbTNyekhqNlgwTXhmR254eHZxM2N5LWgyaWpYTlBxR3JUcEpwUm00WTg0R3VCdzFpLWx6QldQUEFSdDFfWUtsemZScA",
       "published": "2026-12-13T08:00:00Z",
       "summary": "Fresh Habanero Pepper Suppliers, Trade & Prices — Market Overview 2026 Tridge",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -641,14 +773,14 @@
       "verification": "unverified"
     },
     {
-      "id": "cf3b03d3bb7e223e",
-      "title": "Palm Kernel Shell Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
-      "category": "import_export",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tbzVRdHJsaU4zZHV2aTB6SmZ5YnQ4amE0a0FqTkNjOEYycDc1SDVmZ3pXMTNfZkdheWtsU1ZCMEl0ZFFrOUMyVExjY2ZETmRuMzFid0JnRHdUOVQxUWp5V3lPLVFiREU",
-      "published": "2026-12-13T08:00:00Z",
-      "summary": "Palm Kernel Shell Suppliers, Trade & Prices — Market Overview 2026 Tridge",
-      "discovery_utc": "2026-12-19T21:30:44Z",
+      "id": "a3cf7e7e1ca3d427",
+      "title": "How To Bid For Government Contracts And NGO Tenders: 6 Proven Steps For Small Businesses",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc94331484880042f13b974e591&url=https%3A%2F%2Fbrandspurng.com%2F2026%2F12%2F13%2Fhow-to-bid-for-government-contracts%2F&c=12236238985582270925&mkt=en-us",
+      "published": "2026-12-13T00:53:00Z",
+      "summary": "How to bid for government contracts and NGO tenders in Nigeria as a small business: where to find them, documents you need and mistakes to avoid.",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -685,6 +817,18 @@
       "published": "2026-12-13T00:53:00Z",
       "summary": "How to bid for government contracts and NGO tenders in Nigeria as a small business: where to find them, documents you need and mistakes to avoid.",
       "discovery_utc": "2026-12-19T13:20:07Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "f2cbd6e003ec9fe1",
+      "title": "Ecer.com Launches AI-Powered Lobster Editor to Help B2B Websites Increase Organic Search Traffic and Reach Global Buyers",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bccf3344ab8a36ef3b78f370df6&url=https%3A%2F%2Fwww.prnewswire.com%2Fnews-releases%2Fecercom-launches-ai-powered-lobster-editor-to-help-b2b-websites-increase-organic-search-traffic-and-reach-global-buyers-302966085.html&c=6073333156221829049&mkt=en-us",
+      "published": "2026-12-12T18:59:00Z",
+      "summary": "Ecer.com, a B2B trade marketplace and digital solutions provider, has introduced its AI-powered Lobster Editor agent to help ...",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -737,6 +881,18 @@
       "verification": "unverified"
     },
     {
+      "id": "f6dd0a88e41fa2f7",
+      "title": "186 Jordanian Firms Join 12 International Trade Fairs in 2026 - وكالة الانباء الاردنية",
+      "category": "import_export",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVJSUnRlcWJnWGg4S082VDFhQkcySUlNekZDekQyb215cnhKazYtZlUzSXp6aFJkTkN3c2lUdGdraXg5Y2pEQnFKNmJfWXlaOW5QSWFuN2pOMklBXzZJUGlzcmdBQk9RYno5Nk9fa1RFOWhJREtPM2F3TEpla0pTN2NJYjRHRGJEcnp0YWRlNXhoVVlBSnBweTRIaTBxczYwMUkyOVR3",
+      "published": "2026-12-12T08:00:00Z",
+      "summary": "186 Jordanian Firms Join 12 International Trade Fairs in 2026 وكالة الانباء الاردنية",
+      "discovery_utc": "2026-12-20T21:42:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "a0fe2ec4991e1f8f",
       "title": "186 Jordanian firms join 12 international trade fairs in 2026",
       "category": "import_export",
@@ -780,7 +936,7 @@
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU0ZJcUVLekV2Q1phZkhBY0FILTVibDY5QzVPREhwSE9pQ1FtNEhMX1E1cm1jLURsNlJJNlAwVmJrckw4cUhvVjZEbW9vMUN2S09ZUG0wcEctSllCMXRjZUZBY0JzVFMyNHlZcExCNFd4aVlQNk01ZEZzbkdsc3pVMmFBbWhGYUQ5WXh3ZzBleWsyZmx3d2dJTjRkWnBNTk1RaGxYLTdEbnpHRkEyVS1xdlVMdklwNmpzRy1QbWJsRTJDMk16S051YUxHR2tGZzdxVzh2aWFibHliZXJJa2dUQkZvWkFhQ2pHbkxYREk2QzNtdDQ",
       "published": "2026-12-11T15:47:42Z",
       "summary": "Oncolytics Biotech(R) Provides Corporate Update and Outlines 2027 Strategic Priorities and Clinical Milestones The Columbus Dispatch",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -790,9 +946,21 @@
       "category": "import_export",
       "source": "google_news",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQUsxcGd4V3N3VjVHNUl6ZEg4bjFBMFhSLWlYczY5aHdsSmJpMnNJV0FLcXlhMkVhQ3RLMVVFam0tN1UyMGhLUjdVeFBMak51RHpuTFduZmxHWFVlUHVxZWpKMEtSM0QwLTdhWDU4NWtXZWtxN2lSekQ5R3loTEZ4TXplOE9LYjU1T01SUGRJMXh6TnMtbzR5Tm1oU256aS1JbVdzWUFzdWVvZ1NDVGx6dDM5UVY",
-      "published": "2026-12-11T13:40:32Z",
+      "published": "2026-12-11T08:00:00Z",
       "summary": "Bergamo fresh produce B2B event to host 11 retail buyers FreshPlaza",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "de6abb40ee709c9a",
+      "title": "Over 100 Global Buyers Find Business Opportunities in Liaoning",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bccf3344ab8a36ef3b78f370df6&url=https%3A%2F%2Ffinance.yahoo.com%2Fsmall-business%2Farticles%2Fover-100-global-buyers-business-055100238.html&c=16405347183162912692&mkt=en-us",
+      "published": "2026-12-10T21:51:00Z",
+      "summary": "On December 10, the Liaoning International Sourcing Fair was buzzing with activity, with more than 100 meeting tables fully occupied. On one side sat more than 100 global buyers from over 30 countries ...",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -869,6 +1037,18 @@
       "verification": "unverified"
     },
     {
+      "id": "780e8c72c6d71dcb",
+      "title": "I Food participates in Food Africa 2026 to strengthen export opportunities for Egyptian agricultural products in global markets",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bcbc95644688692d910ea52fb87&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fpress-release%2Fevents-conferences%2Fi-food-participates-in-food-africa-2026-to-strengthen-export-opportunities-for-egyptian-agricultural-products-in-global-markets-2900357&c=4820094263249744388&mkt=en-us",
+      "published": "2026-12-09T00:35:00Z",
+      "summary": "Mohamed El Shorbagy, the company’s Founder and CEO, holds meetings with representatives of companies and organizations operating in the food sector ...",
+      "discovery_utc": "2026-12-20T21:42:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "e1eea6f08d18c1c8",
       "title": "I Food participates in Food Africa 2026 to strengthen export opportunities for Egyptian agricultural products in global markets",
       "category": "import_export",
@@ -901,6 +1081,18 @@
       "published": "2026-12-09T00:35:00Z",
       "summary": "Mohamed El Shorbagy, the company’s Founder and CEO, holds meetings with representatives of companies and organizations operating in the food sector ...",
       "discovery_utc": "2026-12-19T13:20:07Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "88c4ec8233cf7615",
+      "title": "Land & Buildings Urges First Industrial to Explore Sale (1)",
+      "category": "real_estate_commercial_property",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc50762471f80c5f98b2da8b3e0&url=https%3A%2F%2Fnews.bloomberglaw.com%2Fmergers-and-acquisitions%2Factivist-land-buildings-urges-first-industrial-to-explore-sale&c=16959830999643329553&mkt=en-us",
+      "published": "2026-12-08T15:07:00Z",
+      "summary": "Activist investor Land & Buildings Investment Management is pushing industrial warehouse company First Industrial Realty Trust Inc. for a strategic alternatives review, including a potential sale.",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -941,6 +1133,18 @@
       "verification": "unverified"
     },
     {
+      "id": "ed11a930b4cc7fc5",
+      "title": "SBA Announces Doubling Veteran Contracting Target to 10% for FY 2027, but Questions Remain",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc94331484880042f13b974e591&url=https%3A%2F%2Fwww.governmentcontractslegalforum.com%2F2026%2F12%2Farticles%2Fsmall-business%2Fsba-announces-doubling-veteran-contracting-target-to-10-for-fy-2027-but-questions-remain%2F&c=6325340123493513000&mkt=en-us",
+      "published": "2026-12-08T13:30:00Z",
+      "summary": "On November 9, 2026, the Small Business Administration (SBA) announced new fiscal year (FY) 2027 contracting goals emphasizing veteran-owned small ...",
+      "discovery_utc": "2026-12-20T21:42:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "d07fc6fd6740a947",
       "title": "SBA Announces Doubling Veteran Contracting Target to 10% for FY 2027, but Questions Remain",
       "category": "government_private_contracts",
@@ -973,6 +1177,18 @@
       "published": "2026-12-08T13:30:00Z",
       "summary": "On November 9, 2026, the Small Business Administration (SBA) announced new fiscal year (FY) 2027 contracting goals emphasizing veteran-owned small ...",
       "discovery_utc": "2026-12-19T13:20:07Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "d3aa60b0853b2649",
+      "title": "Overstock Trader Founder Shares How Brands Can Protect Retail Relationships During Inventory Liquidation",
+      "category": "wholesale_bulk_inventory",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc376aa4c39aa5f066b1b74af7d&url=https%3A%2F%2Fwww.tennessean.com%2Fpress-release%2Fstory%2F271318%2Foverstock-trader-founder-shares-how-brands-can-protect-retail-relationships-during-inventory-liquidation%2F&c=13046260963919650410&mkt=en-us",
+      "published": "2026-12-08T12:38:00Z",
+      "summary": "On inFlow Inventory’s Secret Life of Inventory podcast, Gregg Schwartz discusses how brands can build a plan to recover more value from excess inventory. The discussion covers what brands should weigh ...",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1032,7 +1248,7 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02R1cxYUhGeEpqWWNWeVdxOU9PR1lCTnJCVVgxZ1RzNGJxakNwRzdrMlhoZGg1NG5LYnpsVDVFWEthWnBXN0tzUlprUDlqNmtMQVNxUG5XVmxyVW1vRlE",
       "published": "2026-12-08T08:00:00Z",
       "summary": "Alibaba Alternatives: 7 Sites for Product Sourcing (2026) Shopify",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1044,7 +1260,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlajJIYktmMjBWMDZsTUdhbzh2SDdXaWVYbEMzSGZFZ0xpeDNtUllaWFZCWlh2MlpFaHEzbzBzMndVQVJtdFBtUkRSU2tqUFljVUVnOGExZzkxekYteGxkRE9B",
       "published": "2026-12-08T08:00:00Z",
       "summary": "Alibaba Alternatives: 12 Best Sites for Product Sourcing (2026) Shopify",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1056,7 +1272,19 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNUFqMmhzMHlQRm51OUtidnd1WENFU1J0bTBqMk9RYzZPeEk4a0QyMnVMcTZfSEY2aGZoZ0w3dEprVUVTVUZ3NGpudkxoMElDdzdOejFadDRPdmJOTFkwcHZ1ZUx1R2JzeGRjQTlfeHB0NHhMVXUyOUU2TUZqSmdvbUVfQm5yUllQT3JTb19mc0Z2YUY5QjhPdGVRY2dBX2kwVldrV2ktemY",
       "published": "2026-12-08T01:06:08Z",
       "summary": "News - NAVFAC Hawaii hosts 4th annual Government Procurement Industry Forum DVIDS",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "35b05c8b009ab972",
+      "title": "inFlow Inventory’s Secret Life of Inventory Podcast Features Overstock Trader on Recovering Value From Excess Inventory",
+      "category": "wholesale_bulk_inventory",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc376aa4c39aa5f066b1b74af7d&url=https%3A%2F%2Fwww.dispatch.com%2Fpress-release%2Fstory%2F275727%2Finflow-inventorys-secret-life-of-inventory-podcast-features-overstock-trader-on-recovering-value-from-excess-inventory%2F&c=15903541616098862809&mkt=en-us",
+      "published": "2026-12-07T09:41:00Z",
+      "summary": "Gregg Schwartz, founder of Overstock Trader, explains how to find the right buyers for the secondary market, and ...",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1140,7 +1368,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lSDJZWEphTDhxNzRLM195QXd3aDZxQnRxNC1EcDgzYUtaT0ZYa3dhQWczclZQOWRvbEVaTFRKVDY1STVDbUpFOTJwZy1VT3RiZWhYZnF5enBwVFZyWmtLd2lBNmdVcVk",
       "published": "2026-12-07T08:00:00Z",
       "summary": "7 Wholesale Business Ideas for 2027 Shopify",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1152,7 +1380,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5bU5hUHRaWVpiLUVHcElZVUNmX0NIc0xRbTVzbnZyQXhmRl9GNnVHT09SeUdKZGY0N1gwSGlPRVNVNFgtdFJoTFdRdVBTWFlJbUxDUi1DdmVEbE85WEZwV0dVSzVXWmc",
       "published": "2026-12-07T08:00:00Z",
       "summary": "China's Dry Bulk Exports Rise 18.5%, Reshaping Bulker Economics Xinde Marine News",
-      "discovery_utc": "2026-12-20T12:28:16Z",
+      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1213,234 +1441,6 @@
       "published": "2026-12-04T14:22:00Z",
       "summary": "In PE funds that invest in small and medium-sized enterprises, many of the sellers are owners (founders or their families). Whether an owner decides to let go of their company is often determined not ...",
       "discovery_utc": "2026-12-20T05:11:42Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "362fd6fcf1ea25b0",
-      "title": "35 Questions on Tax for Business Succession in PE Fund Interviews: A Framework for Comparing Seller Net Proceeds, Including Stock Sales and Inheritance, Business Succession Tax ...",
-      "category": "business_for_sale_acquisition",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f6a14fdf48d8a8056e3203baa27e&url=https%3A%2F%2Fnote.com%2Fcrisp_shrew1305%2Fn%2Fn471f9d93f0ab%3Fhl%3Den&c=13932647987419312779&mkt=en-us",
-      "published": "2026-12-04T14:22:00Z",
-      "summary": "In PE funds that invest in small and medium-sized enterprises, many of the sellers are owners (founders or their families). Whether an owner decides to let go of their company is often determined not ...",
-      "discovery_utc": "2026-12-19T13:20:07Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "630ceb789c2b2d5a",
-      "title": "45% of UK firms more likely to pursue M&A as Budget boosts confidence - Business Sale Report",
-      "category": "business_for_sale_acquisition",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOalNHeU16dWdUN19tT1pubThrRlFrQ25OSVZrUlhRUTM3SnlLYm9PcWNvYnhpQ21nQVZSYnVVV09BNUFzX1ZaY3hNdmJuV3RuVjVIblBkdjhVRml4NTBPVW84ZzVVbjdJSUNuS0c4ZVNNaVUySU1pbXFNV3dUb0hHZWtKc3pDZlpmVzFJRzFxSTVfM0ZxSURua1d2S1BMcU9nbnluajBjcFFtQ2RaNzRJWTd6bnhOYmgwTnJxeFo3Yi1iZw",
-      "published": "2026-12-04T14:03:24Z",
-      "summary": "45% of UK firms more likely to pursue M&A as Budget boosts confidence Business Sale Report",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "4a7bc08ea3fa419a",
-      "title": "SCCG Management Partners With Affinity Group on Nevis Gaming Launch - Central New Jersey News",
-      "category": "services_partnerships_licensing",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSHZXSlExUmszNDJHUHI5bTMwT1p0S2ptQXNIbVpuVFg5REs2MzJodkVKX3pfdlA5MlBsUk8xd1BLczA5YUQ0dERtenZsc01fZThQa214VHV2TGF6WjM0ZUxyaEZkMWlhOG1BcVJyVFlMd1pmTEhDSV9TWjVLblpqcHExVGE1ejAtWDZjcTZCWnNfdDZMYWx0cU11Q090NzJpbEw1a0FtRVVTV0NtdTlFWDJCbE8wZ0w5Y0s1UUVGelRFcEh1",
-      "published": "2026-12-03T08:00:00Z",
-      "summary": "SCCG Management Partners With Affinity Group on Nevis Gaming Launch Central New Jersey News",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "3940e97d30de22e3",
-      "title": "Commercial Real Estate Enters 2027 on Firmer Footing Amid a Historic Construction Slowdown, According to Cushman & Wakefield",
-      "category": "real_estate_commercial_property",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2763916a204fe4a88b18c6c2b29224&url=https%3A%2F%2Ffinance.yahoo.com%2Freal-estate%2Farticles%2Fcommercial-real-estate-enters-2027-130000770.html&c=204961853048128711&mkt=en-us",
-      "published": "2026-12-03T05:00:00Z",
-      "summary": "Cushman & Wakefield (NYSE: CWK), a leading global real estate services firm, today released its 2027 North America Outlook, forecasting continued economic expansion and improving property fundamentals ...",
-      "discovery_utc": "2026-12-20T05:11:42Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "c7e66edc4b69c434",
-      "title": "\"I Want to Buy a Small Company and Expand My Business\"—What I Discussed in the First Meeting with a President in His 40s Considering His First Acquisition",
-      "category": "business_for_sale_acquisition",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2763939c4e41d3a939c030f694ec6a&url=https%3A%2F%2Fnote.com%2Fimexmanda%2Fn%2Fnb161651d6f21%3Fhl%3Den&c=6647302354394702369&mkt=en-us",
-      "published": "2026-12-02T19:00:00Z",
-      "summary": "I'm Shunsuke Tabata. I run iMEx, an M&A brokerage firm. Usually, I write about the side looking to hand over their company—that is, the selling owners. This time, however, the story is from the other ...",
-      "discovery_utc": "2026-12-20T05:11:42Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "9a3e6ab7bbaa8d1c",
-      "title": "MARK IP Expands Global IP Licensing Business Through International Strategic Partnerships",
-      "category": "services_partnerships_licensing",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27c9eb199f4cbbb37da32c0d5e2f2e&url=https%3A%2F%2Fwww.floridatoday.com%2Fpress-release%2Fstory%2F196046%2Fmark-ip-expands-global-ip-licensing-business-through-international-strategic-partnerships%2F&c=7844089917327487174&mkt=en-us",
-      "published": "2026-12-02T08:50:00Z",
-      "summary": "MARK IP aims to boost cross-border technology commercialization and international business collaboration, with South Korea serving as its strategic business hub SEOUL ...",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "1d8a652eff1068e5",
-      "title": "MARK IP Expands Global IP Licensing Business Through International Strategic Partnerships",
-      "category": "services_partnerships_licensing",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2763985fbe4d82ace17e54f931f587&url=https%3A%2F%2Fwww.floridatoday.com%2Fpress-release%2Fstory%2F196046%2Fmark-ip-expands-global-ip-licensing-business-through-international-strategic-partnerships%2F&c=7844089917327487174&mkt=en-us",
-      "published": "2026-12-02T08:50:00Z",
-      "summary": "MARK IP aims to boost cross-border technology commercialization and international business collaboration, with South Korea serving as its strategic business hub SEOUL ...",
-      "discovery_utc": "2026-12-20T05:11:42Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "d33befcf7012d0b0",
-      "title": "MARK IP Expands Global IP Licensing Business Through International Strategic Partnerships",
-      "category": "services_partnerships_licensing",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f78ea0ae44d1adfa2fadb0914b19&url=https%3A%2F%2Fwww.floridatoday.com%2Fpress-release%2Fstory%2F196046%2Fmark-ip-expands-global-ip-licensing-business-through-international-strategic-partnerships%2F&c=7844089917327487174&mkt=en-us",
-      "published": "2026-12-02T08:50:00Z",
-      "summary": "MARK IP aims to boost cross-border technology commercialization and international business collaboration, with South Korea serving as its strategic business hub SEOUL ...",
-      "discovery_utc": "2026-12-19T21:30:44Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "a99bd141f2f862eb",
-      "title": "20 Wholesale Clothing Vendors in the USA (2026) - Shopify",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mV0Z2aHFxdHdiaWx4YkI1WUdQZEYxOExEa2gzMHhkOWVRUS1pTG9yS0QzRE1tUmVweks5TnpYSDc1ZmJ2NTgtOUtrMXMwaEE2aDZDYldyZ19LTTRxbU9uVXhrMG4",
-      "published": "2026-12-02T08:00:00Z",
-      "summary": "20 Wholesale Clothing Vendors in the USA (2026) Shopify",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "729624a0cdc43506",
-      "title": "MARK IP Expands Global IP Licensing Business Through International Strategic Partnerships - Detroit Free Press",
-      "category": "services_partnerships_licensing",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSWdLUU1kM18wVHFpVUZ6dlRwbndkQWYyOFdhREprX0VoRHlfR3NHVkctTWVIUFRkc1ZwcWdHZXJOdkxtdnE1djlqdUFVVEd0ZC1KcDh0NzZhMThoSFZJekwwT19QNlhNTEx1M3plTlFaYXJ4MFJqam5VN2pmZE9lb19qWGt0eHpVT2FmZlRGVk0xU2JnZlBfWk4tMGlsZ0pEbDdqdm8zbGZWZmdIYzJ3Mm9RTnlpdWFKTGxLdzZWMUE3SVAzb200Wno3VU91bVpyTm5aRGJ3",
-      "published": "2026-12-02T08:00:00Z",
-      "summary": "MARK IP Expands Global IP Licensing Business Through International Strategic Partnerships Detroit Free Press",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "c278b623606c500e",
-      "title": "Pay first, dispute later: Proposed ACL reforms would require manufacturers to pay supplier… - Johnson Winter Slattery",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQ3JOZHk4eG1NQlJLZzZ6Qk9fVHI2TFIxTy1mSm12SVdFMW54U0dvN3oxbWNVX2tZNUFkNGRpb0Z5ZmliV19iSE4yZE5sUWRwNS1qQUFoN0VzNVZRLS1RYUtTd2xRMElpbF80TFBoZzlKRWlFTW1PUzFTMm9jLUhtOEFqTnViUkZMWURvMHBlY1dadDlIcTFyWjd0SkJqNktXT1F0ZFV0dWNySGRFMjhNbWZQLUhMbEpWSmgxUXNBc1Z4UEFwLW51N2RKd1dZLUpGVWx0NjRMVXdRSDdSREdtODBCLVF6V1VHOEhqMzZ2SGI",
-      "published": "2026-12-02T08:00:00Z",
-      "summary": "Pay first, dispute later: Proposed ACL reforms would require manufacturers to pay supplier… Johnson Winter Slattery",
-      "discovery_utc": "2026-12-20T05:11:42Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "eea432fbdf3116e7",
-      "title": "KoreWire and Black Dog Venture Partners Announce Strategic Partnership to Expand Communications and Business Development Opportunities Across Private Capital Markets",
-      "category": "services_partnerships_licensing",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27c9eb199f4cbbb37da32c0d5e2f2e&url=https%3A%2F%2Fmarkets.businessinsider.com%2F2026%2F12%2F02%2Fkorewire-and-black-dog-venture-partners-announce-strategic-partnership-to-expand-communications-and-business-development-opportunities-across-private-capital-markets&c=15677100426509412710&mkt=en-us",
-      "published": "2026-12-01T16:00:00Z",
-      "summary": "Under the agreement, KoreWire will serve as a preferred media partner and sponsor of Black Dog Venture Partners’ next 10 venture capital pitch competitions, investor forums and startup showcases.",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "309431cebc286bf7",
-      "title": "KoreWire and Black Dog Venture Partners Announce Strategic Partnership to Expand Communications and Business Development Opportunities Across Private Capital Markets",
-      "category": "services_partnerships_licensing",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2763985fbe4d82ace17e54f931f587&url=https%3A%2F%2Fmarkets.businessinsider.com%2F2026%2F12%2F02%2Fkorewire-and-black-dog-venture-partners-announce-strategic-partnership-to-expand-communications-and-business-development-opportunities-across-private-capital-markets&c=15677100426509412710&mkt=en-us",
-      "published": "2026-12-01T16:00:00Z",
-      "summary": "Under the agreement, KoreWire will serve as a preferred media partner and sponsor of Black Dog Venture Partners’ next 10 venture capital pitch competitions, investor forums and startup showcases.",
-      "discovery_utc": "2026-12-20T05:11:42Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "9597c39126eefc1f",
-      "title": "KoreWire and Black Dog Venture Partners Announce Strategic Partnership to Expand Communications and Business Development Opportunities Across Private Capital Markets",
-      "category": "services_partnerships_licensing",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f78ea0ae44d1adfa2fadb0914b19&url=https%3A%2F%2Fmarkets.businessinsider.com%2F2026%2F12%2F02%2Fkorewire-and-black-dog-venture-partners-announce-strategic-partnership-to-expand-communications-and-business-development-opportunities-across-private-capital-markets&c=15677100426509412710&mkt=en-us",
-      "published": "2026-12-01T16:00:00Z",
-      "summary": "Under the agreement, KoreWire will serve as a preferred media partner and sponsor of Black Dog Venture Partners’ next 10 venture capital pitch competitions, investor forums and startup showcases.",
-      "discovery_utc": "2026-12-19T21:30:44Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "c01ef562edee129d",
-      "title": "KoreWire and Black Dog Venture Partners Announce Strategic Partnership to Expand Communications and Business Development Opportunities Across Private Capital Markets",
-      "category": "services_partnerships_licensing",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f6a873844c3d8e24e418ea041cc0&url=https%3A%2F%2Fmarkets.businessinsider.com%2F2026%2F12%2F02%2Fkorewire-and-black-dog-venture-partners-announce-strategic-partnership-to-expand-communications-and-business-development-opportunities-across-private-capital-markets&c=15677100426509412710&mkt=en-us",
-      "published": "2026-12-01T16:00:00Z",
-      "summary": "Under the agreement, KoreWire will serve as a preferred media partner and sponsor of Black Dog Venture Partners’ next 10 venture capital pitch competitions, investor forums and startup showcases.",
-      "discovery_utc": "2026-12-19T13:20:07Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "d64c3a1d2f073b8b",
-      "title": "Overstock Trader’s LinkedIn Group Surpasses 10,000 Members",
-      "category": "wholesale_bulk_inventory",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27c9e25d9045e7bc97c0b369d4a7c6&url=https%3A%2F%2Fwww.msn.com%2Fen-ph%2Fnews%2Fother%2Foverstock-trader-s-linkedin-group-surpasses-10000-members%2Far-AA2iEChP&c=3578151552398865576&mkt=en-us",
-      "published": "2026-12-01T11:17:04Z",
-      "summary": "This milestone reinforces Overstock Trader’s position as a leading resource for brands, retailers, and manufacturers navigating excess inventory challenges. Northampton, Massachusetts, Dec. 01, 2026 ...",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "cf88ff15e37e4fd4",
-      "title": "Overstock Trader’s LinkedIn Group Surpasses 10,000 Members",
-      "category": "wholesale_bulk_inventory",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b276390f3374cc684a252103f20b018&url=https%3A%2F%2Fwww.msn.com%2Fen-ph%2Fnews%2Fother%2Foverstock-trader-s-linkedin-group-surpasses-10000-members%2Far-AA2iEChP&c=3578151552398865576&mkt=en-us",
-      "published": "2026-12-01T11:17:04Z",
-      "summary": "This milestone reinforces Overstock Trader’s position as a leading resource for brands, retailers, and manufacturers navigating excess inventory challenges. Northampton, Massachusetts, Dec. 01, 2026 ...",
-      "discovery_utc": "2026-12-20T05:11:42Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "8bf48c4a98b0eb39",
-      "title": "Overstock Trader’s LinkedIn Group Surpasses 10,000 Members",
-      "category": "wholesale_bulk_inventory",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f69d7a69439fa8370ae6dbdac1d0&url=https%3A%2F%2Fwww.msn.com%2Fen-ph%2Fnews%2Fother%2Foverstock-trader-s-linkedin-group-surpasses-10000-members%2Far-AA2iEChP&c=3578151552398865576&mkt=en-us",
-      "published": "2026-12-01T11:17:04Z",
-      "summary": "This milestone reinforces Overstock Trader’s position as a leading resource for brands, retailers, and manufacturers navigating excess inventory challenges. Northampton, Massachusetts, Dec. 01, 2026 ...",
-      "discovery_utc": "2026-12-19T13:20:07Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "41a4e38f877b4eae",
-      "title": "Overstock Trader’s LinkedIn Group Surpasses 10,000 Members",
-      "category": "wholesale_bulk_inventory",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f786e48844499ac2bb84aa7712a5&url=https%3A%2F%2Fwww.manilatimes.net%2F2026%2F12%2F02%2Ftmt-newswire%2Fglobenewswire%2Foverstock-traders-linkedin-group-surpasses-10000-members%2F2481539&c=17211332010200059519&mkt=en-us",
-      "published": "2026-12-01T11:16:00Z",
-      "summary": "This milestone reinforces Overstock Trader’s position as a leading resource for brands, retailers, and manufacturers navigating excess inventory challenges. Northampton, Massachusetts, Dec. 01, 2026 ...",
-      "discovery_utc": "2026-12-19T21:30:44Z",
       "status": "discovered",
       "verification": "unverified"
     }
