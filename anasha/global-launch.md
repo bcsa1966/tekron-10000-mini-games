@@ -1,6 +1,6 @@
 # Anasha Breenas Global Launch Plan (Verified / Staged)
 
-Generated (UTC): 2026-12-19T21:30:48+00:00
+Generated (UTC): 2026-12-20T15:16:57+00:00
 
 ## Verified source of truth
 - Shopify store: https://5dhudk-xg.myshopify.com/
