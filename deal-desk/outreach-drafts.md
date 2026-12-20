@@ -1,6 +1,6 @@
 # Tekron Nexus Deal Desk - Outreach Drafts
 
-Generated (UTC): 2026-12-19T21:30:55Z
+Generated (UTC): 2026-12-20T05:11:53Z
 
 ## Rules (mandatory)
 
@@ -96,6 +96,23 @@ Tekron Nexus
 
 ### 5. Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program
 - Category: Government Private Contracts
+- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27639540414050b2fb386d9c1a77f7&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us
+
+Draft:
+
+Hi [Name/Team],
+
+I'm reaching out from Tekron Nexus. We came across the public listing/update "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27639540414050b2fb386d9c1a77f7&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
+
+If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
+
+If helpful, please reply with the right point of contact and preferred next step.
+
+Regards,
+Tekron Nexus
+
+### 6. Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program
+- Category: Government Private Contracts
 - Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f78be0e848b8b356bd1efcfd1fd8&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us
 
 Draft:
@@ -111,7 +128,7 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 6. Sherrill signs law to help small businesses win NJ Transit contracts - NJBIZ
+### 7. Sherrill signs law to help small businesses win NJ Transit contracts - NJBIZ
 - Category: Government Private Contracts
 - Source link: https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVh0RHZmak9Ha3pZakN3a1U3Rl9fLW8xQkNoYWxRUzZlN0d5bVlaM3huR0kzT3BiY09zU293UmxHZ0V5bkZuYXBCWlNNT29kZG9sY1d1NWtaRzRNaFVRNlZCUHJHUFdsLXRaQ05XRWYzWmxjOGVoc2U1OGc2S3VFNnpQQlZvaTQ
 
@@ -128,7 +145,7 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 7. Orchid Pharma expands Arcera licensing deal to 6 new markets with $31 million revenue opportunity - scanx.trade
+### 8. Orchid Pharma expands Arcera licensing deal to 6 new markets with $31 million revenue opportunity - scanx.trade
 - Category: Services Partnerships Licensing
 - Source link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU0hoMWhqRTJKRHo0aHpwRFdDSTd6YW5JcE1xTG1HVTRtekNaOFYwTVFFa2hQa25Da1BsbHVEWkZpNHJjMHI3aWIwY2pEWm1KaW1BOXdWN1laYTNqVXJLbnE1OUhLckRMeTMwS1JWd3BfbXdHcmJObjVXT1ZZSlZXQXFCeW1aZHBrT3huaVVCOEEwUUlaRGNEVzhVaGNBeWk0a09wSFJpWVo0Y2M2eGV0RFlNUVlxaTVtWW9nVXlqMENkY2c
 
@@ -145,7 +162,24 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 8. Sherrill signs law to help small businesses win NJ Transit contracts
+### 9. Sherrill signs law to help small businesses win NJ Transit contracts
+- Category: Government Private Contracts
+- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27639540414050b2fb386d9c1a77f7&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us
+
+Draft:
+
+Hi [Name/Team],
+
+I'm reaching out from Tekron Nexus. We came across the public listing/update "Sherrill signs law to help small businesses win NJ Transit contracts" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27639540414050b2fb386d9c1a77f7&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
+
+If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
+
+If helpful, please reply with the right point of contact and preferred next step.
+
+Regards,
+Tekron Nexus
+
+### 10. Sherrill signs law to help small businesses win NJ Transit contracts
 - Category: Government Private Contracts
 - Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f78be0e848b8b356bd1efcfd1fd8&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us
 
@@ -154,40 +188,6 @@ Draft:
 Hi [Name/Team],
 
 I'm reaching out from Tekron Nexus. We came across the public listing/update "Sherrill signs law to help small businesses win NJ Transit contracts" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f78be0e848b8b356bd1efcfd1fd8&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
-
-If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
-
-If helpful, please reply with the right point of contact and preferred next step.
-
-Regards,
-Tekron Nexus
-
-### 9. Sherrill signs law to help small businesses win NJ Transit contracts
-- Category: Government Private Contracts
-- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f6a48c194e63be4e558239178d05&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us
-
-Draft:
-
-Hi [Name/Team],
-
-I'm reaching out from Tekron Nexus. We came across the public listing/update "Sherrill signs law to help small businesses win NJ Transit contracts" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f6a48c194e63be4e558239178d05&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
-
-If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
-
-If helpful, please reply with the right point of contact and preferred next step.
-
-Regards,
-Tekron Nexus
-
-### 10. Ecer.com Introduces E-E-A-T Trust-Building Service to Help Exporters Strengthen Website Credibility in AI-Powered Search - Kosmo Online
-- Category: Import Export
-- Source link: https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT3cycWFXZm0weHNidFQyQ0t4N3VOTlhadVB2V3ZqRVFkMzdUM21vWjc5ZFZtaVRYQmpSeDc0dHc1V0Nha0JrWm5TdTI0emhEa0g1bU9FekhZYjJQMjhFcXl4UHh0TkxtRERGMFkyUkp0LWVOQVVfNElNdmdJQWdDeTZzSFlFM2o5ckdNcjNqc0Y0Vm5HOVdpd1owUV84ZEJuWklPZmo2eEJzeWtWT2VrQ0ZjaS1ta2JxTkZHRC10Wkl4SXlDTG9VNjkxcGZBQTd1T01pWl9iSzA5WldlblRpNHJNSkZrVlYxbGpSMXFR
-
-Draft:
-
-Hi [Name/Team],
-
-I'm reaching out from Tekron Nexus. We came across the public listing/update "Ecer.com Introduces E-E-A-T Trust-Building Service to Help Exporters Strengthen Website Credibility in AI-Powered Search - Kosmo Online" (https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT3cycWFXZm0weHNidFQyQ0t4N3VOTlhadVB2V3ZqRVFkMzdUM21vWjc5ZFZtaVRYQmpSeDc0dHc1V0Nha0JrWm5TdTI0emhEa0g1bU9FekhZYjJQMjhFcXl4UHh0TkxtRERGMFkyUkp0LWVOQVVfNElNdmdJQWdDeTZzSFlFM2o5ckdNcjNqc0Y0Vm5HOVdpd1owUV84ZEJuWklPZmo2eEJzeWtWT2VrQ0ZjaS1ta2JxTkZHRC10Wkl4SXlDTG9VNjkxcGZBQTd1T01pWl9iSzA5WldlblRpNHJNSkZrVlYxbGpSMXFR) and wanted to confirm whether it is still active and open to a qualified introduction.
 
 If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
 
