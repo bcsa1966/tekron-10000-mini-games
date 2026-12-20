@@ -1,6 +1,6 @@
 # Nexus AI Deal Analysis
 
-Generated: 2026-12-20T12:17:09Z
+Generated: 2026-12-20T17:22:05Z
 
 AI model not configured; deterministic matching used.
 
