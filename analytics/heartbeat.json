@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-19T17:24:49Z",
+  "last_run_utc": "2026-12-20T17:33:24Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -7,7 +7,7 @@
     "url": "https://payhip.com/reachhigherthanbefore",
     "note": "bot-protection may block automated checks; 403 does not mean the store is down"
   },
-  "headline_count": 19,
+  "headline_count": 20,
   "headlines": [
     {
       "source": "GameSpot",
@@ -26,6 +26,18 @@
       "title": "All Main Story Deaths In GTA 6",
       "link": "https://www.gamespot.com/articles/all-main-story-deaths-in-gta-6/",
       "date": "Fri, 18 Dec 2026 16:10:22 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+      "link": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+      "date": "Sun, 20 Dec 2026 15:05:00 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Resident Evil Veronica Is Capcom\u2019s Chance To Turn a Flawed Favorite Into One of 2027\u2019s Best Games",
+      "link": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
+      "date": "Sat, 19 Dec 2026 18:00:00 +0000"
     },
     {
       "source": "IGN",
@@ -56,18 +68,6 @@
       "title": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
       "link": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
       "date": "Fri, 18 Dec 2026 21:17:48 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "Call of Duty: Modern Warfare 4 Is $30 Off for Final Day of Best Buy's Gaming Sale",
-      "link": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-is-30-off-for-final-day-of-best-buys-gaming-sale",
-      "date": "Fri, 18 Dec 2026 15:07:52 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "'Competition Keeps You Sharp' \u2014 IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
-      "link": "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
-      "date": "Fri, 18 Dec 2026 14:00:00 +0000"
     }
   ]
 }
