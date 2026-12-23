@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-23T13:56:30Z",
+  "generated_utc": "2026-12-23T23:05:58Z",
   "disclaimer": "Discovered public leads only. Not verified deals. No outreach sent automatically.",
   "count": 120,
   "warnings": [],
   "opportunities": [
     {
-      "id": "d722751b19e70670",
-      "title": "Shanghai TAS 2027 Connects International Audio Brands with China’s High-End Market - audioXpress",
-      "category": "manufacturers_distributors_suppliers",
+      "id": "24fb30f6a87f6fa5",
+      "title": "Caliper Remanufacturer Nastra’s Plant Closes; Equipment Up for Auction - The BRAKE Report",
+      "category": "commercial_industrial_equipment",
       "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3FmZjNNUFN1ekpqVWZVaFZiVF9EclRhMVktQjBTRzBkTU5oSXFEd3JYbDEzM3dFSHpSWGh4Ykc0MFlBbzlLTWxSeDlKdk1qV2JEQ1JLMWZIRFR5RkY5SDAxM3gxWnRKMkNDRXRrUnJpNDY0bU01Q1lzWTRJQmNMR1NNeldVZVdzY1NXZkVEVWNDd2kxR3JVSXZXUjlxUUZoVjk5TWEyS3RpZUszM05nQg",
-      "published": "2026-12-23T12:54:31Z",
-      "summary": "Shanghai TAS 2027 Connects International Audio Brands with China’s High-End Market audioXpress",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUE4NHF2Mzc3RUtyTF9MdFR0ZGlIZVRjVWJucjNnX0NmWEE2OEJxMmJ5eE1HVXhEZTZWRTVQSWprQXRDcm8xWjRpOUFubVcxUHl5S2lNc2pFNl9UVTlpNWhsNUhOQVAtaGhocGtWazBqbHhrVGRpQmNzOHJ0MjJDRWZCSHkyZw",
+      "published": "2026-12-23T14:12:09Z",
+      "summary": "Caliper Remanufacturer Nastra’s Plant Closes; Equipment Up for Auction The BRAKE Report",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -24,7 +24,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMURQeXBxWHJqOEVDaGRzV05RdjdleVpjMnhoXy1uc1Bza1psbTRBWVhyZENlelRsWU5oa0oxVEF2QVNZZFFiaGhhLVQ",
       "published": "2026-12-23T10:07:38Z",
       "summary": "International firms seek Syrian partners at HOST EXPO SYRIA سانا",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -36,7 +36,43 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcERadEl3RDVrd1FPMjVvUmJKa3A2M1hibVRScmVjWW1GdHdBUGhKekVVLWRTNWRmU09XcmJadVZlVGEwbF8tTmZWRG51LUZraThlcGN2cU9od2lnajE2MEdUY2NZTXF6YjlmazJQdi0",
       "published": "2026-12-23T09:05:50Z",
       "summary": "December 2026 Industrial Report: Strong Construction Activity Despite Challenging Economic Context CommercialCafe",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "e57a166bc603ffb2",
+      "title": "Executive Order 48: Advancing Small Business Opportunity and Modernizing the North Carolina Small Business Enterprise Program",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2c53d28df04e18848d9d1c337cea4b&url=https%3A%2F%2Fgovernor.nc.gov%2Fexecutive-order-48-advancing-small-business-opportunity-and-modernizing-north-carolina-small&c=6118563904725032931&mkt=en-us",
+      "published": "2026-12-23T04:00:00Z",
+      "summary": "WHEREAS, pursuant to Article III of the North Carolina Constitution and N.C. Gen. Stat. §§ 143A-4 and 143B-4, the Governor is the chief executive officer of the State and is responsible for ...",
+      "discovery_utc": "2026-12-23T23:05:47Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "d722751b19e70670",
+      "title": "Shanghai TAS 2027 Connects International Audio Brands with China’s High-End Market - audioXpress",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3FmZjNNUFN1ekpqVWZVaFZiVF9EclRhMVktQjBTRzBkTU5oSXFEd3JYbDEzM3dFSHpSWGh4Ykc0MFlBbzlLTWxSeDlKdk1qV2JEQ1JLMWZIRFR5RkY5SDAxM3gxWnRKMkNDRXRrUnJpNDY0bU01Q1lzWTRJQmNMR1NNeldVZVdzY1NXZkVEVWNDd2kxR3JVSXZXUjlxUUZoVjk5TWEyS3RpZUszM05nQg",
+      "published": "2026-12-22T23:35:00Z",
+      "summary": "Shanghai TAS 2027 Connects International Audio Brands with China’s High-End Market audioXpress",
+      "discovery_utc": "2026-12-23T23:05:47Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "c8afb649e26145db",
+      "title": "Governor Josh Stein Issues Executive Order to Help North Carolina Small Businesses Compete for State Contracts",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2c53d28df04e18848d9d1c337cea4b&url=https%3A%2F%2Fgovernor.nc.gov%2Fnews%2Fpress-releases%2F2026%2F12%2F23%2Fgovernor-josh-stein-issues-executive-order-help-north-carolina-small-businesses-compete-state&c=18399143698267462990&mkt=en-us",
+      "published": "2026-12-22T16:01:00Z",
+      "summary": "Today Governor Josh Stein signed Executive Order 48 to encourage more state government contracting with qualified North Carolina small businesses. Under the executive order, the NC Department of ...",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -48,7 +84,7 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96QjJTSkkzY1FHSk0tRXNhSkpSVjBGeUZGM21veFlGNVhOXzdmTU9rcFBXRUlwX1c4RlNLcE84dVo1RHFoWm9Jb1pXZ3ZZWmh1N0ItZS13UHZQV3NEZjJ2UHc4RkIzVmpuUVRabFZDdWxnbkdF",
       "published": "2026-12-22T02:43:43Z",
       "summary": "Onconic Therapeutics Targets Global Licensing Deals at JPM Healthcare Conference Businesskorea",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -72,7 +108,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVU45bWgtd2hVbjN4MWR6WXpBejVGa1lMMG9vTW1QMWgySjVLWTZCUzR5bmNfUjZ4ZC1CcmxjbktfNGVBTEpoX01fYnliMkNld3M1X1F6Z1NHMFBBcUJ5cnFLOWF5MW11Q0RoSzBqNE00TFlVVm1zUmNucmIyOU1zNnltM0otZTVwYjhiN3ozR3ZfYndwZDhRalprYzNZUjZScERxZUk0NzB6VVpOYzlncEtENm1QVVoxUVB0QUdDbUtTczY4bDlv",
       "published": "2026-12-21T21:00:00Z",
       "summary": "US seafood suppliers turning to Food Export USA to take advantage of trade show opportunities SeafoodSource",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -216,7 +252,7 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVjhsdC03ZVp5T3prMDJwUWZqVmtySTR5UGdRSFYzY0RzQ3lhcW84elVLb29XQnhuNVhhQWkxU3VsMUVjOWpmQmg2VVFZelNabkdVUW9Xa25fbnJtWURIcWVIOEFhWmltVF94Z3dobWlXSzVISGR5aW5jbEVWcmE1Q0d4ekppZGtjcTI5OEVzdWtIWjZaamdlSlBqS3FnT25SX1AtLXNHM2tQREVLeDZLWXFwTnNwek1CUFQyczgzYnFYTXVRT1QxWi1aSEp5T18yVnpTbVRsY9IB3AFBVV95cUxOZFJXejc5SHJ1RVRRXzJ0eUFWUm4zbjJzTnBGVGtGeFFpMWlWWEZiNGlfLVQ3YnF0U1ZCYkxlNkFFaHRRVVNZalZzTFozT2ZuT1BYNzlPcXNVazY3SW5USUVnaUtscWZ6TFNLN1R0M3M5M1g1YUI5bFBlaGMzNXpVejYxVnJBdVJvWnNPbHBSVHNsckZ5RE0tUmtieUgzdDNFVlYzV0Z3R0huMTR2SjVYenJ3aF9FdEhnU2RyQ3NnV2ZtRURCQkM4N0c0QkhiazZFMWdEQXNCLW9yOTk4",
       "published": "2026-12-20T07:19:52Z",
       "summary": "FTAs open new growth avenues for India's electronics, digital services: ESC Business Standard",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -245,6 +281,30 @@
       "verification": "unverified"
     },
     {
+      "id": "d9a81dc8326290b6",
+      "title": "Fresh Lychee Price: 0.72–18.83 USD/kg (Dec 2026) - Tridge",
+      "category": "import_export",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIUS1oVVBtQzROZEJNSEtqaVdTU1VlelVETUNnVHN5VVItNGNKaE5TcUNlcTlraXJmWUJEdm0zbUNIRUZldG1KNV9VTHdpeU5pTkZXWXJXbTNmSllwS0Y5Nw",
+      "published": "2026-12-19T08:00:00Z",
+      "summary": "Fresh Lychee Price: 0.72–18.83 USD/kg (Dec 2026) Tridge",
+      "discovery_utc": "2026-12-23T23:05:47Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "ed909c8f7e9b3d0b",
+      "title": "Dried Mung Bean Price: 0.80–1.13 USD/kg (Dec 2026) - Tridge",
+      "category": "import_export",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nbHFGSUo1blY2RnJLaDNQUlZRTkV6SGtVakpWajIwdFRBZXNJRkt3WFV4Ry0xZW9CRTlqQkJ2eWhXVmV6Y2lVaVFHblRJb3BZVXJuSnd1ZnR0RnlIaG1rTW9lNjg",
+      "published": "2026-12-19T08:00:00Z",
+      "summary": "Dried Mung Bean Price: 0.80–1.13 USD/kg (Dec 2026) Tridge",
+      "discovery_utc": "2026-12-23T23:05:47Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "b814015e3c2dbc43",
       "title": "The Complete Guide to Buy from 1688 Outside China - WorldFirst",
       "category": "manufacturers_distributors_suppliers",
@@ -257,18 +317,6 @@
       "verification": "unverified"
     },
     {
-      "id": "d9a81dc8326290b6",
-      "title": "Fresh Lychee Price: 0.72–18.83 USD/kg (Dec 2026) - Tridge",
-      "category": "import_export",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIUS1oVVBtQzROZEJNSEtqaVdTU1VlelVETUNnVHN5VVItNGNKaE5TcUNlcTlraXJmWUJEdm0zbUNIRUZldG1KNV9VTHdpeU5pTkZXWXJXbTNmSllwS0Y5Nw",
-      "published": "2026-12-19T08:00:00Z",
-      "summary": "Fresh Lychee Price: 0.72–18.83 USD/kg (Dec 2026) Tridge",
-      "discovery_utc": "2026-12-23T13:56:20Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
       "id": "4c458fdb0cba4729",
       "title": "Fresh Habanero Pepper Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
       "category": "import_export",
@@ -276,18 +324,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85bzViSWp2ZlhwQmxmYWlST2ZhYmFRVjUwZzFDX2o4MzRKbTNyekhqNlgwTXhmR254eHZxM2N5LWgyaWpYTlBxR3JUcEpwUm00WTg0R3VCdzFpLWx6QldQUEFSdDFfWUtsemZScA",
       "published": "2026-12-19T08:00:00Z",
       "summary": "Fresh Habanero Pepper Suppliers, Trade & Prices — Market Overview 2026 Tridge",
-      "discovery_utc": "2026-12-23T13:56:20Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "ed909c8f7e9b3d0b",
-      "title": "Dried Mung Bean Price: 0.80–1.13 USD/kg (Dec 2026) - Tridge",
-      "category": "import_export",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nbHFGSUo1blY2RnJLaDNQUlZRTkV6SGtVakpWajIwdFRBZXNJRkt3WFV4Ry0xZW9CRTlqQkJ2eWhXVmV6Y2lVaVFHblRJb3BZVXJuSnd1ZnR0RnlIaG1rTW9lNjg",
-      "published": "2026-12-19T08:00:00Z",
-      "summary": "Dried Mung Bean Price: 0.80–1.13 USD/kg (Dec 2026) Tridge",
       "discovery_utc": "2026-12-23T13:56:20Z",
       "status": "discovered",
       "verification": "unverified"
@@ -409,6 +445,18 @@
       "published": "2026-12-18T20:47:56Z",
       "summary": "Sherrill signs law to expand contracting opportunities for small businesses New Jersey Globe",
       "discovery_utc": "2026-12-19T21:30:44Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "0ca857cb645eb001",
+      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2c53d28df04e18848d9d1c337cea4b&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
+      "published": "2026-12-18T20:15:00Z",
+      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -540,7 +588,7 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVh0RHZmak9Ha3pZakN3a1U3Rl9fLW8xQkNoYWxRUzZlN0d5bVlaM3huR0kzT3BiY09zU293UmxHZ0V5bkZuYXBCWlNNT29kZG9sY1d1NWtaRzRNaFVRNlZCUHJHUFdsLXRaQ05XRWYzWmxjOGVoc2U1OGc2S3VFNnpQQlZvaTQ",
       "published": "2026-12-18T18:39:09Z",
       "summary": "Sherrill signs law to help small businesses win NJ Transit contracts NJBIZ",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -553,6 +601,18 @@
       "published": "2026-12-18T15:05:29Z",
       "summary": "Orchid Pharma expands Arcera licensing deal to 6 new markets with $31 million revenue opportunity scanx.trade",
       "discovery_utc": "2026-12-21T05:48:01Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "58cdfab453c8709e",
+      "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2c53d28df04e18848d9d1c337cea4b&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us",
+      "published": "2026-12-18T10:37:00Z",
+      "summary": "Gov. Mikie Sherrill signed legislation creating mentorship programs at NJ Transit and the NJ Turnpike Authority for small and disabled veteran-owned businesses.",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -696,7 +756,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT3cycWFXZm0weHNidFQyQ0t4N3VOTlhadVB2V3ZqRVFkMzdUM21vWjc5ZFZtaVRYQmpSeDc0dHc1V0Nha0JrWm5TdTI0emhEa0g1bU9FekhZYjJQMjhFcXl4UHh0TkxtRERGMFkyUkp0LWVOQVVfNElNdmdJQWdDeTZzSFlFM2o5ckdNcjNqc0Y0Vm5HOVdpd1owUV84ZEJuWklPZmo2eEJzeWtWT2VrQ0ZjaS1ta2JxTkZHRC10Wkl4SXlDTG9VNjkxcGZBQTd1T01pWl9iSzA5WldlblRpNHJNSkZrVlYxbGpSMXFR",
       "published": "2026-12-18T09:52:03Z",
       "summary": "Ecer.com Introduces E-E-A-T Trust-Building Service to Help Exporters Strengthen Website Credibility in AI-Powered Search Kosmo Online",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -721,6 +781,30 @@
       "published": "2026-12-18T08:08:00Z",
       "summary": "MTU Aero Engines NA O.N. (ETR:MTXGn) is reportedly exploring a rival takeover bid for UK aerospace supplier Melrose Industries PLC (LON:MRON), according to Bloomberg, setting the stage for a potential ...",
       "discovery_utc": "2026-12-22T14:12:53Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "0c2f7e9d0cd44a4d",
+      "title": "How to buy wholesale from China: 3 options (+ how to save on costs) - WorldFirst",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTi1BY0UwRUFKZVF6amp3TWJINlpnQ2ZNeEdURFlIT2xKZTZialozZzNhanRFY1gtejlLcW9XX0xpZEg3VWNnU1g1UU5GaUVHMFBOY195dnhkMndEWkRjTjhxb3lSeFpZZllGQXZ5R19UTUNCVUR4Y2piQWFpTXhtMDhkc0xrc2VPbHRKd2lxR0RjX0lnaldtQg",
+      "published": "2026-12-18T08:00:00Z",
+      "summary": "How to buy wholesale from China: 3 options (+ how to save on costs) WorldFirst",
+      "discovery_utc": "2026-12-23T23:05:47Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "3c3a5b2a31c6c548",
+      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2c53d132194c55b2bd9953f5cd3d2f&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
+      "published": "2026-12-18T06:47:00Z",
+      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -888,7 +972,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVC1ZN0ZyNEphR3BXSXdvV3pabHlZb2RuRTJlWjN5RjVEVHZmLXhPWkVpLTBLamxBT0dFRU9LYl9VbHRhbzZoX1VLdG5CTzh1bVVZbWYycHg4NHRXZndoNVY2YmVMU2ZPaVVQZ2x5aDd5TU9fNVRsR3h6YVE4V0pRckItYjh0dVpHTHVTeWFiSlZjdnl5N1lsQXVnUHZJazc2eUNBekJMRGlLV19sLWszQ0E0MkgtbjR6UXl3TmZMSmxRXzE5VDhfZW9xcl90SXM",
       "published": "2026-12-17T18:02:56Z",
       "summary": "Friend Commercial Real Estate Brokers Sale of Class A Industrial Condominiums in Upper Marlboro citybiz",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1092,7 +1176,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkE0UndqZ1ZhbWhmRjAxQy1rUEFITXhzREhqQzFJTW1RSEVqT1UtZFJnZnlnUUZRWktXYVZ1d0pQbXkxSnI0VU1BNlNmLXcyeWFzc3RtTmlOQ1h5TDhUS2R6RXkxOXdxbDd1SVNmZUU2ZHU4OUhOdks3SS1xcWZhMEs0RjA3TmdYQlFXYWNqZi1kOGY5SmxxckFkeXVDVW1EUkstZFRTZWFjbThDdHZNSjdtWDJ1aUxwNVFnYkgyaHU4dDBkbDA5QndfTnI2Vk9pSHc",
       "published": "2026-12-16T23:36:57Z",
       "summary": "Small Business Contracting Opportunities Continue To Expand Legal 500",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1104,7 +1188,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc3RteXlhMk15ZHFESHNickZPLXQtRG1TT29WZWJwV0U2dFZBMDllRGd5NTg1RmhMSlU2UjhLY1R5ODlsZ1QxbWhBem5ld3RMVG8zSmFackxnNTF5c3cxaV9Pdkt2Y2RFem41SWMtZW45aTRvWUdCQVl2WWt2dXFhanhpX1lKT0NBbmgzU2pNZV9OVll6cVNaVG51bGFScTJOb1d3bDNyYXpvUlI5MWxSYnZ1X1padHZMQVQtX2VZMWRkVVFWV1lj",
       "published": "2026-12-16T19:08:52Z",
       "summary": "Industrial Tenant Becomes Owner in 26,769 SF Robstown Property Sale The Des Moines Register",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1117,6 +1201,18 @@
       "published": "2026-12-16T17:18:56Z",
       "summary": "Industrial Tenant Becomes Owner in 26,769 SF Robstown Property Sale Detroit Free Press",
       "discovery_utc": "2026-12-23T06:09:06Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "27455248f399fe38",
+      "title": "Comparing Financial Businesses for Sale and Preparing an Acquisition Brief",
+      "category": "business_for_sale_acquisition",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2c53cfc9dc49c1ae17a297d470cc3e&url=https%3A%2F%2Ffinchannel.com%2Fcomparing-financial-businesses-for-sale-and-preparing-an-acquisition-brief%2F145434%2Fpersonal-finance%2F2026%2F12%2F&c=3014288767351998786&mkt=en-us",
+      "published": "2026-12-16T12:50:00Z",
+      "summary": "A financial business acquisition starts with a description of what the buyer wants to operate. Without that description, a shortlist can mix companies with different activities, contractual ...",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1289,6 +1385,18 @@
       "verification": "unverified"
     },
     {
+      "id": "97945b963ba86a8c",
+      "title": "Japan’s trade gap widens as imports outpace exports",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2c53d3bc544985bc24b8b5ea568e64&url=https%3A%2F%2Fseekingalpha.com%2Fnews%2F4683107-japans-trade-gap-widens-as-imports-outpace-exports&c=18073060893130252565&mkt=en-us",
+      "published": "2026-12-15T21:37:00Z",
+      "summary": "Japan’s trade balance swung to a deficit of JPY 1,216.6B in November 2026 from a surplus of JPY 261.2B a year earlier, ...",
+      "discovery_utc": "2026-12-23T23:05:47Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "342b9a4fc7e724c3",
       "title": "India-US trade pact could open export opportunities for Delhi businesses",
       "category": "import_export",
@@ -1308,7 +1416,7 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUEFSMHhxSHNOY1ZTZGU4M1JmRXBMVWNOb0NsRDQ0RFhFOXdrT0NHSnUyeUZYb2xTUHdlYzJPYTZpUmg3bWdiamw0OTA0aGpsdFJpd0g1WTFWYkZLbFE0b2kzbFVaUjZxSURjUHlVNTBQeFFzZnZXUTNvZDRwQkpRM3BISWNzS0lxdlZ1UHc2UkpudjFKWENTNE4wOW5BWndpNGZQVTFjOHljN2pMM3BhS2JUY3QzTkFoMUgtYXRiM0Y2bVJBVkpodlVnTGFUUGRDaHZfUHhocW5NUFloT3dsZ21mNGE",
       "published": "2026-12-15T14:00:00Z",
       "summary": "Happy Popper Publishes Restaurant Sourcing Guide and Full Delivery Rates for Wholesale Food Supplies in Malaysia Newswire",
-      "discovery_utc": "2026-12-23T13:56:20Z",
+      "discovery_utc": "2026-12-23T23:05:47Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1333,114 +1441,6 @@
       "published": "2026-12-15T09:50:16Z",
       "summary": "From Investment to Trade: What the US–Uzbekistan Partnership Could Mean for Global Supply Chains Global Trade Magazine",
       "discovery_utc": "2026-12-22T14:12:53Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "4f7e5b9628413176",
-      "title": "Happy Popper Publishes Restaurant Sourcing Guide and Full Delivery Rates for Wholesale Food Supplies in Malaysia",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2b0435ff604571b8925871e29f7cb4&url=https%3A%2F%2Ffinance.yahoo.com%2Fsmall-business%2Farticles%2Fhappy-popper-publishes-restaurant-sourcing-140000921.html&c=17463185214621899193&mkt=en-us",
-      "published": "2026-12-15T06:01:00Z",
-      "summary": "Klang wholesaler sets out where restaurants buy each part of their order, and lists its own prices and delivery charges onlineKLANG, MY / ACCESS Newswire / / Happy Popper, a factory-direct food and ...",
-      "discovery_utc": "2026-12-22T23:13:50Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "1f87bb7f0d21086e",
-      "title": "Happy Popper Publishes Restaurant Sourcing Guide and Full Delivery Rates for Wholesale Food Supplies in Malaysia",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2a856b06a7435e8ad68b30d9b6f90f&url=https%3A%2F%2Ffinance.yahoo.com%2Fsmall-business%2Farticles%2Fhappy-popper-publishes-restaurant-sourcing-140000921.html&c=17463185214621899193&mkt=en-us",
-      "published": "2026-12-15T06:01:00Z",
-      "summary": "Klang wholesaler sets out where restaurants buy each part of their order, and lists its own prices and delivery charges onlineKLANG, MY / ACCESS Newswire / / Happy Popper, a factory-direct food and ...",
-      "discovery_utc": "2026-12-22T14:12:53Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "d2b1cc3416c3f43f",
-      "title": "Happy Popper Publishes Restaurant Sourcing Guide and Full Delivery Rates for Wholesale Food Supplies in Malaysia",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b29c7b4ffcb4b289e434e7ce7f33c85&url=https%3A%2F%2Ffinance.yahoo.com%2Fsmall-business%2Farticles%2Fhappy-popper-publishes-restaurant-sourcing-140000921.html&c=17463185214621899193&mkt=en-us",
-      "published": "2026-12-15T06:01:00Z",
-      "summary": "Klang wholesaler sets out where restaurants buy each part of their order, and lists its own prices and delivery charges onlineKLANG, MY / ACCESS Newswire / / Happy Popper, a factory-direct food and ...",
-      "discovery_utc": "2026-12-22T00:43:26Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "e2d4a4e2b46f2adf",
-      "title": "Happy Popper Publishes Restaurant Sourcing Guide and Full Delivery Rates for Wholesale Food Supplies in Malaysia",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b29479977f94e38a106f687643d51d9&url=https%3A%2F%2Ffinance.yahoo.com%2Fsmall-business%2Farticles%2Fhappy-popper-publishes-restaurant-sourcing-140000921.html&c=17463185214621899193&mkt=en-us",
-      "published": "2026-12-15T06:01:00Z",
-      "summary": "Klang wholesaler sets out where restaurants buy each part of their order, and lists its own prices and delivery charges onlineKLANG, MY / ACCESS Newswire / / Happy Popper, a factory-direct food and ...",
-      "discovery_utc": "2026-12-21T15:36:51Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "c94b95156d385a9d",
-      "title": "Happy Popper Publishes Restaurant Sourcing Guide and Full Delivery Rates for Wholesale Food Supplies in Malaysia",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27c9e7c6d84acfbe7b795f230a4296&url=https%3A%2F%2Ffinance.yahoo.com%2Fsmall-business%2Farticles%2Fhappy-popper-publishes-restaurant-sourcing-140000921.html&c=17463185214621899193&mkt=en-us",
-      "published": "2026-12-15T06:01:00Z",
-      "summary": "Klang wholesaler sets out where restaurants buy each part of their order, and lists its own prices and delivery charges onlineKLANG, MY / ACCESS Newswire / / Happy Popper, a factory-direct food and ...",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "806a37c165990836",
-      "title": "Bid Banana Launches Government Bid Data Partner Program, Names Ramp First Featured Partner",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b29479a56674410b6413e475a2fdd74&url=https%3A%2F%2Ffinance.yahoo.com%2Fsmall-business%2Farticles%2Fbid-banana-launches-government-bid-054500673.html&c=13146105855312233295&mkt=en-us",
-      "published": "2026-12-14T21:45:00Z",
-      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
-      "discovery_utc": "2026-12-21T15:36:51Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "747603d3bcdf7bf7",
-      "title": "Bid Banana Launches Government Bid Data Partner Program, Names Ramp First Featured Partner",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27c9e823494bd285dd5a12a32dfd96&url=https%3A%2F%2Ffinance.yahoo.com%2Fsmall-business%2Farticles%2Fbid-banana-launches-government-bid-054500673.html&c=13146105855312233295&mkt=en-us",
-      "published": "2026-12-14T21:45:00Z",
-      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "689d6926c6383e33",
-      "title": "Bid Banana Launches Government Bid Data Partner Program, Names Ramp First Featured Partner",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f6a48c194e63be4e558239178d05&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F328734%2Fbid-banana-launches-government-bid-data-partner-program-names-ramp-first-featured-partner-z61wie&c=1983291162127791751&mkt=en-us",
-      "published": "2026-12-14T21:45:00Z",
-      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
-      "discovery_utc": "2026-12-19T13:20:07Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "38ea5855e460dea8",
-      "title": "South And South Trade Cooperation: ASEAN And Africa – Analysis",
-      "category": "import_export",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bccf3344ab8a36ef3b78f370df6&url=https%3A%2F%2Fwww.eurasiareview.com%2F15122026-south-and-south-trade-cooperation-asean-and-africa-analysis%2F&c=5697105854666832802&mkt=en-us",
-      "published": "2026-12-14T20:31:00Z",
-      "summary": "Despite the geopolitical challenges to the global multilateral trading system, more trade blocks are seeking trade linkages to move forward. For example, ...",
-      "discovery_utc": "2026-12-20T21:42:25Z",
       "status": "discovered",
       "verification": "unverified"
     }
