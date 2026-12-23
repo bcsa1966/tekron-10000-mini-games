@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-22T19:43:59Z",
+  "last_run_utc": "2026-12-23T19:23:50Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -7,8 +7,20 @@
     "url": "https://payhip.com/reachhigherthanbefore",
     "note": "bot-protection may block automated checks; 403 does not mean the store is down"
   },
-  "headline_count": 17,
+  "headline_count": 19,
   "headlines": [
+    {
+      "source": "GameSpot",
+      "title": "14 Features GTA 6 Needs In 2027",
+      "link": "https://www.gamespot.com/videos/14-features-gta-6-needs-in-2027/",
+      "date": "Wed, 23 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "GameSpot",
+      "title": "The Worst Alligator Hunter in GTA 6 \u2013 Leonida Man: Chapter 5",
+      "link": "https://www.gamespot.com/videos/the-worst-alligator-hunter-in-gta-6-leonida-man-chapter-5/",
+      "date": "Sat, 03 Jan 2026 19:00:00 +0000"
+    },
     {
       "source": "GameSpot",
       "title": "GTA 6 Has The Best Wheelchair Action Sequence Since Wolfenstein 2",
@@ -22,10 +34,28 @@
       "date": "Mon, 21 Dec 2026 21:47:40 +0000"
     },
     {
-      "source": "GameSpot",
-      "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
-      "link": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
-      "date": "Mon, 21 Dec 2026 16:09:46 +0000"
+      "source": "IGN",
+      "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
+      "link": "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs",
+      "date": "Wed, 23 Dec 2026 11:30:45 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
+      "link": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+      "date": "Tue, 22 Dec 2026 21:04:15 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
+      "link": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
+      "date": "Tue, 22 Dec 2026 21:01:23 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Cara Delevingne Loves GTA 6 So Much That She's Played 55 Hours, Even Taking Her PS5 on Flights for Work",
+      "link": "https://www.ign.com/articles/cara-delevingne-loves-gta-6-so-much-that-shes-played-55-hours-even-taking-her-ps5-on-flights-for-work",
+      "date": "Tue, 22 Dec 2026 20:04:12 +0000"
     },
     {
       "source": "IGN",
@@ -34,40 +64,10 @@
       "date": "Tue, 22 Dec 2026 18:00:00 +0000"
     },
     {
-      "source": "IGN",
-      "title": "The GTA 6 Mapping Project Is Over, but for the People Behind It, the Work Has Only Just Begun",
-      "link": "https://www.ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun",
-      "date": "Tue, 22 Dec 2026 10:53:51 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "Save 50% Off Hyrule Warriors: Age of Imprisonment Exclusively for Nintendo Switch 2",
-      "link": "https://www.ign.com/articles/hyrule-warriors-age-of-imprisonment-switch-2-game-december-2026",
-      "date": "Mon, 21 Dec 2026 19:05:00 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "Most GTA 6 Players Are Taking Their Time, With Just 11% of Fans Beating the Story",
-      "link": "https://www.ign.com/articles/gta-6-main-story-completion-rate-low",
-      "date": "Mon, 21 Dec 2026 17:55:10 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "GTA 6: Where to Find Those Gray Sweatpants for Jason",
-      "link": "https://www.ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason",
-      "date": "Mon, 21 Dec 2026 17:52:16 +0000"
-    },
-    {
       "source": "PC Gamer",
-      "title": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good",
-      "link": "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
-      "date": "Tue, 22 Dec 2026 14:29:12 +0000"
-    },
-    {
-      "source": "PC Gamer",
-      "title": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
-      "link": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
-      "date": "Tue, 22 Dec 2026 13:44:09 +0000"
+      "title": "Steam is a strip mall now",
+      "link": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
+      "date": "Wed, 23 Dec 2026 15:00:00 +0000"
     }
   ]
 }
