@@ -1,6 +1,6 @@
 # ANASHA GLOBAL STATUS
 
-Generated (UTC): 2026-12-23T16:41:16+00:00
+Generated (UTC): 2026-12-24T16:34:25+00:00
 
 ## Verified live (from repo docs)
 - Shopify store: https://5dhudk-xg.myshopify.com/ (verified in `ANASHA_CAMPAIGN.md`).
