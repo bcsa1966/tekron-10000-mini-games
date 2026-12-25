@@ -1,9 +1,23 @@
 {
-  "generated_utc": "2026-12-24T23:00:38Z",
+  "generated_utc": "2026-12-25T06:15:05Z",
   "disclaimer": "Discovered public leads only. Not verified deals. No outreach sent automatically.",
   "count": 120,
-  "warnings": [],
+  "warnings": [
+    "fetch_failed:google_news:government_private_contracts"
+  ],
   "opportunities": [
+    {
+      "id": "1b595b9b4b739941",
+      "title": "Trade strategy overhaul sought - The Express Tribune",
+      "category": "import_export",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ET2VZcFcwNElfenlGUC1VZ1dETGRYMXVXNUtqbXV0NkNjQlBlZmRySU95U3FBSEtlYkFwaHJmekVjb0oxSDZqd1NqMjJzcGQwNnhXRnlta0xDMG5Mc25qN2NMMlc2cGxfN3BuaXNXZWQ2RzFZb0HSAX5BVV95cUxPMDlvcHFyZzNqUzVCWk94TEVFNlBRVjR0Umd2cDhibDFYYXByYW1ha3BzY2N4WXBjeC0yOXZwampuWWtrQ2UzODlmczVVeHQwbHl4MTBZWkN5bkdiN29ycld2MVQ4UFc5NEFaZ3hHN0dKdmJsbkxiZnl2bVhHV1E",
+      "published": "2026-12-24T22:06:04Z",
+      "summary": "Trade strategy overhaul sought The Express Tribune",
+      "discovery_utc": "2026-12-25T06:14:54Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
     {
       "id": "ba54dc01e96212b1",
       "title": "Africa’s expensive skies: The hidden economic cost of disconnected African markets - Modern Ghana",
@@ -12,7 +26,19 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTZGa2ZnZnU5ZVJVNFhreklnNGhUdlpPNWd5aDR6R21UNEVYUU9VRWVCZUhxRk0zYmlQaDlGM3cxOGwtMF9mWDFjczhGQXBhOV9NVXV5cXFVbWpERERNR0pwRzJKQjVUSWIyeTY4TUlPR1J1WWlBc0k1eGFGN18zdkJTN0JIYnFjYzRxclBTLWVaaUF6YXRpVXVR0gGYAUFVX3lxTFBjWWFzeFppaVVmSUMtWndDVHJ3RG5DVV9sQWVtbGdFSHdkT2ItWTVxLVVFZzYxX0Iyd0RJNnlFRGZhbWN1eXFUdTJGaUsxM0Fsc3RMMk5HWkpnOXZPeTB0Y3NHS3J0akNBNVVSSGVnTnVsTXdmbzZZdGVzbkgtWG5OVkhLSEM0Mjk3M1dTZS1WdFItQjIxdmFj",
       "published": "2026-12-24T15:59:00Z",
       "summary": "Africa’s expensive skies: The hidden economic cost of disconnected African markets Modern Ghana",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "bfc1796ab16bd98f",
+      "title": "Milokssy Resto Identifies the Caribbean as Entertainment’s Next Growth Opportunity in Fifth Global Media’s 2027 Outlook - Cincinnati Enquirer",
+      "category": "services_partnerships_licensing",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQM1lRTEMxWGYwUFNDVHQxbUdMak1ndmtGUmtodmtTdVBSaXhKZFlRSndEQkRTc2N6YkU4clphaVI1QWZiR3psSHY4U0Q5SUEtVkh1ZmEyMjQ2WGVpb2g1VFA2eFZHckZleUF1ZTlVaEQ4aUE4VlB0SjFfM0VEQjV4YTRYZ01CU3FOaVZXSGdOUUJEUUltOEdYNVdSaHEtUmxsNVZjWW02SWswV2gwdGZVd2R6ejhSQ3IyTzRpcm5iQ0JUdHgtYW9lbTNPTDZiMmQ1VWNoYWhfbnJNQWE4OXluMXhselFIYUNlVnBIOWVJUXVfc0FhWmw5dTYzQUdlQkg2aHc",
+      "published": "2026-12-24T15:53:04Z",
+      "summary": "Milokssy Resto Identifies the Caribbean as Entertainment’s Next Growth Opportunity in Fifth Global Media’s 2027 Outlook Cincinnati Enquirer",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -24,7 +50,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1JPVWtEell1UkQyd3FMNTg4S1drLTRGVlVwT3NBREx2SE5nZWM1NXBfVTVsRFlkQWFNYlE0MG9YdXRnSVNZdC1zVG42SUpNaFRDbjFseWtOLVRpc2s2NzdQRDZlOF9vUXlUWTg4VkVZQmlnQ1FOS1c1X2VJU2dLWmlyYzRkNmdvZTV2bFVyR1EwdFBKaU01aExaZkVNUTBERmxVTXpmaDRQUTYwd2htaA",
       "published": "2026-12-24T13:00:52Z",
       "summary": "Dubai Distributor of Red Bull, Nutella and Global Consumer Brands Eyes Ethiopian Market Birr Metrics",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -36,7 +62,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3VlbTRRbXRsRWtUMTdOanN6Yjk5eF9kSlNQQkphdVF6MGV5bTd6d2ZkUmJuT2lLVjNxUHJpb0tKb3ZZeFJBTkN4TG00U19ldDU4cFRKWGhqUUV4bmVLa0VDZlBGSXQ2R1V6c0M3czdaQURxUHR2QUpRVmpSVEExT25CMnNMNXl3d3BGdWtGMVRka1cyYWV0bzJDVGpjQ21kRE1YR3ZkM0lSc0xhVmEyRw",
       "published": "2026-12-24T09:03:00Z",
       "summary": "China Best DMU Flakes Supplier for Textile Chemical Applications EIN Presswire",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -72,7 +98,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSjB4cnQ0cHFqSWNGeHJpT3ZBOXFqSGNJemk0OV9PeHhVLXlNSTg3UENyYWtoekI0M1A4VTQ0VkVKWjZpdnJZcTRudU0yWk4wSTBYOGVhby1EaVNHQkZ2a245UUt1X0tDbGg1TWZHNWxKQ1J5QzNQaG9YejBtZV85UU9fY1F1eDNXV014cUswS2w0UzdGUDV0bXBJaTg3V1NiLTdIMUZkQzU5NWV6RUhMMER6YUhNSzNic3FhcFBkVFh3UWNfbUdWMU5DWlItNjNsSWhB",
       "published": "2026-12-24T01:33:00Z",
       "summary": "Leading Chinese Manufacturer Pioneers Global Innovation in Bumper and Headlight Excellence EIN Presswire",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -96,7 +122,19 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb3JHWFV0WUtEV01LMmtDcEVUcHRKRTVkYVhldklnbi1ELXZvMXpOMTYyUGxoQXZpOHNlcWdlVGlGNHRPOU5SMHZROWl3RlRpbW5BMDloMlprcU4xQzh5SnlHeHppcFE4bUZ4cklNeDFXbmxuQkJtd0EzcngxaHRjNVNvSmdJZVB0UDhfYXVpbjQ3S3BRb3RpS3hlS1VULTBabWM5Z09SaDZyTlhIWkRUdmh1amNyZUgzZUJZc1YxMTdMZGRrckR3eHR6eW56X2p3Y0dv",
       "published": "2026-12-24T01:11:51Z",
       "summary": "Stein issues executive order to help North Carolina small bu... The Wake Weekly",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "5056d63ece8e9743",
+      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e5580e494b86912db838636d38&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
+      "published": "2026-12-23T16:00:00Z",
+      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -137,6 +175,18 @@
       "verification": "unverified"
     },
     {
+      "id": "6ce326850cbfc460",
+      "title": "MET Florida Invites Businesses to Join Its Strategic IT Partnership Program",
+      "category": "services_partnerships_licensing",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e80fad4151bd9ae9cf0d1aeb82&url=https%3A%2F%2Fwww.oklahoman.com%2Fpress-release%2Fstory%2F270235%2Fmet-florida-invites-businesses-to-join-its-strategic-it-partnership-program%2F&c=15350609692263364963&mkt=en-us",
+      "published": "2026-12-23T14:14:00Z",
+      "summary": "MET Florida invites consultants, resellers and service providers to grow their businesses through managed IT and ...",
+      "discovery_utc": "2026-12-25T06:14:54Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "24fb30f6a87f6fa5",
       "title": "Caliper Remanufacturer Nastra’s Plant Closes; Equipment Up for Auction - The BRAKE Report",
       "category": "commercial_industrial_equipment",
@@ -144,7 +194,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUE4NHF2Mzc3RUtyTF9MdFR0ZGlIZVRjVWJucjNnX0NmWEE2OEJxMmJ5eE1HVXhEZTZWRTVQSWprQXRDcm8xWjRpOUFubVcxUHl5S2lNc2pFNl9UVTlpNWhsNUhOQVAtaGhocGtWazBqbHhrVGRpQmNzOHJ0MjJDRWZCSHkyZw",
       "published": "2026-12-23T14:12:09Z",
       "summary": "Caliper Remanufacturer Nastra’s Plant Closes; Equipment Up for Auction The BRAKE Report",
-      "discovery_utc": "2026-12-24T14:05:45Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -156,7 +206,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMURQeXBxWHJqOEVDaGRzV05RdjdleVpjMnhoXy1uc1Bza1psbTRBWVhyZENlelRsWU5oa0oxVEF2QVNZZFFiaGhhLVQ",
       "published": "2026-12-23T10:07:38Z",
       "summary": "International firms seek Syrian partners at HOST EXPO SYRIA سانا",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -252,7 +302,7 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcERadEl3RDVrd1FPMjVvUmJKa3A2M1hibVRScmVjWW1GdHdBUGhKekVVLWRTNWRmU09XcmJadVZlVGEwbF8tTmZWRG51LUZraThlcGN2cU9od2lnajE2MEdUY2NZTXF6YjlmazJQdi0",
       "published": "2026-12-22T08:00:00Z",
       "summary": "December 2026 Industrial Report: Strong Construction Activity Despite Challenging Economic Context CommercialCafe",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -265,6 +315,18 @@
       "published": "2026-12-22T03:48:00Z",
       "summary": "Ainos' Licensing Partner to Deploy AI to Explore New Therapeutic Opportunities for VELDONA(R) Using Decades of Clinical Data TradingView",
       "discovery_utc": "2026-12-24T23:00:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "ca4f1fd58e653a2b",
+      "title": "Oatly Concludes Strategic Review with Agreement to Sell Greater China Business and License Brand and IP",
+      "category": "services_partnerships_licensing",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e80fad4151bd9ae9cf0d1aeb82&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Foatly-concludes-strategic-review-agreement-110000667.html&c=11185733573730881881&mkt=en-us",
+      "published": "2026-12-22T03:00:00Z",
+      "summary": "The transaction will end Oatly Group’s funding of Greater China operations subject to and following completion, allowing greater focus on growth opportunities in Europe & International and North ...",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -300,7 +362,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVU45bWgtd2hVbjN4MWR6WXpBejVGa1lMMG9vTW1QMWgySjVLWTZCUzR5bmNfUjZ4ZC1CcmxjbktfNGVBTEpoX01fYnliMkNld3M1X1F6Z1NHMFBBcUJ5cnFLOWF5MW11Q0RoSzBqNE00TFlVVm1zUmNucmIyOU1zNnltM0otZTVwYjhiN3ozR3ZfYndwZDhRalprYzNZUjZScERxZUk0NzB6VVpOYzlncEtENm1QVVoxUVB0QUdDbUtTczY4bDlv",
       "published": "2026-12-21T21:00:00Z",
       "summary": "US seafood suppliers turning to Food Export USA to take advantage of trade show opportunities SeafoodSource",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -312,7 +374,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPenpUSHN2V0lyWUxtOW5RYXpRc2hKWHlfbzlNTEJLaGd2TTRwM0JKT0xVSk9VRmpLNlFla1JlZXc0eXkxM1g5MUhtTS1FMmptZy1ueDhSMzZSbkNaa1poblJERHlzcGRjRFB1bG1yZjdUMEtfbWxIdENaME43X3lCWGlqRUVlNkNvcmEtQXk1bUlabmplSkdCczZmUlk5N1lhdDdVSmFWalBTQzR3OXhBbllydFhwRlJYSE03ZXV1SWFINW50ZmJfZTdJM0QyTjN0NHFnbTBRb3gtRDQt",
       "published": "2026-12-21T18:50:19Z",
       "summary": "Defence Therapeutics Highlights Company Progress and Announces Second Accum Industry Agreement Detroit Free Press",
-      "discovery_utc": "2026-12-24T14:05:45Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -360,7 +422,7 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmNwQTZqcUhJOUREd3RvdWFuUEdFblc2b1ktekFkVkZzeWNnZWRfSVZVWldEenVLdTNQTDhZX3lNVnNWRlA0MXJIT3pRSE1yX19uSk5PdG45LXZIaVl3aHhYeXZmdW45X0FxMU9ZTkhMYU1KaUpSOVNJZEZqSU1jdW0wLXJXallPZXRkbDFyd3AzM0tQR1FIVGhreFY1eHQ4NjZkU1NBWjlVWkNTTkx0bXB3X2pPNlFoSGc",
       "published": "2026-12-21T13:04:33Z",
       "summary": "Datavault AI Provides Business Update and Outlines Strategic Priorities for 2027 Quantisnow",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -641,18 +703,6 @@
       "verification": "unverified"
     },
     {
-      "id": "e1bb40957453223f",
-      "title": "Quail Egg Price: 1.78–1.98 USD/kg (Dec 2026) - Tridge",
-      "category": "import_export",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95N0QtUS1FWGYtUGRuWXJVbDlqeW0zVEw1dFJSeUotd0pXbXpSX0YwY1Y2Skw3Ri1yTm1FcWNpOGJ3T1U2ckJNMEdITTJab0ZaZzZwcXNTZk5WYW5n",
-      "published": "2026-12-19T08:00:00Z",
-      "summary": "Quail Egg Price: 1.78–1.98 USD/kg (Dec 2026) Tridge",
-      "discovery_utc": "2026-12-22T14:12:53Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
       "id": "8ec7bf11275db10f",
       "title": "Fresh Avocado Price: 2.45–103.58 USD/kg (Dec 2026) - Tridge",
       "category": "import_export",
@@ -697,6 +747,18 @@
       "published": "2026-12-18T20:47:56Z",
       "summary": "Sherrill signs law to expand contracting opportunities for small businesses New Jersey Globe",
       "discovery_utc": "2026-12-19T21:30:44Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "0cdd12939a6bf10b",
+      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e5580e494b86912db838636d38&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
+      "published": "2026-12-18T20:15:00Z",
+      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -893,6 +955,18 @@
       "verification": "unverified"
     },
     {
+      "id": "0fc0767b3b9c89fc",
+      "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e5580e494b86912db838636d38&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us",
+      "published": "2026-12-18T10:37:00Z",
+      "summary": "Gov. Mikie Sherrill signed legislation creating mentorship programs at NJ Transit and the NJ Turnpike Authority for small and disabled veteran-owned businesses.",
+      "discovery_utc": "2026-12-25T06:14:54Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "ac50e4c75be4be25",
       "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
       "category": "government_private_contracts",
@@ -1073,6 +1147,18 @@
       "verification": "unverified"
     },
     {
+      "id": "d2355ce659408b26",
+      "title": "MTU Aero Engines weighs rival bid for Melrose Industries, Bloomberg reports",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e67623437e8e7c0743ac533e28&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fmtu-aero-engines-weighs-rival-160733714.html&c=3557162212265950712&mkt=en-us",
+      "published": "2026-12-18T08:08:00Z",
+      "summary": "MTU Aero Engines NA O.N. (ETR:MTXGn) is reportedly exploring a rival takeover bid for UK aerospace supplier Melrose Industries PLC (LON:MRON), according to Bloomberg, setting the stage for a potential ...",
+      "discovery_utc": "2026-12-25T06:14:54Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "1f47b1d48485e864",
       "title": "MTU Aero Engines weighs rival bid for Melrose Industries, Bloomberg reports",
       "category": "government_private_contracts",
@@ -1104,7 +1190,19 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTi1BY0UwRUFKZVF6amp3TWJINlpnQ2ZNeEdURFlIT2xKZTZialozZzNhanRFY1gtejlLcW9XX0xpZEg3VWNnU1g1UU5GaUVHMFBOY195dnhkMndEWkRjTjhxb3lSeFpZZllGQXZ5R19UTUNCVUR4Y2piQWFpTXhtMDhkc0xrc2VPbHRKd2lxR0RjX0lnaldtQg",
       "published": "2026-12-18T08:00:00Z",
       "summary": "How to buy wholesale from China: 3 options (+ how to save on costs) WorldFirst",
-      "discovery_utc": "2026-12-23T23:05:47Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "7b1b1adb7fed1e57",
+      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e4de8a4b638658a453ebb44dc0&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
+      "published": "2026-12-18T06:47:00Z",
+      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1296,7 +1394,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVC1ZN0ZyNEphR3BXSXdvV3pabHlZb2RuRTJlWjN5RjVEVHZmLXhPWkVpLTBLamxBT0dFRU9LYl9VbHRhbzZoX1VLdG5CTzh1bVVZbWYycHg4NHRXZndoNVY2YmVMU2ZPaVVQZ2x5aDd5TU9fNVRsR3h6YVE4V0pRckItYjh0dVpHTHVTeWFiSlZjdnl5N1lsQXVnUHZJazc2eUNBekJMRGlLV19sLWszQ0E0MkgtbjR6UXl3TmZMSmxRXzE5VDhfZW9xcl90SXM",
       "published": "2026-12-17T18:02:56Z",
       "summary": "Friend Commercial Real Estate Brokers Sale of Class A Industrial Condominiums in Upper Marlboro citybiz",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1309,6 +1407,18 @@
       "published": "2026-12-17T17:32:38Z",
       "summary": "Wholesale Restaurant Retailer Moves Forward With Worcester Land Purchase Patch",
       "discovery_utc": "2026-12-20T05:11:42Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "b9090b15bee10423",
+      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e5580e494b86912db838636d38&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
+      "published": "2026-12-17T16:00:00Z",
+      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
+      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1333,114 +1443,6 @@
       "published": "2026-12-17T16:00:00Z",
       "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
       "discovery_utc": "2026-12-24T06:15:28Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "54ecdcc1db28da3e",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2bd30ba3644ec9838578b38a807b99&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-23T13:56:20Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "cd26284f5a4f9a3c",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2b6589e4ea41c6908b501449b9a025&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-23T06:09:06Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "a445d63f18be3273",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2b04361350411aa1f77bdf8b2736ac&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-22T23:13:50Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "46c3bb135c517dd7",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2a856c93154bd1ac3861de69f44f0d&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-22T14:12:53Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "8235f14bd9bc02f8",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b29c7b5f7ee4ddba4ba4b2caed6286f&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-22T00:43:26Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "7d37746a7ac2291f",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b28bd984b494f9eb88d86aa190d5535&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-21T05:48:01Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "f9e433109d4adbbf",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc94331484880042f13b974e591&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-20T21:42:25Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "fdf671126f76e431",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27c9e823494bd285dd5a12a32dfd96&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "83c3ab30e87dcd45",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27639540414050b2fb386d9c1a77f7&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-20T05:11:42Z",
       "status": "discovered",
       "verification": "unverified"
     }
