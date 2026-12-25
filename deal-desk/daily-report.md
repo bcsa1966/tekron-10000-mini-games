@@ -1,6 +1,6 @@
 # Tekron Nexus Deal Desk - Daily Report
 
-Generated (UTC): 2026-12-25T06:15:05Z
+Generated (UTC): 2026-12-25T14:02:09Z
 
 ## Status
 
@@ -11,12 +11,12 @@ Generated (UTC): 2026-12-25T06:15:05Z
 ## Counts by Category
 
 - Business For Sale Acquisition: 2
-- Commercial Industrial Equipment: 2
+- Commercial Industrial Equipment: 1
 - Government Private Contracts: 51
 - Import Export: 15
 - Manufacturers Distributors Suppliers: 24
 - Real Estate Commercial Property: 4
-- Services Partnerships Licensing: 22
+- Services Partnerships Licensing: 23
 
 ## Top 10 Opportunities (Unverified)
 
@@ -79,4 +79,6 @@ Generated (UTC): 2026-12-25T06:15:05Z
 
 ## Fetch Warnings (non-fatal)
 
+- fetch_failed:google_news:manufacturers_distributors_suppliers
+- fetch_failed:google_news:government_private_contracts
 - fetch_failed:google_news:government_private_contracts

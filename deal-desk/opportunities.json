@@ -1,8 +1,10 @@
 {
-  "generated_utc": "2026-12-25T06:15:05Z",
+  "generated_utc": "2026-12-25T14:02:09Z",
   "disclaimer": "Discovered public leads only. Not verified deals. No outreach sent automatically.",
   "count": 120,
   "warnings": [
+    "fetch_failed:google_news:manufacturers_distributors_suppliers",
+    "fetch_failed:google_news:government_private_contracts",
     "fetch_failed:google_news:government_private_contracts"
   ],
   "opportunities": [
@@ -26,7 +28,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTZGa2ZnZnU5ZVJVNFhreklnNGhUdlpPNWd5aDR6R21UNEVYUU9VRWVCZUhxRk0zYmlQaDlGM3cxOGwtMF9mWDFjczhGQXBhOV9NVXV5cXFVbWpERERNR0pwRzJKQjVUSWIyeTY4TUlPR1J1WWlBc0k1eGFGN18zdkJTN0JIYnFjYzRxclBTLWVaaUF6YXRpVXVR0gGYAUFVX3lxTFBjWWFzeFppaVVmSUMtWndDVHJ3RG5DVV9sQWVtbGdFSHdkT2ItWTVxLVVFZzYxX0Iyd0RJNnlFRGZhbWN1eXFUdTJGaUsxM0Fsc3RMMk5HWkpnOXZPeTB0Y3NHS3J0akNBNVVSSGVnTnVsTXdmbzZZdGVzbkgtWG5OVkhLSEM0Mjk3M1dTZS1WdFItQjIxdmFj",
       "published": "2026-12-24T15:59:00Z",
       "summary": "Africa’s expensive skies: The hidden economic cost of disconnected African markets Modern Ghana",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "discovery_utc": "2026-12-25T14:01:57Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -50,7 +52,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1JPVWtEell1UkQyd3FMNTg4S1drLTRGVlVwT3NBREx2SE5nZWM1NXBfVTVsRFlkQWFNYlE0MG9YdXRnSVNZdC1zVG42SUpNaFRDbjFseWtOLVRpc2s2NzdQRDZlOF9vUXlUWTg4VkVZQmlnQ1FOS1c1X2VJU2dLWmlyYzRkNmdvZTV2bFVyR1EwdFBKaU01aExaZkVNUTBERmxVTXpmaDRQUTYwd2htaA",
       "published": "2026-12-24T13:00:52Z",
       "summary": "Dubai Distributor of Red Bull, Nutella and Global Consumer Brands Eyes Ethiopian Market Birr Metrics",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "discovery_utc": "2026-12-25T14:01:57Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -123,6 +125,18 @@
       "published": "2026-12-24T01:11:51Z",
       "summary": "Stein issues executive order to help North Carolina small bu... The Wake Weekly",
       "discovery_utc": "2026-12-25T06:14:54Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "0326a2b55ba9ce6d",
+      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e775d8d1e4c85983c3b7d3d3a8260&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
+      "published": "2026-12-23T16:00:00Z",
+      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
+      "discovery_utc": "2026-12-25T14:01:57Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -206,7 +220,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMURQeXBxWHJqOEVDaGRzV05RdjdleVpjMnhoXy1uc1Bza1psbTRBWVhyZENlelRsWU5oa0oxVEF2QVNZZFFiaGhhLVQ",
       "published": "2026-12-23T10:07:38Z",
       "summary": "International firms seek Syrian partners at HOST EXPO SYRIA سانا",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "discovery_utc": "2026-12-25T14:01:57Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -374,7 +388,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPenpUSHN2V0lyWUxtOW5RYXpRc2hKWHlfbzlNTEJLaGd2TTRwM0JKT0xVSk9VRmpLNlFla1JlZXc0eXkxM1g5MUhtTS1FMmptZy1ueDhSMzZSbkNaa1poblJERHlzcGRjRFB1bG1yZjdUMEtfbWxIdENaME43X3lCWGlqRUVlNkNvcmEtQXk1bUlabmplSkdCczZmUlk5N1lhdDdVSmFWalBTQzR3OXhBbllydFhwRlJYSE03ZXV1SWFINW50ZmJfZTdJM0QyTjN0NHFnbTBRb3gtRDQt",
       "published": "2026-12-21T18:50:19Z",
       "summary": "Defence Therapeutics Highlights Company Progress and Announces Second Accum Industry Agreement Detroit Free Press",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "discovery_utc": "2026-12-25T14:01:57Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -422,7 +436,7 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmNwQTZqcUhJOUREd3RvdWFuUEdFblc2b1ktekFkVkZzeWNnZWRfSVZVWldEenVLdTNQTDhZX3lNVnNWRlA0MXJIT3pRSE1yX19uSk5PdG45LXZIaVl3aHhYeXZmdW45X0FxMU9ZTkhMYU1KaUpSOVNJZEZqSU1jdW0wLXJXallPZXRkbDFyd3AzM0tQR1FIVGhreFY1eHQ4NjZkU1NBWjlVWkNTTkx0bXB3X2pPNlFoSGc",
       "published": "2026-12-21T13:04:33Z",
       "summary": "Datavault AI Provides Business Update and Outlines Strategic Priorities for 2027 Quantisnow",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "discovery_utc": "2026-12-25T14:01:57Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -459,6 +473,18 @@
       "published": "2026-12-21T08:15:00Z",
       "summary": "Defence Therapeutics Highlights Company Progress and Announces Second Accum Industry Agreement TradingView",
       "discovery_utc": "2026-12-21T15:36:51Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "8f36254e398fbf08",
+      "title": "Datavault AI Provides Business Update and Outlines Strategic Priorities for 2027",
+      "category": "services_partnerships_licensing",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e77608d2d480095621e8a5948f270&url=https%3A%2F%2Fwww.tmcnet.com%2Fusubmit%2F2026%2F12%2F21%2F10498803.htm&c=5587007649316675617&mkt=en-us",
+      "published": "2026-12-21T07:30:00Z",
+      "summary": "Datavault AI Inc. (\"Datavault\" or the \"Company\") (OTC: DVLT), today announces a business update highlighting its cost reduction and operational efficiency initiatives and commercial execution strategy ...",
+      "discovery_utc": "2026-12-25T14:01:57Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -751,6 +777,18 @@
       "verification": "unverified"
     },
     {
+      "id": "620be3ad25aff8a6",
+      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e775d8d1e4c85983c3b7d3d3a8260&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
+      "published": "2026-12-18T20:15:00Z",
+      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
+      "discovery_utc": "2026-12-25T14:01:57Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "0cdd12939a6bf10b",
       "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
       "category": "government_private_contracts",
@@ -951,6 +989,18 @@
       "published": "2026-12-18T15:05:29Z",
       "summary": "Orchid Pharma expands Arcera licensing deal to 6 new markets with $31 million revenue opportunity scanx.trade",
       "discovery_utc": "2026-12-21T05:48:01Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "6296706000f767f3",
+      "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e775d8d1e4c85983c3b7d3d3a8260&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us",
+      "published": "2026-12-18T10:37:00Z",
+      "summary": "Gov. Mikie Sherrill signed legislation creating mentorship programs at NJ Transit and the NJ Turnpike Authority for small and disabled veteran-owned businesses.",
+      "discovery_utc": "2026-12-25T14:01:57Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1394,55 +1444,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVC1ZN0ZyNEphR3BXSXdvV3pabHlZb2RuRTJlWjN5RjVEVHZmLXhPWkVpLTBLamxBT0dFRU9LYl9VbHRhbzZoX1VLdG5CTzh1bVVZbWYycHg4NHRXZndoNVY2YmVMU2ZPaVVQZ2x5aDd5TU9fNVRsR3h6YVE4V0pRckItYjh0dVpHTHVTeWFiSlZjdnl5N1lsQXVnUHZJazc2eUNBekJMRGlLV19sLWszQ0E0MkgtbjR6UXl3TmZMSmxRXzE5VDhfZW9xcl90SXM",
       "published": "2026-12-17T18:02:56Z",
       "summary": "Friend Commercial Real Estate Brokers Sale of Class A Industrial Condominiums in Upper Marlboro citybiz",
-      "discovery_utc": "2026-12-25T06:14:54Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "71c340506df5ffa4",
-      "title": "Wholesale Restaurant Retailer Moves Forward With Worcester Land Purchase - Patch",
-      "category": "commercial_industrial_equipment",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb3QydTFvdld5S2J2X3JFZl9pVURDdmE4TW92Z3FROW1KWEJ3OGVORy1ERHZhRzg5cy05WE92VzFGRHd0dEdFVlN6UlVxZFkzXzB0cDVmd21SUThYVFRZQTRVVVFmZFNFZXI5N3dCZXk4Yk5jM1JITXJ2UXFVTDRCeEtqU1lNMV9Hbnh2Y2diX0VSc0tlNzBXaXJ5NDJHamdtd3piUXBUSFU2WkF3UGfSAcYBQVVfeXFMT2h1cWhZNHZ6S2RIdUl1SGVqaTNQNTlKVDdGQW5LR2FJdjlWdmd6RkZwUU9EanBIclMzcnh6QXdKQ2NwOVJDVlAzcG1yaHQ0aURJY3JBNXlvV1pTU08xSDNpS0tqUlhobnZSS2FHa29MTlRZX1pqZUJSaE5mR25POEQtLW5yNGliZGl1Y212UVdJMlBSRmxfX0NsdVFTd0pRMVNDYklZTEFtaHZxWmcydkgxR1FSMGRDa1B4NGdwenpjVlA2NTJn",
-      "published": "2026-12-17T17:32:38Z",
-      "summary": "Wholesale Restaurant Retailer Moves Forward With Worcester Land Purchase Patch",
-      "discovery_utc": "2026-12-20T05:11:42Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "b9090b15bee10423",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e5580e494b86912db838636d38&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-25T06:14:54Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "5e32eb7a2e72b2e9",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2da41229bd4ff292ec58d9f7b49cfd&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-24T23:00:25Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "347b62150b154f84",
-      "title": "FY2027 NDAA: 6 Key Proposed Changes Government Contractors Should Know",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2cb887dd594e50a7c914c746095256&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Ffy2027-ndaa-6-key-proposed-changes-9399649%2F&c=11650677283012648101&mkt=en-us",
-      "published": "2026-12-17T16:00:00Z",
-      "summary": "Congress is considering significant changes to federal defense procurement through the National Defense Authorization Act for Fiscal Year 2027 ...",
-      "discovery_utc": "2026-12-24T06:15:28Z",
+      "discovery_utc": "2026-12-25T14:01:57Z",
       "status": "discovered",
       "verification": "unverified"
     }
