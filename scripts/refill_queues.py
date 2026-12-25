@@ -63,6 +63,31 @@ PRODUCTS = [
     ("p-3d", "3D Printing Fit & Tolerance Cheat Sheet",
      "The clearances and tolerances that print right the first time, FDM and resin.",
      "https://payhip.com/b/hiBAq", 5),
+    # Own-product promotions (zero-cost organic distribution, always in rotation)
+    {
+        "key": "tekron-10000-games",
+        "title": "Tekron 10,000 Mini-Games - Lifetime Bundle",
+        "desc": "8 genres x 10 themes. One code unlocks all 10,000 browser games forever. No subscription, no ads.",
+        "price": "$39.99",
+        "link": "https://payhip.com/b/41k03",
+        "kind": "product",
+    },
+    {
+        "key": "tekron-nexus-promotion",
+        "title": "Tekron Nexus - Global Deal Desk",
+        "desc": "Buyer and seller matching worldwide. Free intake; written fee agreement before any introduction.",
+        "price": None,
+        "link": SITE + "/deal-desk/",
+        "kind": "service",
+    },
+    {
+        "key": "tekron-payhip-store",
+        "title": "Reach Higher Than Before - Tekron Digital Store",
+        "desc": "Instant-download calculators, templates and the 10,000 Mini-Games lifetime bundle.",
+        "price": None,
+        "link": "https://payhip.com/reachhigherthanbefore",
+        "kind": "store",
+    },
 ]
 
 
