@@ -1,13 +1,21 @@
 {
-  "generated_utc": "2026-12-25T14:02:09Z",
+  "generated_utc": "2026-12-25T23:00:29Z",
   "disclaimer": "Discovered public leads only. Not verified deals. No outreach sent automatically.",
   "count": 120,
-  "warnings": [
-    "fetch_failed:google_news:manufacturers_distributors_suppliers",
-    "fetch_failed:google_news:government_private_contracts",
-    "fetch_failed:google_news:government_private_contracts"
-  ],
+  "warnings": [],
   "opportunities": [
+    {
+      "id": "0631fd397de33569",
+      "title": "25 years on, China's WTO journey continues to boost global ties",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef58a1c1d42dca783133e1f6c4258&url=https%3A%2F%2Fwww.chinadaily.com.cn%2Fa%2F202612%2F25%2FWS6b2dcca1e4b03ebf851a45e1.html&c=7348148503739317130&mkt=en-us",
+      "published": "2026-12-25T01:53:00Z",
+      "summary": "An aerial photo captures container operations at Lianyungang Port in East China's Jiangsu province on Nov 20. SI WEI/FOR CHINA DAILY . BEIJING — South African agricultural enter ...",
+      "discovery_utc": "2026-12-25T23:00:18Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
     {
       "id": "1b595b9b4b739941",
       "title": "Trade strategy overhaul sought - The Express Tribune",
@@ -16,7 +24,7 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ET2VZcFcwNElfenlGUC1VZ1dETGRYMXVXNUtqbXV0NkNjQlBlZmRySU95U3FBSEtlYkFwaHJmekVjb0oxSDZqd1NqMjJzcGQwNnhXRnlta0xDMG5Mc25qN2NMMlc2cGxfN3BuaXNXZWQ2RzFZb0HSAX5BVV95cUxPMDlvcHFyZzNqUzVCWk94TEVFNlBRVjR0Umd2cDhibDFYYXByYW1ha3BzY2N4WXBjeC0yOXZwampuWWtrQ2UzODlmczVVeHQwbHl4MTBZWkN5bkdiN29ycld2MVQ4UFc5NEFaZ3hHN0dKdmJsbkxiZnl2bVhHV1E",
       "published": "2026-12-24T22:06:04Z",
       "summary": "Trade strategy overhaul sought The Express Tribune",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -28,7 +36,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTZGa2ZnZnU5ZVJVNFhreklnNGhUdlpPNWd5aDR6R21UNEVYUU9VRWVCZUhxRk0zYmlQaDlGM3cxOGwtMF9mWDFjczhGQXBhOV9NVXV5cXFVbWpERERNR0pwRzJKQjVUSWIyeTY4TUlPR1J1WWlBc0k1eGFGN18zdkJTN0JIYnFjYzRxclBTLWVaaUF6YXRpVXVR0gGYAUFVX3lxTFBjWWFzeFppaVVmSUMtWndDVHJ3RG5DVV9sQWVtbGdFSHdkT2ItWTVxLVVFZzYxX0Iyd0RJNnlFRGZhbWN1eXFUdTJGaUsxM0Fsc3RMMk5HWkpnOXZPeTB0Y3NHS3J0akNBNVVSSGVnTnVsTXdmbzZZdGVzbkgtWG5OVkhLSEM0Mjk3M1dTZS1WdFItQjIxdmFj",
       "published": "2026-12-24T15:59:00Z",
       "summary": "Africa’s expensive skies: The hidden economic cost of disconnected African markets Modern Ghana",
-      "discovery_utc": "2026-12-25T14:01:57Z",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -45,6 +53,18 @@
       "verification": "unverified"
     },
     {
+      "id": "64fbb41c3929fcd0",
+      "title": "Empire Merchants Plans to End New York Wine and Spirits Distribution by February 28 - Vinetur",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHFiWHhrbFlsVlhBeGVOZTg2R1NoenBwbHByTlRzTjF1Q2Zrb19DYWtFZlpoeHh5TUp6QklpZlRpU0h4WFdHcC1sSHFmbHZfYXp0QjNxSzZyWG1KY2N3WTI1WVN0TmQzbGg3S0xFZGU3NTg3dFdzcDNMM2hZTG9adElUcE9yZHc2SmhrSWlCN21EREZDSjNwQlVwcllmLVhUZVNQUV9IS0J2Vjd2dW5TMXdpZm9IVUl0aXpqNkpiWEhKUHEtT0tjTE9B0gHPAUFVX3lxTE02Q3p4TkhQdkwwMlpKR21GOW1ESjYwZUF2ZE1CbVN6cE5ZNmRBWGdWb3hQdHJqeFVLR0h1S0E1MW1GZ0s5aXloNVo1T2FSRmllMWhFd0FoQnNtV3FfaVROTnA4MV9sNGR0WWlZNHU5YTM1bVhiNWNray12VHNKYkZFcFBHUzRpRXNUSlBJMVA4emR6OHBjc3A4N0drTlBxT2hOUWRfWnR6NjlTTnpGWkNmR3VkTXdqSjFMdFZkVGpYS1NtRmg4UmJaeS1RbURabw",
+      "published": "2026-12-24T13:45:29Z",
+      "summary": "Empire Merchants Plans to End New York Wine and Spirits Distribution by February 28 Vinetur",
+      "discovery_utc": "2026-12-25T23:00:18Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "86413a2f4d778852",
       "title": "Dubai Distributor of Red Bull, Nutella and Global Consumer Brands Eyes Ethiopian Market - Birr Metrics",
       "category": "manufacturers_distributors_suppliers",
@@ -52,7 +72,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1JPVWtEell1UkQyd3FMNTg4S1drLTRGVlVwT3NBREx2SE5nZWM1NXBfVTVsRFlkQWFNYlE0MG9YdXRnSVNZdC1zVG42SUpNaFRDbjFseWtOLVRpc2s2NzdQRDZlOF9vUXlUWTg4VkVZQmlnQ1FOS1c1X2VJU2dLWmlyYzRkNmdvZTV2bFVyR1EwdFBKaU01aExaZkVNUTBERmxVTXpmaDRQUTYwd2htaA",
       "published": "2026-12-24T13:00:52Z",
       "summary": "Dubai Distributor of Red Bull, Nutella and Global Consumer Brands Eyes Ethiopian Market Birr Metrics",
-      "discovery_utc": "2026-12-25T14:01:57Z",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -118,13 +138,25 @@
     },
     {
       "id": "0ab09eb3015eec22",
-      "title": "Stein issues executive order to help North Carolina small bu... - The Wake Weekly",
+      "title": "Stein issues executive order to help North Carolina small businesses compete for state contracts - The Wake Weekly",
       "category": "government_private_contracts",
       "source": "google_news",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb3JHWFV0WUtEV01LMmtDcEVUcHRKRTVkYVhldklnbi1ELXZvMXpOMTYyUGxoQXZpOHNlcWdlVGlGNHRPOU5SMHZROWl3RlRpbW5BMDloMlprcU4xQzh5SnlHeHppcFE4bUZ4cklNeDFXbmxuQkJtd0EzcngxaHRjNVNvSmdJZVB0UDhfYXVpbjQ3S3BRb3RpS3hlS1VULTBabWM5Z09SaDZyTlhIWkRUdmh1amNyZUgzZUJZc1YxMTdMZGRrckR3eHR6eW56X2p3Y0dv",
       "published": "2026-12-24T01:11:51Z",
-      "summary": "Stein issues executive order to help North Carolina small bu... The Wake Weekly",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "summary": "Stein issues executive order to help North Carolina small businesses compete for state contracts The Wake Weekly",
+      "discovery_utc": "2026-12-25T23:00:18Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "de152be66a4d6003",
+      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef5897ac140fa9b7c354f10d6b000&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
+      "published": "2026-12-23T16:00:00Z",
+      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -220,7 +252,19 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMURQeXBxWHJqOEVDaGRzV05RdjdleVpjMnhoXy1uc1Bza1psbTRBWVhyZENlelRsWU5oa0oxVEF2QVNZZFFiaGhhLVQ",
       "published": "2026-12-23T10:07:38Z",
       "summary": "International firms seek Syrian partners at HOST EXPO SYRIA سانا",
-      "discovery_utc": "2026-12-25T14:01:57Z",
+      "discovery_utc": "2026-12-25T23:00:18Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "8b8b0f6e8a55e6a1",
+      "title": "For RIAs, Private Equity Comes With Strings Attached",
+      "category": "business_for_sale_acquisition",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef58793154a4f8b9fbc52f3b88b21&url=https%3A%2F%2Fwww.fa-mag.com%2Fnews%2Ffor-rias--private-equity-comes-with-strings-attached-89690.html&c=11642713855807656269&mkt=en-us",
+      "published": "2026-12-23T04:30:00Z",
+      "summary": "Outside capital can accelerate growth and ease succession planning, but performance demands, diminished control and uncertain payouts can leave sellers with regrets.",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -261,6 +305,18 @@
       "verification": "unverified"
     },
     {
+      "id": "157650dba0f7d5dc",
+      "title": "90% of Growing Small Businesses Know Where Their Next Sale Starts",
+      "category": "business_for_sale_acquisition",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef5868e0e4827b244058622eeed76&url=https%3A%2F%2Fwww.pymnts.com%2Fsmbs%2F2026%2F90percent-of-growing-small-businesses-know-where-their-next-sale-starts%2F&c=7104780394748074513&mkt=en-us",
+      "published": "2026-12-23T01:01:00Z",
+      "summary": "Every sale generates two things for a business: revenue and information about how that revenue was acquired. Growing small businesses appear to be making ...",
+      "discovery_utc": "2026-12-25T23:00:18Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "d722751b19e70670",
       "title": "Shanghai TAS 2027 Connects International Audio Brands with China’s High-End Market - audioXpress",
       "category": "manufacturers_distributors_suppliers",
@@ -281,6 +337,18 @@
       "published": "2026-12-22T21:58:01Z",
       "summary": "From brothels to water parks: Australia's most unusual commercial properties for sale CommercialRealEstate.com.au",
       "discovery_utc": "2026-12-24T06:15:28Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "9b69f5851e832529",
+      "title": "Governor Josh Stein Issues Executive Order to Help North Carolina Small Businesses Compete for State Contracts",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef5897ac140fa9b7c354f10d6b000&url=https%3A%2F%2Fgovernor.nc.gov%2Fnews%2Fpress-releases%2F2026%2F12%2F23%2Fgovernor-josh-stein-issues-executive-order-help-north-carolina-small-businesses-compete-state&c=18399143698267462990&mkt=en-us",
+      "published": "2026-12-22T16:01:00Z",
+      "summary": "Today Governor Josh Stein signed Executive Order 48 to encourage more state government contracting with qualified North Carolina small businesses. Under the executive order, the NC Department of ...",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -316,7 +384,7 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcERadEl3RDVrd1FPMjVvUmJKa3A2M1hibVRScmVjWW1GdHdBUGhKekVVLWRTNWRmU09XcmJadVZlVGEwbF8tTmZWRG51LUZraThlcGN2cU9od2lnajE2MEdUY2NZTXF6YjlmazJQdi0",
       "published": "2026-12-22T08:00:00Z",
       "summary": "December 2026 Industrial Report: Strong Construction Activity Despite Challenging Economic Context CommercialCafe",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -376,7 +444,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVU45bWgtd2hVbjN4MWR6WXpBejVGa1lMMG9vTW1QMWgySjVLWTZCUzR5bmNfUjZ4ZC1CcmxjbktfNGVBTEpoX01fYnliMkNld3M1X1F6Z1NHMFBBcUJ5cnFLOWF5MW11Q0RoSzBqNE00TFlVVm1zUmNucmIyOU1zNnltM0otZTVwYjhiN3ozR3ZfYndwZDhRalprYzNZUjZScERxZUk0NzB6VVpOYzlncEtENm1QVVoxUVB0QUdDbUtTczY4bDlv",
       "published": "2026-12-21T21:00:00Z",
       "summary": "US seafood suppliers turning to Food Export USA to take advantage of trade show opportunities SeafoodSource",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -388,7 +456,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPenpUSHN2V0lyWUxtOW5RYXpRc2hKWHlfbzlNTEJLaGd2TTRwM0JKT0xVSk9VRmpLNlFla1JlZXc0eXkxM1g5MUhtTS1FMmptZy1ueDhSMzZSbkNaa1poblJERHlzcGRjRFB1bG1yZjdUMEtfbWxIdENaME43X3lCWGlqRUVlNkNvcmEtQXk1bUlabmplSkdCczZmUlk5N1lhdDdVSmFWalBTQzR3OXhBbllydFhwRlJYSE03ZXV1SWFINW50ZmJfZTdJM0QyTjN0NHFnbTBRb3gtRDQt",
       "published": "2026-12-21T18:50:19Z",
       "summary": "Defence Therapeutics Highlights Company Progress and Announces Second Accum Industry Agreement Detroit Free Press",
-      "discovery_utc": "2026-12-25T14:01:57Z",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -473,6 +541,18 @@
       "published": "2026-12-21T08:15:00Z",
       "summary": "Defence Therapeutics Highlights Company Progress and Announces Second Accum Industry Agreement TradingView",
       "discovery_utc": "2026-12-21T15:36:51Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "70bf55c46a23dc9c",
+      "title": "Datavault AI Provides Business Update and Outlines Strategic Priorities for 2027",
+      "category": "services_partnerships_licensing",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef58c2d8f4c2cb078f37c1c85aae3&url=https%3A%2F%2Fwww.tmcnet.com%2Fusubmit%2F2026%2F12%2F21%2F10498803.htm&c=5587007649316675617&mkt=en-us",
+      "published": "2026-12-21T07:30:00Z",
+      "summary": "Datavault AI Inc. (\"Datavault\" or the \"Company\") (OTC: DVLT), today announces a business update highlighting its cost reduction and operational efficiency initiatives and commercial execution strategy ...",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -777,6 +857,18 @@
       "verification": "unverified"
     },
     {
+      "id": "a3e4ef620a1dd4ca",
+      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef5897ac140fa9b7c354f10d6b000&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
+      "published": "2026-12-18T20:15:00Z",
+      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
+      "discovery_utc": "2026-12-25T23:00:18Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "620be3ad25aff8a6",
       "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
       "category": "government_private_contracts",
@@ -993,6 +1085,18 @@
       "verification": "unverified"
     },
     {
+      "id": "f31032c086a0b15c",
+      "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef5897ac140fa9b7c354f10d6b000&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us",
+      "published": "2026-12-18T10:37:00Z",
+      "summary": "Gov. Mikie Sherrill signed legislation creating mentorship programs at NJ Transit and the NJ Turnpike Authority for small and disabled veteran-owned businesses.",
+      "discovery_utc": "2026-12-25T23:00:18Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "6296706000f767f3",
       "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
       "category": "government_private_contracts",
@@ -1192,7 +1296,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT3cycWFXZm0weHNidFQyQ0t4N3VOTlhadVB2V3ZqRVFkMzdUM21vWjc5ZFZtaVRYQmpSeDc0dHc1V0Nha0JrWm5TdTI0emhEa0g1bU9FekhZYjJQMjhFcXl4UHh0TkxtRERGMFkyUkp0LWVOQVVfNElNdmdJQWdDeTZzSFlFM2o5ckdNcjNqc0Y0Vm5HOVdpd1owUV84ZEJuWklPZmo2eEJzeWtWT2VrQ0ZjaS1ta2JxTkZHRC10Wkl4SXlDTG9VNjkxcGZBQTd1T01pWl9iSzA5WldlblRpNHJNSkZrVlYxbGpSMXFR",
       "published": "2026-12-18T09:52:03Z",
       "summary": "Ecer.com Introduces E-E-A-T Trust-Building Service to Help Exporters Strengthen Website Credibility in AI-Powered Search Kosmo Online",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1240,7 +1344,19 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTi1BY0UwRUFKZVF6amp3TWJINlpnQ2ZNeEdURFlIT2xKZTZialozZzNhanRFY1gtejlLcW9XX0xpZEg3VWNnU1g1UU5GaUVHMFBOY195dnhkMndEWkRjTjhxb3lSeFpZZllGQXZ5R19UTUNCVUR4Y2piQWFpTXhtMDhkc0xrc2VPbHRKd2lxR0RjX0lnaldtQg",
       "published": "2026-12-18T08:00:00Z",
       "summary": "How to buy wholesale from China: 3 options (+ how to save on costs) WorldFirst",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "discovery_utc": "2026-12-25T23:00:18Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "841feef757d739f5",
+      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef588542f440d897986a1147419ec&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
+      "published": "2026-12-18T06:47:00Z",
+      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
+      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1325,126 +1441,6 @@
       "published": "2026-12-18T06:47:00Z",
       "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
       "discovery_utc": "2026-12-22T14:12:53Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "5b13f1b92139cc60",
-      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b29c7b418b74b4cb4fd482c3d017f70&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
-      "published": "2026-12-18T06:47:00Z",
-      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
-      "discovery_utc": "2026-12-22T00:43:26Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "446f5b4e8fe43298",
-      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b29479933a549d3a1db83379200f048&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
-      "published": "2026-12-18T06:47:00Z",
-      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
-      "discovery_utc": "2026-12-21T15:36:51Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "aa42f4604e0cad56",
-      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b28bd96a84044a8a5633317c93bf4c7&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
-      "published": "2026-12-18T06:47:00Z",
-      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
-      "discovery_utc": "2026-12-21T05:48:01Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "2f0cc11bb25319f9",
-      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b284bc7ce2b4514b3fd6ad7d3e19535&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
-      "published": "2026-12-18T06:47:00Z",
-      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
-      "discovery_utc": "2026-12-20T21:42:25Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "b29c11d4f86f101d",
-      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b27c9e6c61c48e29e8fcb962fca19e2&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
-      "published": "2026-12-18T06:47:00Z",
-      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
-      "discovery_utc": "2026-12-20T12:28:16Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "65f1167ad098c549",
-      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2763943db04e148da4960530a6bfd2&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
-      "published": "2026-12-18T06:47:00Z",
-      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
-      "discovery_utc": "2026-12-20T05:11:42Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "6c119b3f1e1d5eb4",
-      "title": "Tilray Brands to Acquire Carlsberg’s Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected ...",
-      "category": "services_partnerships_licensing",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f6a873844c3d8e24e418ea041cc0&url=https%3A%2F%2Fmarkets.businessinsider.com%2Fnews-release%2F2026%2F12%2F18%2F3424310%2F0%2Fen%2Ftilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize-tqtcpt&c=1639740957766833822&mkt=en-us",
-      "published": "2026-12-18T05:00:00Z",
-      "summary": "Acquisition Expands Tilray’s Beverage Portfolio with Established Canadian Brands Laker and Waterloo and Secures Canadian Licensing Rights to Iconic Global Brands Carlsberg, Tuborg, Kronenbourg 1664 ...",
-      "discovery_utc": "2026-12-19T13:20:07Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "63d3b85bf0c1faa5",
-      "title": "Malaysia still reliant on foreign suppliers for advanced semiconductor chips - The Malaysian Reserve",
-      "category": "import_export",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTU4NkhFMG1faVR5ZThwdTJIeDJfdlBEQTdLYnptaEJ6QWhJOTJKU09nLTZtQWJyU0ZXX2JuSF9rVFB3VTJfcnNqQUV2YXBkRzItWXdZX3RESExNTG1hTWl0RnhzZGVwbHZVOFd6c0VjVDA1OVJsTzlOd1M1WkYxNzFubF9wdlNudGpmSkQzQndTTTlpNVZBRWdaUEJ3eHBBT193azlpMUhTemRuc2k1dGdHN2g1WmFFLUc3VA",
-      "published": "2026-12-18T02:51:32Z",
-      "summary": "Malaysia still reliant on foreign suppliers for advanced semiconductor chips The Malaysian Reserve",
-      "discovery_utc": "2026-12-21T05:48:01Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "eb92589637e19f3e",
-      "title": "Ford in talks to sell massive old engine plant in Macomb County - Crain's Detroit Business",
-      "category": "real_estate_commercial_property",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdVQxaHhPbmc2ajF6TnBkeC1IaHdjNFc0QVhRZWdFU2VFYmZ6bk13czNRR0NpblhrQXlWaWN4U3BwbGsyTlM2d1UzNlhTckdCTEVlS1dTc2g5YnJqRHVnbW9uMS0tbGNzaFJQN2VrUUNVTTlSQzJvQzJGY0ZXOUNMTWZ2a25ETVlmWHlLM1Jn",
-      "published": "2026-12-17T18:26:00Z",
-      "summary": "Ford in talks to sell massive old engine plant in Macomb County Crain's Detroit Business",
-      "discovery_utc": "2026-12-21T05:48:01Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "8903db216a625814",
-      "title": "Friend Commercial Real Estate Brokers Sale of Class A Industrial Condominiums in Upper Marlboro - citybiz",
-      "category": "real_estate_commercial_property",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVC1ZN0ZyNEphR3BXSXdvV3pabHlZb2RuRTJlWjN5RjVEVHZmLXhPWkVpLTBLamxBT0dFRU9LYl9VbHRhbzZoX1VLdG5CTzh1bVVZbWYycHg4NHRXZndoNVY2YmVMU2ZPaVVQZ2x5aDd5TU9fNVRsR3h6YVE4V0pRckItYjh0dVpHTHVTeWFiSlZjdnl5N1lsQXVnUHZJazc2eUNBekJMRGlLV19sLWszQ0E0MkgtbjR6UXl3TmZMSmxRXzE5VDhfZW9xcl90SXM",
-      "published": "2026-12-17T18:02:56Z",
-      "summary": "Friend Commercial Real Estate Brokers Sale of Class A Industrial Condominiums in Upper Marlboro citybiz",
-      "discovery_utc": "2026-12-25T14:01:57Z",
       "status": "discovered",
       "verification": "unverified"
     }
