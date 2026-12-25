@@ -1,6 +1,6 @@
 # Tekron Operations Status (verifiable)
 
-Generated: 2026-12-25T13:49:43Z
+Generated: 2026-12-25T02:48:59Z
 
 ## Cloud agents
 
@@ -12,7 +12,6 @@ Generated: 2026-12-25T13:49:43Z
 | social_distribution | yes |
 | nexus_deal_desk | yes |
 | anasha_global | yes |
-| tekron_engineering | yes |
 
 ## Latest research
 
@@ -32,8 +31,6 @@ Generated: 2026-12-25T13:49:43Z
 - `deal-desk/daily-report.md` — present
 - `deal-desk/opportunities.json` — present
 - `deal-desk/outreach-drafts.md` — present
-- `deal-desk/products/engineering-packets.md` — present
-- `deal-desk/products/cad-deliverables-checklist.md` — present
 - `anasha/GLOBAL_STATUS.md` — present
 - `anasha/global-launch.md` — present
 - `anasha/product-catalog-verified.json` — present

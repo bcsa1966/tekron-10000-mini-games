@@ -51,7 +51,6 @@ def status() -> dict:
             "social_distribution": (ROOT / ".github/workflows/social.yml").exists(),
             "nexus_deal_desk": (ROOT / ".github/workflows/nexus-deal-desk.yml").exists(),
             "anasha_global": (ROOT / ".github/workflows/anasha-global.yml").exists(),
-            "tekron_engineering": (ROOT / ".github/workflows/tekron-engineering.yml").exists(),
         },
         "research": {
             "last_run_utc": heartbeat.get("last_run_utc", "unknown"),
@@ -67,8 +66,6 @@ def status() -> dict:
             "deal-desk/daily-report.md",
             "deal-desk/opportunities.json",
             "deal-desk/outreach-drafts.md",
-            "deal-desk/products/engineering-packets.md",
-            "deal-desk/products/cad-deliverables-checklist.md",
             "anasha/GLOBAL_STATUS.md",
             "anasha/global-launch.md",
             "anasha/product-catalog-verified.json",
