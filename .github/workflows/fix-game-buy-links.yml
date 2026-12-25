@@ -1,0 +1,32 @@
+name: Fix Game Buy Links
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tekron-repo-write
+  cancel-in-progress: false
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Point all buy buttons at bundle checkout
+        run: python scripts/fix_game_buy_links.py
+      - name: Commit and push
+        run: |
+          git config user.name "tekron-agent"
+          git config user.email "agent@tekron.local"
+          git add games/
+          if git diff --cached --quiet; then
+            echo "No changes needed"
+            exit 0
+          fi
+          git commit -m "fix: route all 10,000 game paywalls to $39.99 bundle checkout"
+          bash scripts/git_push_retry.sh
