@@ -1,6 +1,6 @@
 # Tekron Nexus Deal Desk - Daily Report
 
-Generated (UTC): 2026-12-25T23:00:29Z
+Generated (UTC): 2026-12-26T06:02:21Z
 
 ## Status
 
@@ -10,13 +10,13 @@ Generated (UTC): 2026-12-25T23:00:29Z
 
 ## Counts by Category
 
-- Business For Sale Acquisition: 4
+- Business For Sale Acquisition: 5
 - Commercial Industrial Equipment: 1
-- Government Private Contracts: 55
+- Government Private Contracts: 59
 - Import Export: 15
-- Manufacturers Distributors Suppliers: 20
+- Manufacturers Distributors Suppliers: 14
 - Real Estate Commercial Property: 2
-- Services Partnerships Licensing: 23
+- Services Partnerships Licensing: 24
 
 ## Top 10 Opportunities (Unverified)
 
@@ -76,3 +76,7 @@ Generated (UTC): 2026-12-25T23:00:29Z
 - 24h: Review new leads, discard obvious mismatches, flag any that merit verification.
 - 48h: Respond to real inbound inquiries within 2 business days; send only factual, non-spammy outreach.
 - 72h: Follow up once on qualified leads, then move on. Log verified progress only.
+
+## Fetch Warnings (non-fatal)
+
+- fetch_failed:google_news:wholesale_bulk_inventory
