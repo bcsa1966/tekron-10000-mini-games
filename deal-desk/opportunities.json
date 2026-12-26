@@ -1,11 +1,69 @@
 {
-  "generated_utc": "2026-12-26T06:02:21Z",
+  "generated_utc": "2026-12-26T13:16:37Z",
   "disclaimer": "Discovered public leads only. Not verified deals. No outreach sent automatically.",
   "count": 120,
-  "warnings": [
-    "fetch_failed:google_news:wholesale_bulk_inventory"
-  ],
+  "warnings": [],
   "opportunities": [
+    {
+      "id": "ae87504a62089b9a",
+      "title": "Chinese Top Gel Polish Manufacturer Achieves Global Leadership in Quality Supply - EIN News",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDR1ZUVEV044RWpIWFNRd2RyX21Ja2pHMGlEa2dVRWxFeW1oNmwwQUk2MHBoR2twN25DTEVTZ0h1QkhSSGowb1Y0ZC1lLWtic1Y3TGc2SWpmOVVMR3R2MUVoMU5QSE5GMUdySFB3bmduRkZFcVpOU1lJVGI3WjBBT0FQVWNZZU9hYmtkSkVnVEVyaTlEUUpzQzM1Q3BJQ1JnTzA0WWxfWE14S01EaGJycFFXVVNMaHp6ZXhuWVJ4dw",
+      "published": "2026-12-26T07:00:00Z",
+      "summary": "Chinese Top Gel Polish Manufacturer Achieves Global Leadership in Quality Supply EIN News",
+      "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "27dd50db1e9169d0",
+      "title": "Top Global Supplier Drives Excellence in Automotive Bumper Taillight Technology - EIN Presswire",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTGtfN04wb0JRMjdwUzlfbGY3ODh4UVFGajU1X0VCMnI3SWpucEdVYUdLY2lWT0ZtZ18yM3lOcXNOSHhnbWp1WGdjUTJuaWk0X0hROFBHbmxmRDlNd0I2Y2N2X2syWUpIaFNNcHdoSTNsaU9ZUV9oTmI5dWhrYTRUU21lamVPV2UtX2hDTHJBQUo4ZWlpS1BrR3B1ZDBrMFBkb0s0WU1McEw2c2tnQm95dVZaWEFQYnhGTFFYbnVrWndZcm44",
+      "published": "2026-12-26T07:00:00Z",
+      "summary": "Top Global Supplier Drives Excellence in Automotive Bumper Taillight Technology EIN Presswire",
+      "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "a67717766bb44c9e",
+      "title": "Chinese Top Manufacturer Reshaping Global Standards for Wall Switches and Plugs - EIN Presswire",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONThlaHZRTnJIRDJTemN0VWwwVVdteFNNS3hscHVhTi1KZWN6cDJkcTJ6QWdKV2lLeDFWa1VZYzB0WGlnbW94bGZ2eEROaEFpVGtzWTctbFhocXBPNHVoSlpwVEtER0RlQkNzdmNWX09UR2g1VzFoa3k1MkpRVXptLU14SEpXTExCcHV1Y2EyYWdnZUo3OFlWRU9vOERFVmhSNW9qYjBHSHdsMEsya0FBR3ZyQ3BtWGtQSzRFNEUxc0ZYdFFW",
+      "published": "2026-12-26T07:00:00Z",
+      "summary": "Chinese Top Manufacturer Reshaping Global Standards for Wall Switches and Plugs EIN Presswire",
+      "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "0a27ac00f365ef05",
+      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority - LEADERSHIP Newspapers",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSGhLVERGZGwyeVlmMVVhUjlBUUhXdzA2MEJIN3laaW1sNnpCamxsOWtmQ0pZSlZpNEg3RU43em1FQW1QRFh1V0ZUZEdJLWVtdGl6Mi0ySWxUaXBUeWgtWlNEUDRZWXBCNnQtTWROMUVxajRZZWZsamE5X3liR0d6SjV3N2V6TnBkQnZHUmVYQ3NzeFBub0lGcmllVFN1V0k5UVFER3hmbVExdw",
+      "published": "2026-12-26T06:51:39Z",
+      "summary": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority LEADERSHIP Newspapers",
+      "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "ee84e9a6b8e79cfe",
+      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2fbe30214442d4a1d7e496129eb462&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us",
+      "published": "2026-12-25T23:51:00Z",
+      "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
+      "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
     {
       "id": "0631fd397de33569",
       "title": "25 years on, China's WTO journey continues to boost global ties",
@@ -62,7 +120,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHFiWHhrbFlsVlhBeGVOZTg2R1NoenBwbHByTlRzTjF1Q2Zrb19DYWtFZlpoeHh5TUp6QklpZlRpU0h4WFdHcC1sSHFmbHZfYXp0QjNxSzZyWG1KY2N3WTI1WVN0TmQzbGg3S0xFZGU3NTg3dFdzcDNMM2hZTG9adElUcE9yZHc2SmhrSWlCN21EREZDSjNwQlVwcllmLVhUZVNQUV9IS0J2Vjd2dW5TMXdpZm9IVUl0aXpqNkpiWEhKUHEtT0tjTE9B0gHPAUFVX3lxTE02Q3p4TkhQdkwwMlpKR21GOW1ESjYwZUF2ZE1CbVN6cE5ZNmRBWGdWb3hQdHJqeFVLR0h1S0E1MW1GZ0s5aXloNVo1T2FSRmllMWhFd0FoQnNtV3FfaVROTnA4MV9sNGR0WWlZNHU5YTM1bVhiNWNray12VHNKYkZFcFBHUzRpRXNUSlBJMVA4emR6OHBjc3A4N0drTlBxT2hOUWRfWnR6NjlTTnpGWkNmR3VkTXdqSjFMdFZkVGpYS1NtRmg4UmJaeS1RbURabw",
       "published": "2026-12-24T13:45:29Z",
       "summary": "Empire Merchants Plans to End New York Wine and Spirits Distribution by February 28 Vinetur",
-      "discovery_utc": "2026-12-26T06:02:10Z",
+      "discovery_utc": "2026-12-26T13:16:26Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -74,7 +132,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1JPVWtEell1UkQyd3FMNTg4S1drLTRGVlVwT3NBREx2SE5nZWM1NXBfVTVsRFlkQWFNYlE0MG9YdXRnSVNZdC1zVG42SUpNaFRDbjFseWtOLVRpc2s2NzdQRDZlOF9vUXlUWTg4VkVZQmlnQ1FOS1c1X2VJU2dLWmlyYzRkNmdvZTV2bFVyR1EwdFBKaU01aExaZkVNUTBERmxVTXpmaDRQUTYwd2htaA",
       "published": "2026-12-24T13:00:52Z",
       "summary": "Dubai Distributor of Red Bull, Nutella and Global Consumer Brands Eyes Ethiopian Market Birr Metrics",
-      "discovery_utc": "2026-12-26T06:02:10Z",
+      "discovery_utc": "2026-12-26T13:16:26Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -115,6 +173,18 @@
       "verification": "unverified"
     },
     {
+      "id": "1e1bc4c579416670",
+      "title": "Leading Chinese Manufacturer Pioneers Global Innovation in Bumper and Headlight Excellence - EIN News",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVkUwQllXUzdlQndid05QRmpqTERDaUdWVERFRFdjVlRRcFpTNTB2M1RaSnFodFpYc3NQNGtXUHRLcTRobUJwLVd4N1ZGam00b0ZuQ09DWDJjd2xXTWFDM1BhU05ycTNlejRtNXdUWjZkZUhEaWVWZkIzMkROLTI2bmE0WEJYdEptOFJUVV9KNkJ2cUdGOEY4MDg4dk55TDVWbVRUdFhscVZTODRLYTZhaFJhRjVhbkN3ODVQNWJQRWkya3BxQi11UFgwZ3g",
+      "published": "2026-12-24T01:33:00Z",
+      "summary": "Leading Chinese Manufacturer Pioneers Global Innovation in Bumper and Headlight Excellence EIN News",
+      "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "7331f39cf6a6cad6",
       "title": "Leading Chinese Manufacturer Pioneers Global Innovation in Bumper and Headlight Excellence - EIN Presswire",
       "category": "manufacturers_distributors_suppliers",
@@ -146,7 +216,19 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb3JHWFV0WUtEV01LMmtDcEVUcHRKRTVkYVhldklnbi1ELXZvMXpOMTYyUGxoQXZpOHNlcWdlVGlGNHRPOU5SMHZROWl3RlRpbW5BMDloMlprcU4xQzh5SnlHeHppcFE4bUZ4cklNeDFXbmxuQkJtd0EzcngxaHRjNVNvSmdJZVB0UDhfYXVpbjQ3S3BRb3RpS3hlS1VULTBabWM5Z09SaDZyTlhIWkRUdmh1amNyZUgzZUJZc1YxMTdMZGRrckR3eHR6eW56X2p3Y0dv",
       "published": "2026-12-24T01:11:51Z",
       "summary": "Stein issues executive order to help North Carolina small businesses compete for state contracts The Wake Weekly",
-      "discovery_utc": "2026-12-26T06:02:10Z",
+      "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "0fe94fb9ce818bd5",
+      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2fbe32daf94f9296090c7683cf8866&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
+      "published": "2026-12-23T16:00:00Z",
+      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
+      "discovery_utc": "2026-12-26T13:16:26Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -266,7 +348,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMURQeXBxWHJqOEVDaGRzV05RdjdleVpjMnhoXy1uc1Bza1psbTRBWVhyZENlelRsWU5oa0oxVEF2QVNZZFFiaGhhLVQ",
       "published": "2026-12-23T10:07:38Z",
       "summary": "International firms seek Syrian partners at HOST EXPO SYRIA سانا",
-      "discovery_utc": "2026-12-26T06:02:10Z",
+      "discovery_utc": "2026-12-26T13:16:26Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -422,7 +504,7 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcERadEl3RDVrd1FPMjVvUmJKa3A2M1hibVRScmVjWW1GdHdBUGhKekVVLWRTNWRmU09XcmJadVZlVGEwbF8tTmZWRG51LUZraThlcGN2cU9od2lnajE2MEdUY2NZTXF6YjlmazJQdi0",
       "published": "2026-12-22T08:00:00Z",
       "summary": "December 2026 Industrial Report: Strong Construction Activity Despite Challenging Economic Context CommercialCafe",
-      "discovery_utc": "2026-12-26T06:02:10Z",
+      "discovery_utc": "2026-12-26T13:16:26Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -482,7 +564,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVU45bWgtd2hVbjN4MWR6WXpBejVGa1lMMG9vTW1QMWgySjVLWTZCUzR5bmNfUjZ4ZC1CcmxjbktfNGVBTEpoX01fYnliMkNld3M1X1F6Z1NHMFBBcUJ5cnFLOWF5MW11Q0RoSzBqNE00TFlVVm1zUmNucmIyOU1zNnltM0otZTVwYjhiN3ozR3ZfYndwZDhRalprYzNZUjZScERxZUk0NzB6VVpOYzlncEtENm1QVVoxUVB0QUdDbUtTczY4bDlv",
       "published": "2026-12-21T21:00:00Z",
       "summary": "US seafood suppliers turning to Food Export USA to take advantage of trade show opportunities SeafoodSource",
-      "discovery_utc": "2026-12-26T06:02:10Z",
+      "discovery_utc": "2026-12-26T13:16:26Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -494,7 +576,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPenpUSHN2V0lyWUxtOW5RYXpRc2hKWHlfbzlNTEJLaGd2TTRwM0JKT0xVSk9VRmpLNlFla1JlZXc0eXkxM1g5MUhtTS1FMmptZy1ueDhSMzZSbkNaa1poblJERHlzcGRjRFB1bG1yZjdUMEtfbWxIdENaME43X3lCWGlqRUVlNkNvcmEtQXk1bUlabmplSkdCczZmUlk5N1lhdDdVSmFWalBTQzR3OXhBbllydFhwRlJYSE03ZXV1SWFINW50ZmJfZTdJM0QyTjN0NHFnbTBRb3gtRDQt",
       "published": "2026-12-21T18:50:19Z",
       "summary": "Defence Therapeutics Highlights Company Progress and Announces Second Accum Industry Agreement Detroit Free Press",
-      "discovery_utc": "2026-12-26T06:02:10Z",
+      "discovery_utc": "2026-12-26T13:16:26Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -579,6 +661,18 @@
       "published": "2026-12-21T08:15:00Z",
       "summary": "Defence Therapeutics Highlights Company Progress and Announces Second Accum Industry Agreement TradingView",
       "discovery_utc": "2026-12-21T15:36:51Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "5be5ec98c8dff71e",
+      "title": "Datavault AI Provides Business Update and Outlines Strategic Priorities for 2027",
+      "category": "services_partnerships_licensing",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2fbe359a5c4f1eb79e970e69778a3c&url=https%3A%2F%2Fwww.tmcnet.com%2Fusubmit%2F2026%2F12%2F21%2F10498803.htm&c=5587007649316675617&mkt=en-us",
+      "published": "2026-12-21T07:30:00Z",
+      "summary": "Datavault AI Inc. (\"Datavault\" or the \"Company\") (OTC: DVLT), today announces a business update highlighting its cost reduction and operational efficiency initiatives and commercial execution strategy ...",
+      "discovery_utc": "2026-12-26T13:16:26Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -847,18 +941,6 @@
       "verification": "unverified"
     },
     {
-      "id": "cf3b03d3bb7e223e",
-      "title": "Palm Kernel Shell Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
-      "category": "import_export",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tbzVRdHJsaU4zZHV2aTB6SmZ5YnQ4amE0a0FqTkNjOEYycDc1SDVmZ3pXMTNfZkdheWtsU1ZCMEl0ZFFrOUMyVExjY2ZETmRuMzFid0JnRHdUOVQxUWp5V3lPLVFiREU",
-      "published": "2026-12-19T08:00:00Z",
-      "summary": "Palm Kernel Shell Suppliers, Trade & Prices — Market Overview 2026 Tridge",
-      "discovery_utc": "2026-12-22T23:13:50Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
       "id": "8ec7bf11275db10f",
       "title": "Fresh Avocado Price: 2.45–103.58 USD/kg (Dec 2026) - Tridge",
       "category": "import_export",
@@ -903,6 +985,18 @@
       "published": "2026-12-18T20:47:56Z",
       "summary": "Sherrill signs law to expand contracting opportunities for small businesses New Jersey Globe",
       "discovery_utc": "2026-12-19T21:30:44Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "1f3db8c359ee7c9b",
+      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2fbe32daf94f9296090c7683cf8866&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
+      "published": "2026-12-18T20:15:00Z",
+      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
+      "discovery_utc": "2026-12-26T13:16:26Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1147,6 +1241,18 @@
       "verification": "unverified"
     },
     {
+      "id": "236f4c9e35e8321a",
+      "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2fbe32daf94f9296090c7683cf8866&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us",
+      "published": "2026-12-18T10:37:00Z",
+      "summary": "Gov. Mikie Sherrill signed legislation creating mentorship programs at NJ Transit and the NJ Turnpike Authority for small and disabled veteran-owned businesses.",
+      "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "b5270ee85645cfad",
       "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
       "category": "government_private_contracts",
@@ -1335,114 +1441,6 @@
       "published": "2026-12-18T10:37:00Z",
       "summary": "Gov. Mikie Sherrill signed legislation creating mentorship programs at NJ Transit and the NJ Turnpike Authority for small and disabled veteran-owned businesses.",
       "discovery_utc": "2026-12-20T05:11:42Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "f655afb50c4f7f58",
-      "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f78be0e848b8b356bd1efcfd1fd8&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us",
-      "published": "2026-12-18T10:37:00Z",
-      "summary": "Gov. Mikie Sherrill signed legislation creating mentorship programs at NJ Transit and the NJ Turnpike Authority for small and disabled veteran-owned businesses.",
-      "discovery_utc": "2026-12-19T21:30:44Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "6a9bb2381f58e20c",
-      "title": "Sherrill signs law to help small businesses win NJ Transit contracts",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b26f6a48c194e63be4e558239178d05&url=https%3A%2F%2Fnjbiz.com%2Fnj-transit-turnpike-small-business-mentorship-state-contracts%2F&c=4524134835135173909&mkt=en-us",
-      "published": "2026-12-18T10:37:00Z",
-      "summary": "Gov. Mikie Sherrill signed legislation creating mentorship programs at NJ Transit and the NJ Turnpike Authority for small and disabled veteran-owned businesses.",
-      "discovery_utc": "2026-12-19T13:20:07Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "5c40dd43da29c655",
-      "title": "Ecer.com Introduces E-E-A-T Trust-Building Service to Help Exporters Strengthen Website Credibility in AI-Powered Search - Kosmo Online",
-      "category": "import_export",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT3cycWFXZm0weHNidFQyQ0t4N3VOTlhadVB2V3ZqRVFkMzdUM21vWjc5ZFZtaVRYQmpSeDc0dHc1V0Nha0JrWm5TdTI0emhEa0g1bU9FekhZYjJQMjhFcXl4UHh0TkxtRERGMFkyUkp0LWVOQVVfNElNdmdJQWdDeTZzSFlFM2o5ckdNcjNqc0Y0Vm5HOVdpd1owUV84ZEJuWklPZmo2eEJzeWtWT2VrQ0ZjaS1ta2JxTkZHRC10Wkl4SXlDTG9VNjkxcGZBQTd1T01pWl9iSzA5WldlblRpNHJNSkZrVlYxbGpSMXFR",
-      "published": "2026-12-18T09:52:03Z",
-      "summary": "Ecer.com Introduces E-E-A-T Trust-Building Service to Help Exporters Strengthen Website Credibility in AI-Powered Search Kosmo Online",
-      "discovery_utc": "2026-12-26T06:02:10Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "d2355ce659408b26",
-      "title": "MTU Aero Engines weighs rival bid for Melrose Industries, Bloomberg reports",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e67623437e8e7c0743ac533e28&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fmtu-aero-engines-weighs-rival-160733714.html&c=3557162212265950712&mkt=en-us",
-      "published": "2026-12-18T08:08:00Z",
-      "summary": "MTU Aero Engines NA O.N. (ETR:MTXGn) is reportedly exploring a rival takeover bid for UK aerospace supplier Melrose Industries PLC (LON:MRON), according to Bloomberg, setting the stage for a potential ...",
-      "discovery_utc": "2026-12-25T06:14:54Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "1f47b1d48485e864",
-      "title": "MTU Aero Engines weighs rival bid for Melrose Industries, Bloomberg reports",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2bd30c1dec4d3b8a74e10be84e8a68&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fmtu-aero-engines-weighs-rival-160733714.html&c=3557162212265950712&mkt=en-us",
-      "published": "2026-12-18T08:08:00Z",
-      "summary": "MTU Aero Engines NA O.N. (ETR:MTXGn) is reportedly exploring a rival takeover bid for UK aerospace supplier Melrose Industries PLC (LON:MRON), according to Bloomberg, setting the stage for a potential ...",
-      "discovery_utc": "2026-12-23T13:56:20Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "fab52d35a108819b",
-      "title": "MTU Aero Engines weighs rival bid for Melrose Industries, Bloomberg reports",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2a856dd6704b35811b1ad8db436162&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fmtu-aero-engines-weighs-rival-160733714.html&c=3557162212265950712&mkt=en-us",
-      "published": "2026-12-18T08:08:00Z",
-      "summary": "MTU Aero Engines NA O.N. (ETR:MTXGn) is reportedly exploring a rival takeover bid for UK aerospace supplier Melrose Industries PLC (LON:MRON), according to Bloomberg, setting the stage for a potential ...",
-      "discovery_utc": "2026-12-22T14:12:53Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "0c2f7e9d0cd44a4d",
-      "title": "How to buy wholesale from China: 3 options (+ how to save on costs) - WorldFirst",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTi1BY0UwRUFKZVF6amp3TWJINlpnQ2ZNeEdURFlIT2xKZTZialozZzNhanRFY1gtejlLcW9XX0xpZEg3VWNnU1g1UU5GaUVHMFBOY195dnhkMndEWkRjTjhxb3lSeFpZZllGQXZ5R19UTUNCVUR4Y2piQWFpTXhtMDhkc0xrc2VPbHRKd2lxR0RjX0lnaldtQg",
-      "published": "2026-12-18T08:00:00Z",
-      "summary": "How to buy wholesale from China: 3 options (+ how to save on costs) WorldFirst",
-      "discovery_utc": "2026-12-26T06:02:10Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "911db47c37a06b54",
-      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2f58683ab642adba8886994700991b&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
-      "published": "2026-12-18T06:47:00Z",
-      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
-      "discovery_utc": "2026-12-26T06:02:10Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "841feef757d739f5",
-      "title": "How Chinese Agrochemical Manufacturers Plan to Compete in the U.S. Market in 2027",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef588542f440d897986a1147419ec&url=https%3A%2F%2Fwww.agribusinessglobal.com%2Fmarkets%2Famericas%2Fhow-chinese-agrochemical-manufacturers-plan-to-compete-in-the-u-s-market-in-2027%2F&c=15626039541084804276&mkt=en-us",
-      "published": "2026-12-18T06:47:00Z",
-      "summary": "Discover how Chinese manufacturers could reshape U.S. crop protection distribution, product portfolios, and pricing in 2027, according to market expert David Li.",
-      "discovery_utc": "2026-12-25T23:00:18Z",
       "status": "discovered",
       "verification": "unverified"
     }
