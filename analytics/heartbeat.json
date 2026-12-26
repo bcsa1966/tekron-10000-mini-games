@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-25T19:06:54Z",
+  "last_run_utc": "2026-12-26T17:52:56Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -7,19 +7,13 @@
     "url": "https://payhip.com/reachhigherthanbefore",
     "note": "bot-protection may block automated checks; 403 does not mean the store is down"
   },
-  "headline_count": 15,
+  "headline_count": 12,
   "headlines": [
     {
       "source": "GameSpot",
       "title": "14 Features GTA 6 Needs In 2027",
       "link": "https://www.gamespot.com/videos/14-features-gta-6-needs-in-2027/",
       "date": "Wed, 23 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "source": "GameSpot",
-      "title": "The Worst Alligator Hunter in GTA 6 \u2013 Leonida Man: Chapter 5",
-      "link": "https://www.gamespot.com/videos/the-worst-alligator-hunter-in-gta-6-leonida-man-chapter-5/",
-      "date": "Sat, 03 Jan 2026 19:00:00 +0000"
     },
     {
       "source": "IGN",
@@ -50,6 +44,12 @@
       "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
       "link": "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs",
       "date": "Wed, 23 Dec 2026 11:30:45 +0000"
+    },
+    {
+      "source": "PC Gamer",
+      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+      "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+      "date": "Sat, 26 Dec 2026 14:00:00 +0000"
     },
     {
       "source": "PC Gamer",
