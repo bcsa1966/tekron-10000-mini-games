@@ -1,6 +1,6 @@
 # Tekron Nexus Deal Desk - Outreach Drafts
 
-Generated (UTC): 2026-12-26T21:57:13Z
+Generated (UTC): 2026-12-27T05:54:11Z
 
 ## Rules (mandatory)
 
@@ -130,6 +130,23 @@ Tekron Nexus
 
 ### 7. What exactly does a commercial real estate adviser do?
 - Category: Real Estate Commercial Property
+- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a7fb98a9400b9560bc9612caa75c&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
+
+Draft:
+
+Hi [Name/Team],
+
+I'm reaching out from Tekron Nexus. We came across the public listing/update "What exactly does a commercial real estate adviser do?" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a7fb98a9400b9560bc9612caa75c&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
+
+If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
+
+If helpful, please reply with the right point of contact and preferred next step.
+
+Regards,
+Tekron Nexus
+
+### 8. What exactly does a commercial real estate adviser do?
+- Category: Real Estate Commercial Property
 - Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b303831fbbd479391b00fffe0e5fc24&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
 
 Draft:
@@ -145,7 +162,24 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 8. Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder
+### 9. Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder
+- Category: Import Export
+- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a80161da4981a9079905c4be81e7&url=https%3A%2F%2Fwww.usatoday.com%2Fpress-release%2Fstory%2F63392%2Fube-proof-shares-seven-checks-for-buyers-of-philippine-ube-powder%2F&c=8138929674519546513&mkt=en-us
+
+Draft:
+
+Hi [Name/Team],
+
+I'm reaching out from Tekron Nexus. We came across the public listing/update "Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a80161da4981a9079905c4be81e7&url=https%3A%2F%2Fwww.usatoday.com%2Fpress-release%2Fstory%2F63392%2Fube-proof-shares-seven-checks-for-buyers-of-philippine-ube-powder%2F&c=8138929674519546513&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
+
+If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
+
+If helpful, please reply with the right point of contact and preferred next step.
+
+Regards,
+Tekron Nexus
+
+### 10. Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder
 - Category: Import Export
 - Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b303838137e40609d429d62a47337e7&url=https%3A%2F%2Fwww.usatoday.com%2Fpress-release%2Fstory%2F63392%2Fube-proof-shares-seven-checks-for-buyers-of-philippine-ube-powder%2F&c=8138929674519546513&mkt=en-us
 
@@ -154,40 +188,6 @@ Draft:
 Hi [Name/Team],
 
 I'm reaching out from Tekron Nexus. We came across the public listing/update "Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b303838137e40609d429d62a47337e7&url=https%3A%2F%2Fwww.usatoday.com%2Fpress-release%2Fstory%2F63392%2Fube-proof-shares-seven-checks-for-buyers-of-philippine-ube-powder%2F&c=8138929674519546513&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
-
-If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
-
-If helpful, please reply with the right point of contact and preferred next step.
-
-Regards,
-Tekron Nexus
-
-### 9. Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority
-- Category: Manufacturers Distributors Suppliers
-- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b3038342806404ca741d423db14cba7&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us
-
-Draft:
-
-Hi [Name/Team],
-
-I'm reaching out from Tekron Nexus. We came across the public listing/update "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b3038342806404ca741d423db14cba7&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
-
-If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
-
-If helpful, please reply with the right point of contact and preferred next step.
-
-Regards,
-Tekron Nexus
-
-### 10. Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority
-- Category: Manufacturers Distributors Suppliers
-- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2fbe30214442d4a1d7e496129eb462&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us
-
-Draft:
-
-Hi [Name/Team],
-
-I'm reaching out from Tekron Nexus. We came across the public listing/update "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2fbe30214442d4a1d7e496129eb462&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
 
 If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
 

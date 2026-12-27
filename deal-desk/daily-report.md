@@ -1,6 +1,6 @@
 # Tekron Nexus Deal Desk - Daily Report
 
-Generated (UTC): 2026-12-26T21:57:13Z
+Generated (UTC): 2026-12-27T05:54:11Z
 
 ## Status
 
@@ -10,13 +10,13 @@ Generated (UTC): 2026-12-26T21:57:13Z
 
 ## Counts by Category
 
-- Business For Sale Acquisition: 5
+- Business For Sale Acquisition: 6
 - Commercial Industrial Equipment: 1
-- Government Private Contracts: 50
-- Import Export: 14
+- Government Private Contracts: 46
+- Import Export: 15
 - Manufacturers Distributors Suppliers: 21
-- Real Estate Commercial Property: 3
-- Services Partnerships Licensing: 26
+- Real Estate Commercial Property: 4
+- Services Partnerships Licensing: 27
 
 ## Top 10 Opportunities (Unverified)
 
@@ -53,23 +53,23 @@ Generated (UTC): 2026-12-26T21:57:13Z
 7. **What exactly does a commercial real estate adviser do?**
    - Category: Real Estate Commercial Property
    - Source: bing_news | Published: 2026-12-26T06:00:00Z
+   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a7fb98a9400b9560bc9612caa75c&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
+   - Summary: After nearly 43 years in this business, I’ve come to appreciate that commercial real estate transactions are rarely just about commercial real estate.
+8. **What exactly does a commercial real estate adviser do?**
+   - Category: Real Estate Commercial Property
+   - Source: bing_news | Published: 2026-12-26T06:00:00Z
    - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b303831fbbd479391b00fffe0e5fc24&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
    - Summary: After nearly 43 years in this business, I’ve come to appreciate that commercial real estate transactions are rarely just about commercial real estate.
-8. **Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder**
+9. **Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder**
+   - Category: Import Export
+   - Source: bing_news | Published: 2026-12-26T01:09:00Z
+   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a80161da4981a9079905c4be81e7&url=https%3A%2F%2Fwww.usatoday.com%2Fpress-release%2Fstory%2F63392%2Fube-proof-shares-seven-checks-for-buyers-of-philippine-ube-powder%2F&c=8138929674519546513&mkt=en-us
+   - Summary: Ube Proof’s seven-point framework brings these considerations into a single procurement process, helping professional buyers examine product specifications, supporting records, application ...
+10. **Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder**
    - Category: Import Export
    - Source: bing_news | Published: 2026-12-26T01:09:00Z
    - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b303838137e40609d429d62a47337e7&url=https%3A%2F%2Fwww.usatoday.com%2Fpress-release%2Fstory%2F63392%2Fube-proof-shares-seven-checks-for-buyers-of-philippine-ube-powder%2F&c=8138929674519546513&mkt=en-us
    - Summary: Ube Proof’s seven-point framework brings these considerations into a single procurement process, helping professional buyers examine product specifications, supporting records, application ...
-9. **Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority**
-   - Category: Manufacturers Distributors Suppliers
-   - Source: bing_news | Published: 2026-12-25T23:51:00Z
-   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b3038342806404ca741d423db14cba7&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us
-   - Summary: Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...
-10. **Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority**
-   - Category: Manufacturers Distributors Suppliers
-   - Source: bing_news | Published: 2026-12-25T23:51:00Z
-   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2fbe30214442d4a1d7e496129eb462&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us
-   - Summary: Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...
 
 ## Operating Notes
 
