@@ -1,6 +1,6 @@
 # Tekron Nexus Deal Desk - Daily Report
 
-Generated (UTC): 2026-12-27T13:28:36Z
+Generated (UTC): 2026-12-27T22:23:22Z
 
 ## Status
 
@@ -12,11 +12,11 @@ Generated (UTC): 2026-12-27T13:28:36Z
 
 - Business For Sale Acquisition: 7
 - Commercial Industrial Equipment: 1
-- Government Private Contracts: 41
+- Government Private Contracts: 38
 - Import Export: 16
 - Manufacturers Distributors Suppliers: 23
-- Real Estate Commercial Property: 5
-- Services Partnerships Licensing: 27
+- Real Estate Commercial Property: 6
+- Services Partnerships Licensing: 29
 
 ## Top 10 Opportunities (Unverified)
 
@@ -58,17 +58,17 @@ Generated (UTC): 2026-12-27T13:28:36Z
 8. **What exactly does a commercial real estate adviser do?**
    - Category: Real Estate Commercial Property
    - Source: bing_news | Published: 2026-12-26T06:00:00Z
-   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b31127cd56c46bab98c849057f4c8ad&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
+   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b318fd175c74b359d80cee507ff84a9&url=https%3A%2F%2Fwww.dailynews.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=1513943108101002021&mkt=en-us
    - Summary: After nearly 43 years in this business, I’ve come to appreciate that commercial real estate transactions are rarely just about commercial real estate.
 9. **What exactly does a commercial real estate adviser do?**
    - Category: Real Estate Commercial Property
    - Source: bing_news | Published: 2026-12-26T06:00:00Z
-   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a7fb98a9400b9560bc9612caa75c&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
+   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b31127cd56c46bab98c849057f4c8ad&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
    - Summary: After nearly 43 years in this business, I’ve come to appreciate that commercial real estate transactions are rarely just about commercial real estate.
 10. **What exactly does a commercial real estate adviser do?**
    - Category: Real Estate Commercial Property
    - Source: bing_news | Published: 2026-12-26T06:00:00Z
-   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b303831fbbd479391b00fffe0e5fc24&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
+   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a7fb98a9400b9560bc9612caa75c&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
    - Summary: After nearly 43 years in this business, I’ve come to appreciate that commercial real estate transactions are rarely just about commercial real estate.
 
 ## Operating Notes

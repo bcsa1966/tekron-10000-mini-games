@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T13:28:36Z",
+  "generated_utc": "2026-12-27T22:23:22Z",
   "disclaimer": "Discovered public leads only. Not verified deals. No outreach sent automatically.",
   "count": 120,
   "warnings": [],
@@ -12,7 +12,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2FwRzFBT3o4YVN2ZWJzT1NqdmpMYzdzMElOdFktM0FCVDJISVVKMHdOamdPRFY1eEZzU0JkcGMtMG9qZnhmejVPOUtGeThxSG5sZWZhbHJ0YU1iSzF5Q2I4ZmJWVUtjLXl5YU5DcnZ5UUtlb0pNbk1OTmkzYW84eF9VQjI0S295SGF4VGxPMW9DRWhINXAtd01ZUW5iT1gzQ3NzdlRIbGVEdjJJb0Nja2ZZV296Q0x2ZXJ3M1VrNVNEZknSAcgBQVVfeXFMTUNIRXpzT0s3TF8xOGZlQmNmY1VnU3ZCNUkxTWlWb0liYjAxNGpUUFlPdEVOVko0SzFnVHcxckJFNFBVelU3YjlqbkJuZTVvWXp0TWp5a21ZVE4zSlItb0RYSmtlYWZKQVJzcndxSVZDYklWandVUlk5UFY5VGJxT19tdVBLTGEteW5SMlhmSUNtWUduQzZiNVFZTkoyWG91dUNkZUNEbS1EcDU3Zk5KQjlZMWxWUDZMZ0d4RUJ0QUtOMk1xWll5Mlo",
       "published": "2026-12-26T13:08:13Z",
       "summary": "Seven Beer Distributors Form Alliance to Sell Wine and Spirits Across New York Vinetur",
-      "discovery_utc": "2026-12-27T13:28:25Z",
+      "discovery_utc": "2026-12-27T22:23:10Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -85,6 +85,18 @@
       "published": "2026-12-26T06:51:39Z",
       "summary": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority LEADERSHIP Newspapers",
       "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "98e446b772562b53",
+      "title": "What exactly does a commercial real estate adviser do?",
+      "category": "real_estate_commercial_property",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b318fd175c74b359d80cee507ff84a9&url=https%3A%2F%2Fwww.dailynews.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=1513943108101002021&mkt=en-us",
+      "published": "2026-12-26T06:00:00Z",
+      "summary": "After nearly 43 years in this business, I’ve come to appreciate that commercial real estate transactions are rarely just about commercial real estate.",
+      "discovery_utc": "2026-12-27T22:23:10Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -252,7 +264,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHFiWHhrbFlsVlhBeGVOZTg2R1NoenBwbHByTlRzTjF1Q2Zrb19DYWtFZlpoeHh5TUp6QklpZlRpU0h4WFdHcC1sSHFmbHZfYXp0QjNxSzZyWG1KY2N3WTI1WVN0TmQzbGg3S0xFZGU3NTg3dFdzcDNMM2hZTG9adElUcE9yZHc2SmhrSWlCN21EREZDSjNwQlVwcllmLVhUZVNQUV9IS0J2Vjd2dW5TMXdpZm9IVUl0aXpqNkpiWEhKUHEtT0tjTE9B0gHPAUFVX3lxTE02Q3p4TkhQdkwwMlpKR21GOW1ESjYwZUF2ZE1CbVN6cE5ZNmRBWGdWb3hQdHJqeFVLR0h1S0E1MW1GZ0s5aXloNVo1T2FSRmllMWhFd0FoQnNtV3FfaVROTnA4MV9sNGR0WWlZNHU5YTM1bVhiNWNray12VHNKYkZFcFBHUzRpRXNUSlBJMVA4emR6OHBjc3A4N0drTlBxT2hOUWRfWnR6NjlTTnpGWkNmR3VkTXdqSjFMdFZkVGpYS1NtRmg4UmJaeS1RbURabw",
       "published": "2026-12-24T13:45:29Z",
       "summary": "Empire Merchants Plans to End New York Wine and Spirits Distribution by February 28 Vinetur",
-      "discovery_utc": "2026-12-27T13:28:25Z",
+      "discovery_utc": "2026-12-27T22:23:10Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -360,7 +372,19 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb3JHWFV0WUtEV01LMmtDcEVUcHRKRTVkYVhldklnbi1ELXZvMXpOMTYyUGxoQXZpOHNlcWdlVGlGNHRPOU5SMHZROWl3RlRpbW5BMDloMlprcU4xQzh5SnlHeHppcFE4bUZ4cklNeDFXbmxuQkJtd0EzcngxaHRjNVNvSmdJZVB0UDhfYXVpbjQ3S3BRb3RpS3hlS1VULTBabWM5Z09SaDZyTlhIWkRUdmh1amNyZUgzZUJZc1YxMTdMZGRrckR3eHR6eW56X2p3Y0dv",
       "published": "2026-12-24T01:11:51Z",
       "summary": "Stein issues executive order to help North Carolina small businesses compete for state contracts The Wake Weekly",
-      "discovery_utc": "2026-12-26T21:57:02Z",
+      "discovery_utc": "2026-12-27T22:23:10Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "7618d8f0bfa963c2",
+      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b318fd697134810921dbd1957c51a13&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
+      "published": "2026-12-23T16:00:00Z",
+      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
+      "discovery_utc": "2026-12-27T22:23:10Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -485,6 +509,18 @@
       "verification": "unverified"
     },
     {
+      "id": "1a443ecf4260194d",
+      "title": "MET Florida Invites Businesses to Join Its Strategic IT Partnership Program",
+      "category": "services_partnerships_licensing",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b318fd9ea58424c8c92dbfbba491bb6&url=https%3A%2F%2Fwww.oklahoman.com%2Fpress-release%2Fstory%2F270235%2Fmet-florida-invites-businesses-to-join-its-strategic-it-partnership-program%2F&c=15350609692263364963&mkt=en-us",
+      "published": "2026-12-23T14:14:00Z",
+      "summary": "MET Florida invites consultants, resellers and service providers to grow their businesses through managed IT and ...",
+      "discovery_utc": "2026-12-27T22:23:10Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "6ce326850cbfc460",
       "title": "MET Florida Invites Businesses to Join Its Strategic IT Partnership Program",
       "category": "services_partnerships_licensing",
@@ -504,7 +540,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUE4NHF2Mzc3RUtyTF9MdFR0ZGlIZVRjVWJucjNnX0NmWEE2OEJxMmJ5eE1HVXhEZTZWRTVQSWprQXRDcm8xWjRpOUFubVcxUHl5S2lNc2pFNl9UVTlpNWhsNUhOQVAtaGhocGtWazBqbHhrVGRpQmNzOHJ0MjJDRWZCSHkyZw",
       "published": "2026-12-23T14:12:09Z",
       "summary": "Caliper Remanufacturer Nastra’s Plant Closes; Equipment Up for Auction The BRAKE Report",
-      "discovery_utc": "2026-12-25T06:14:54Z",
+      "discovery_utc": "2026-12-27T22:23:10Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -516,7 +552,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMURQeXBxWHJqOEVDaGRzV05RdjdleVpjMnhoXy1uc1Bza1psbTRBWVhyZENlelRsWU5oa0oxVEF2QVNZZFFiaGhhLVQ",
       "published": "2026-12-23T10:07:38Z",
       "summary": "International firms seek Syrian partners at HOST EXPO SYRIA سانا",
-      "discovery_utc": "2026-12-27T13:28:25Z",
+      "discovery_utc": "2026-12-27T22:23:10Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -732,7 +768,19 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcERadEl3RDVrd1FPMjVvUmJKa3A2M1hibVRScmVjWW1GdHdBUGhKekVVLWRTNWRmU09XcmJadVZlVGEwbF8tTmZWRG51LUZraThlcGN2cU9od2lnajE2MEdUY2NZTXF6YjlmazJQdi0",
       "published": "2026-12-22T08:00:00Z",
       "summary": "December 2026 Industrial Report: Strong Construction Activity Despite Challenging Economic Context CommercialCafe",
-      "discovery_utc": "2026-12-27T13:28:25Z",
+      "discovery_utc": "2026-12-27T22:23:10Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "c9f3297001308729",
+      "title": "Free Grants and Programs for Small Business - U.S. Chamber of Commerce",
+      "category": "government_private_contracts",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd1JjTnpZT2h6QW9CVUR3R2hwUWdpSS1yZ3FNcDVxckl3em8tM0hBSHFqLVdlSVgyRVNRRGludWt4MzRZdHRPd0N2Uk9kNWIxcTdQaS1vT1J1TEpyTWcyMFFxaHNuQVQwTEdrQ0t6TVBxMlRsaWFDYzRoQ3lLZE1jS0ExQ1Y2OUNocXQzLVhnMA",
+      "published": "2026-12-22T08:00:00Z",
+      "summary": "Free Grants and Programs for Small Business U.S. Chamber of Commerce",
+      "discovery_utc": "2026-12-27T22:23:10Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -745,6 +793,18 @@
       "published": "2026-12-22T03:48:00Z",
       "summary": "Ainos' Licensing Partner to Deploy AI to Explore New Therapeutic Opportunities for VELDONA(R) Using Decades of Clinical Data TradingView",
       "discovery_utc": "2026-12-24T23:00:25Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "7e9fdf548bdc881a",
+      "title": "Oatly Concludes Strategic Review with Agreement to Sell Greater China Business and License Brand and IP",
+      "category": "services_partnerships_licensing",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b318fd9ea58424c8c92dbfbba491bb6&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Foatly-concludes-strategic-review-agreement-110000667.html&c=11185733573730881881&mkt=en-us",
+      "published": "2026-12-22T03:00:00Z",
+      "summary": "The transaction will end Oatly Group’s funding of Greater China operations subject to and following completion, allowing greater focus on growth opportunities in Europe & International and North ...",
+      "discovery_utc": "2026-12-27T22:23:10Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -792,7 +852,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVU45bWgtd2hVbjN4MWR6WXpBejVGa1lMMG9vTW1QMWgySjVLWTZCUzR5bmNfUjZ4ZC1CcmxjbktfNGVBTEpoX01fYnliMkNld3M1X1F6Z1NHMFBBcUJ5cnFLOWF5MW11Q0RoSzBqNE00TFlVVm1zUmNucmIyOU1zNnltM0otZTVwYjhiN3ozR3ZfYndwZDhRalprYzNZUjZScERxZUk0NzB6VVpOYzlncEtENm1QVVoxUVB0QUdDbUtTczY4bDlv",
       "published": "2026-12-21T21:00:00Z",
       "summary": "US seafood suppliers turning to Food Export USA to take advantage of trade show opportunities SeafoodSource",
-      "discovery_utc": "2026-12-27T13:28:25Z",
+      "discovery_utc": "2026-12-27T22:23:10Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1080,7 +1140,7 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR3d0UXQ4QzFiRFB1OUQ1Z1VxajE3cGo0a2dGZWlGbVlRY2hQZTlFZ0l2bmt3TXU2YkdsdWMycXVjWWdRNWY5MmltY1l2SnluZ1hwMmFISkR1UjhPdlk4Q1g1cU16TlEwd1EyTFpab1N5THFGSXdvaEVJTTFnb2NVR3loamlEZVI1bHNISE5PMkNCeWs",
       "published": "2026-12-20T08:00:00Z",
       "summary": "What Is 1688? A Beginner’s Guide for Buyers in South Asia WorldFirst",
-      "discovery_utc": "2026-12-24T23:00:25Z",
+      "discovery_utc": "2026-12-27T22:23:10Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1253,6 +1313,18 @@
       "verification": "unverified"
     },
     {
+      "id": "18590120026014e5",
+      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b318fd697134810921dbd1957c51a13&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
+      "published": "2026-12-18T20:15:00Z",
+      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
+      "discovery_utc": "2026-12-27T22:23:10Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "5b2197e0c45ff564",
       "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
       "category": "government_private_contracts",
@@ -1369,78 +1441,6 @@
       "published": "2026-12-18T20:15:00Z",
       "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
       "discovery_utc": "2026-12-24T14:05:45Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "1508aac29b7b625a",
-      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2cb887dd594e50a7c914c746095256&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
-      "published": "2026-12-18T20:15:00Z",
-      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
-      "discovery_utc": "2026-12-24T06:15:28Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "0ca857cb645eb001",
-      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2c53d28df04e18848d9d1c337cea4b&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
-      "published": "2026-12-18T20:15:00Z",
-      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
-      "discovery_utc": "2026-12-23T23:05:47Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "e65fdbd2ca9ee978",
-      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2bd30ba3644ec9838578b38a807b99&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
-      "published": "2026-12-18T20:15:00Z",
-      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
-      "discovery_utc": "2026-12-23T13:56:20Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "b4e969b23ff0cdc4",
-      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2b04361350411aa1f77bdf8b2736ac&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
-      "published": "2026-12-18T20:15:00Z",
-      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
-      "discovery_utc": "2026-12-22T23:13:50Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "04bf9688a3fcfcfb",
-      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2a856c93154bd1ac3861de69f44f0d&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
-      "published": "2026-12-18T20:15:00Z",
-      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
-      "discovery_utc": "2026-12-22T14:12:53Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "251860c1c131b5b7",
-      "title": "Bid Banana Names Ramp as First Featured Partner in Its New Government Bid Data Partner Program",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b29c7b5f7ee4ddba4ba4b2caed6286f&url=https%3A%2F%2Fmarkets.businessinsider.com%2Frelease%2F329287%2Fbid-banana-names-ramp-as-first-featured-partner-in-its-new-government-bid-data-partner-program-3dolks&c=7959143841670277311&mkt=en-us",
-      "published": "2026-12-18T20:15:00Z",
-      "summary": "Software companies, procurement platforms and bid advisors can now integrate, list or refer Bid Banana data on more than 1.6 million government bids and contract awards. Small businesses that join ...",
-      "discovery_utc": "2026-12-22T00:43:26Z",
       "status": "discovered",
       "verification": "unverified"
     }

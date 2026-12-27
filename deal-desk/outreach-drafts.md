@@ -1,6 +1,6 @@
 # Tekron Nexus Deal Desk - Outreach Drafts
 
-Generated (UTC): 2026-12-27T13:28:36Z
+Generated (UTC): 2026-12-27T22:23:22Z
 
 ## Rules (mandatory)
 
@@ -147,6 +147,23 @@ Tekron Nexus
 
 ### 8. What exactly does a commercial real estate adviser do?
 - Category: Real Estate Commercial Property
+- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b318fd175c74b359d80cee507ff84a9&url=https%3A%2F%2Fwww.dailynews.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=1513943108101002021&mkt=en-us
+
+Draft:
+
+Hi [Name/Team],
+
+I'm reaching out from Tekron Nexus. We came across the public listing/update "What exactly does a commercial real estate adviser do?" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b318fd175c74b359d80cee507ff84a9&url=https%3A%2F%2Fwww.dailynews.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=1513943108101002021&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
+
+If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
+
+If helpful, please reply with the right point of contact and preferred next step.
+
+Regards,
+Tekron Nexus
+
+### 9. What exactly does a commercial real estate adviser do?
+- Category: Real Estate Commercial Property
 - Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b31127cd56c46bab98c849057f4c8ad&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
 
 Draft:
@@ -162,7 +179,7 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 9. What exactly does a commercial real estate adviser do?
+### 10. What exactly does a commercial real estate adviser do?
 - Category: Real Estate Commercial Property
 - Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a7fb98a9400b9560bc9612caa75c&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
 
@@ -171,23 +188,6 @@ Draft:
 Hi [Name/Team],
 
 I'm reaching out from Tekron Nexus. We came across the public listing/update "What exactly does a commercial real estate adviser do?" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a7fb98a9400b9560bc9612caa75c&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
-
-If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
-
-If helpful, please reply with the right point of contact and preferred next step.
-
-Regards,
-Tekron Nexus
-
-### 10. What exactly does a commercial real estate adviser do?
-- Category: Real Estate Commercial Property
-- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b303831fbbd479391b00fffe0e5fc24&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us
-
-Draft:
-
-Hi [Name/Team],
-
-I'm reaching out from Tekron Nexus. We came across the public listing/update "What exactly does a commercial real estate adviser do?" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b303831fbbd479391b00fffe0e5fc24&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
 
 If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
 
