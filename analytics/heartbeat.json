@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-27T18:17:24Z",
+  "last_run_utc": "2026-12-28T23:05:52Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -7,8 +7,14 @@
     "url": "https://payhip.com/reachhigherthanbefore",
     "note": "bot-protection may block automated checks; 403 does not mean the store is down"
   },
-  "headline_count": 11,
+  "headline_count": 13,
   "headlines": [
+    {
+      "source": "GameSpot",
+      "title": "Call Of Duty: Modern Warfare 4 Is The Best Far Cry Game Ubisoft Never Made",
+      "link": "https://www.gamespot.com/articles/call-of-duty-modern-warfare-4-is-the-best-far-cry-game-ubisoft-never-made/",
+      "date": "Mon, 28 Dec 2026 16:00:00 +0000"
+    },
     {
       "source": "GameSpot",
       "title": "Jason Goes On A Shopping (Robbing) Spree in GTA 6 \u2013 Leonida Man: Episode 4",
@@ -20,6 +26,24 @@
       "title": "The Best Thing About GTA 6 Is That It Sounds Like Home",
       "link": "https://www.gamespot.com/articles/the-best-thing-about-gta-6-is-that-it-sounds-like-home/",
       "date": "Sat, 26 Dec 2026 19:00:00 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+      "link": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
+      "date": "Mon, 28 Dec 2026 18:14:43 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "What to Expect from PlayStation in 2027",
+      "link": "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027",
+      "date": "Mon, 28 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+      "link": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+      "date": "Sun, 27 Dec 2026 23:28:33 +0000"
     },
     {
       "source": "IGN",
@@ -44,30 +68,6 @@
       "title": "No, You Probably Won\u2019t Get to Play as Chris Redfield in Resident Evil Requiem\u2019s Echoes of Spencer DLC",
       "link": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
       "date": "Wed, 23 Dec 2026 20:45:25 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
-      "link": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
-      "date": "Wed, 23 Dec 2026 20:40:43 +0000"
-    },
-    {
-      "source": "PC Gamer",
-      "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
-      "link": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-      "date": "Sun, 27 Dec 2026 18:01:35 +0000"
-    },
-    {
-      "source": "PC Gamer",
-      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
-      "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
-      "date": "Sat, 26 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "source": "PC Gamer",
-      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-      "link": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-      "date": "Wed, 23 Dec 2026 23:59:30 +0000"
     }
   ]
 }
