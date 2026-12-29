@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-28T23:05:52Z",
+  "last_run_utc": "2026-12-29T20:32:38Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -7,7 +7,7 @@
     "url": "https://payhip.com/reachhigherthanbefore",
     "note": "bot-protection may block automated checks; 403 does not mean the store is down"
   },
-  "headline_count": 13,
+  "headline_count": 16,
   "headlines": [
     {
       "source": "GameSpot",
@@ -16,16 +16,34 @@
       "date": "Mon, 28 Dec 2026 16:00:00 +0000"
     },
     {
-      "source": "GameSpot",
-      "title": "Jason Goes On A Shopping (Robbing) Spree in GTA 6 \u2013 Leonida Man: Episode 4",
-      "link": "https://www.gamespot.com/videos/jason-goes-on-a-shopping-robbing-spree-in-gta-6-leonida-man-episode-4/",
-      "date": "Sat, 26 Dec 2026 19:00:00 +0000"
+      "source": "IGN",
+      "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' \u2014 Soulja Boy Is Vibe Coding His Own Official AI Video Game",
+      "link": "https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
+      "date": "Tue, 29 Dec 2026 15:20:13 +0000"
     },
     {
-      "source": "GameSpot",
-      "title": "The Best Thing About GTA 6 Is That It Sounds Like Home",
-      "link": "https://www.gamespot.com/articles/the-best-thing-about-gta-6-is-that-it-sounds-like-home/",
-      "date": "Sat, 26 Dec 2026 19:00:00 +0000"
+      "source": "IGN",
+      "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
+      "link": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
+      "date": "Tue, 29 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway",
+      "link": "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
+      "date": "Tue, 29 Dec 2026 13:49:33 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "'I Took One Picture' \u2014 GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
+      "link": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
+      "date": "Tue, 29 Dec 2026 10:18:43 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+      "link": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+      "date": "Tue, 29 Dec 2026 00:02:58 +0000"
     },
     {
       "source": "IGN",
@@ -50,24 +68,6 @@
       "title": "What to Expect From Xbox in 2027",
       "link": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
       "date": "Sun, 27 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
-      "link": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
-      "date": "Wed, 23 Dec 2026 23:15:34 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn\u2019t)",
-      "link": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
-      "date": "Wed, 23 Dec 2026 22:49:53 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "No, You Probably Won\u2019t Get to Play as Chris Redfield in Resident Evil Requiem\u2019s Echoes of Spencer DLC",
-      "link": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
-      "date": "Wed, 23 Dec 2026 20:45:25 +0000"
     }
   ]
 }
