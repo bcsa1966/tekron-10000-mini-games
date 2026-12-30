@@ -1,9 +1,57 @@
 {
-  "generated_utc": "2026-12-30T06:40:48Z",
+  "generated_utc": "2026-12-30T19:38:47Z",
   "disclaimer": "Discovered public leads only. Not verified deals. No outreach sent automatically.",
   "count": 120,
   "warnings": [],
   "opportunities": [
+    {
+      "id": "b425758d2f9e6d64",
+      "title": "$23.5M Warehouse Sale Tops Jefferson Industrial Market - Biz New Orleans",
+      "category": "real_estate_commercial_property",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd2VuWWx1VE5tQ2tVdTlqbWl1aW5ELW55S3daSjNSMDZyal9yZDk5MmZqRFVyRk9Fa0VOenJlcTZ4dmpYanRqMDRsOE1iRHdTWVdWRXFDRnZkMmpzQ29zc2ExOGJIYWc0cjNZOGFEcDdaWXJpWDZmZjFxY0ducnpvUWVqYUlFeWc",
+      "published": "2026-12-30T17:23:00Z",
+      "summary": "$23.5M Warehouse Sale Tops Jefferson Industrial Market Biz New Orleans",
+      "discovery_utc": "2026-12-30T19:38:36Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "0e352fa435e4f3b0",
+      "title": "Africa must move beyond business introductions to actual trade - Modern Ghana",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLU1mMkktU3lNckFwZE05bGRWT0dMampoSUZ1cFRPSlQ0Zk1tamNTb3QtZGFoVm1nNF9uZFZmampfMWZuT2x4S2V1Q1JxVDRFMEJyNmlxRVlsMHpEaE9HMUs0ZHNOOWx1OWFVdWdzRmM3eTlZM0FzY0JOalpMQ0s5V3JDb2RRY1FaSlc0X2JtaGl4MG14anYw0gGWAUFVX3lxTE9hMmlnUUVuS3Vha0ZQbEFFcnlKS0FKRFN5RlhGa182NTdwTG13VjlfVnZTeFNUZXNYOFRodGQ5d0pZZDQ0MEpRa21XR19CZzZMbjl4eVVUakpwVlVVX0VGejEyejFfUWprWnZjV1RVVnFIUUw5R0FxTDhQa0Y1c3BfOXY5NGRPNXZXOW4xQmp1SC1YSVlpdw",
+      "published": "2026-12-30T17:09:00Z",
+      "summary": "Africa must move beyond business introductions to actual trade Modern Ghana",
+      "discovery_utc": "2026-12-30T19:38:36Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "93de81df0bcdca9e",
+      "title": "Peer to Peer Network (OTC:PTOP) Enters Preliminary Discussions With Executive of Major Global Trade Show Technology Company, Unveils Aggressive Four-Pillar Growth Strategy for 2...",
+      "category": "services_partnerships_licensing",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUy1iZEdvclZFMlgzdFFnUy1yRHZ1YnZOdVZjcVNHeEZhVlFGN0FqMUlFMklvbVBUYmZuZlRrVUJBMTdURW5za1p4UGdhaUdTUkNrZG1vaEhMTFRLWFZJM19qOG9nWEVXNXNiTFlfQVBzT1NSRXVYYS11QkpjbXdfUllOT2dWbm1XRThJRzVSdWxxSWVxXzdMVDF3eUtNNlRyUEFJWkNYUDVMZEgxLVRXWVNkcERvbkR6SmpFTUluaUxjdVpjajFldkJYSzZ0WENhQ2tlVy1ZNERsbG1KR2JWNFlwSnBRQWpSaXFoSDR0Wm1tVVhv",
+      "published": "2026-12-30T14:00:00Z",
+      "summary": "Peer to Peer Network (OTC:PTOP) Enters Preliminary Discussions With Executive of Major Global Trade Show Technology Company, Unveils Aggressive Four-Pillar Growth Strategy for 2027 Business Insider",
+      "discovery_utc": "2026-12-30T19:38:36Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "f11786b5acc1d8f1",
+      "title": "Where investors see opportunity in commercial real estate in 2027",
+      "category": "real_estate_commercial_property",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dbf61cb4457a1e58e338a667d85&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us",
+      "published": "2026-12-30T06:46:16Z",
+      "summary": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.",
+      "discovery_utc": "2026-12-30T19:38:36Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
     {
       "id": "7d38d81c6839b82a",
       "title": "Manufacturers seek stronger local participation in Dangote’s $68b expansion plan - The Guardian Nigeria News",
@@ -12,7 +60,7 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUU3YlRNUVhyaFRuZVZ3QXYxelhPdklEYmM3b1BQR2l0WVV5anpBWUpLUUlaQmE3ZS1HOFVuZnI3UkRUbEZkVnNfWklVX2FOUFFZT2RUNFFXaTdhTG5qOXJLNVRNSEJGNmRiVTZqa3pBTGNWS3FnUTFJVk1EUWpUU3VLcmhnVGRvY0UyMEdCRTRUbkR6cEIxTU92dDZsbXgzclZmdWF3WkZORVRHR0dwSlFSUW9oMFBiaFI2TTJWaS01OUM0",
       "published": "2026-12-30T03:00:59Z",
       "summary": "Manufacturers seek stronger local participation in Dangote’s $68b expansion plan The Guardian Nigeria News",
-      "discovery_utc": "2026-12-30T06:40:38Z",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -24,7 +72,7 @@
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcDJIUVVuOW5TVG5ma2RhSTlaT0QzWHVnX0l5WnVvQVNPWWZHYjA1N2kxRDVYN2VKSVJaU1NMYjVmQmpyNGZOa1hGU21aZDlBbG5sQXBjMmt3cG5SU2J6Q2liQnFBOTJjWFB3am1rWjJKTDJrbDZEUWY5eDUtS01mZ055WlZKNnlCVk9NeEhKcUp0RWk3dzNQdGJSZjMwUktDZmFjQ01SbmpyeFJfeHpWWThjSWtlRlhwMkxaM09ON3JjOGctaDQwOUUyRE5OcTJQckx1eVhXMU5DVkhYZWoxSG5sSjJ1NnZ0VmpIZEZUejg0Y3dEOHRj",
       "published": "2026-12-30T00:00:00Z",
       "summary": "Industrial warehouse space was in demand in Rock County in 2026 Beloit Daily News",
-      "discovery_utc": "2026-12-30T06:40:38Z",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -36,7 +84,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1FiaGFGMzFGN0MwMTlSZXRrVlJITWRnTjBNWTdJVW9COGliUEVxQlJlS1RrM2NCYmRQRloyQ0hyRUlBVlpFeXpzdTc0V3B6ZktQTnZUTUhfSWNRQ0JidjZ1X3hWNG41MVpBOGM0dE91NXVXQi1jdTFFVkd4RmxpQ1hZQVRHYVFQX0xiNmVuWWZfeG0zZldqSThKU0ZLaldoVXBCSkpMWEtLbUhj",
       "published": "2026-12-29T22:49:52Z",
       "summary": "Small Businesses in Federal Contracting: Programs, Opportunities and Challenges ExecutiveGov",
-      "discovery_utc": "2026-12-30T06:40:38Z",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -48,7 +96,19 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObG1ZNTNoRFFjcXBpdUdRRE81QWs5V2t3V015UEluQUw2X0w4aUIxOGVDRkJjX25aMDNpWkNFNUxoTnFxQ25ZbjljWUg5M1RsVlU5cHdDOV8wRlhXb090Vi0weU1kODN5SzhUeEdQbWdwUldQdXA5TWFyUmpVczl6a21RRjkzTEhfdzJsLUd5eEtzUXlJdXYyMzI1MG9CUDA",
       "published": "2026-12-29T13:34:07Z",
       "summary": "Governor Stein Signs Order to Expand State Contracting Opportunities For Small Businesses WHKY",
-      "discovery_utc": "2026-12-30T06:40:38Z",
+      "discovery_utc": "2026-12-30T19:38:36Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "1ab82490718fae2a",
+      "title": "Yuma company offers border-region resellers a local source for wholesale merchandise",
+      "category": "wholesale_bulk_inventory",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dbe592f4ee8af5c203a28af7715&url=https%3A%2F%2Fwww.thedesertreview.com%2Fbusiness%2Fyuma-company-offers-border-region-resellers-a-local-source-for-wholesale-merchandise%2Farticle_0902e862-c044-456c-9871-1e52e1a6f7ca.html&c=5448211571737226379&mkt=en-us",
+      "published": "2026-12-29T11:40:00Z",
+      "summary": "SOL Trading Group sells overstock, returns and liquidation goods by the pallet and bulk lot to buyers in Arizona, California, Baja California and Sonora.",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -96,7 +156,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN2hjZW0zU1p5c3FReEJZMUp1T18yYmNvbkpUazhKZGR2eE41N1Y2SEdDT3N4VXQ0NVRkSHNxMTNqVG5hcnhsZ2lxZVdCaWRjcDNxWWZqWnNkc1YzcDZ3TkhaNHd6NFpxcmdGMFQxWVByamp0eHU5S2dlVy1UWXNETkNjRlVja0p5NGo3LXB3LWtlYnE0dUFkN3FMMnFIRDBjVzd1V1dTQWJ3MWx4S29iZ3Y2UmUzcVhPQlJCdWI5OFJSczVFc0d3dDlUTnV1MnA1RGtEbjVJVnN4R2hn",
       "published": "2026-12-29T06:40:59Z",
       "summary": "Gov. Stein issues executive order to help small businesses in N.C. compete for state contracts Iredell Free News",
-      "discovery_utc": "2026-12-30T06:40:38Z",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -108,7 +168,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnVwelBqaWtyR2NucWxlQzZsMEZwbUNmR3p3Z0Q5LS1zeG5yS0RrbE91OEFJeEh4Z2k1V1VSR3ZCS3dMWjRxaEgzUm9Gd3N4NHlzaWZfV080YXFkb2VxVUFwTWZrWFh4VHQtbG52YmtJMlgzeGhBaTJGUzdPcnAwSXhyQ3lMNkFycXU1UGNTcklsNEFtenhGRGNtN2RlcGJoUmRfOGJHREh4WWcyc0VGMjZ4TlBsQ2VvbHR5eGpXUHNPWEIyV2xyUTZB",
       "published": "2026-12-29T00:33:55Z",
       "summary": "Texas small businesses could regain access to state contracting opportunities under incoming comptroller KHOU",
-      "discovery_utc": "2026-12-30T06:40:38Z",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -145,6 +205,18 @@
       "published": "2026-12-28T18:15:00Z",
       "summary": "Taiwan's SynCore Biotechnology Launches Three-Pronged Transformation; Fish-Derived Extracellular Vesicle FECV-01 Eyed for Dual-Track Commercialization finance.biggo.com",
       "discovery_utc": "2026-12-29T20:03:39Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "feb4451ac8d94e68",
+      "title": "Texas small businesses could regain access to state contracting opportunities under incoming comptroller",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dc34573488da58ba881562b4d5a&url=https%3A%2F%2Fwww.khou.com%2Farticle%2Fnews%2Fpolitics%2Ftexas-small-businesses-hub-program-comptroller%2F285-8ab56363-7efd-45b6-98ee-680027975c85&c=8583982432851197560&mkt=en-us",
+      "published": "2026-12-28T16:32:00Z",
+      "summary": "Thousands of Texas businesses could regain access to state contracting opportunities as the incoming comptroller plans to restore the HUB program.",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -305,6 +377,18 @@
       "verification": "unverified"
     },
     {
+      "id": "97e751f0cd777184",
+      "title": "Ludhiana Industry Seeks Stronger Export Support as India Expands Global Trade Pacts",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dc568c047eea330f964c9ded7ec&url=https%3A%2F%2Fwww.siliconindia.com%2Fnews%2Fludhiana-industry-seeks-stronger-export-support-as-india-expands-global-trade-pacts-nwid-56117.html&c=1612810036588515581&mkt=en-us",
+      "published": "2026-12-27T20:41:00Z",
+      "summary": "Ludhiana's industrial sector is seeking stronger export infrastructure as India expands its Free Trade Agreements (FTAs) ...",
+      "discovery_utc": "2026-12-30T19:38:36Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "72bd05cd99ac8a24",
       "title": "Ludhiana Industry Seeks Stronger Export Support as India Expands Global Trade Pacts",
       "category": "import_export",
@@ -349,6 +433,18 @@
       "published": "2026-12-27T20:41:00Z",
       "summary": "Ludhiana's industrial sector is seeking stronger export infrastructure as India expands its Free Trade Agreements (FTAs) ...",
       "discovery_utc": "2026-12-28T06:48:22Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "d27e136c95798dfd",
+      "title": "SBA Terminates 111 8(a) Firms and Suspends 250 More from Sole-Source Contracting: What Government Contractors Need to Know",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dc34573488da58ba881562b4d5a&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Fsba-terminates-111-8-a-firms-and-6535273%2F&c=9235154126326466104&mkt=en-us",
+      "published": "2026-12-27T16:00:00Z",
+      "summary": "The U.S. Small Business Administration (SBA) has announced a significant enforcement action affecting hundreds of participants in its 8(a) ...",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -409,6 +505,18 @@
       "published": "2026-12-26T13:08:13Z",
       "summary": "Seven Beer Distributors Form Alliance to Sell Wine and Spirits Across New York Vinetur",
       "discovery_utc": "2026-12-29T07:16:49Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "6ec477c5a749f0e0",
+      "title": "1227 Hardin Avenue, Sarasota, FL 34243 - PropertyShark",
+      "category": "real_estate_commercial_property",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM0cwdzJFajhjOEtfSlhjRWVSUjU2aENnUjlfYlFTZTJFbU0tSjY0TTlmV3lNRXNoMk1lOUpPZlJCa05wYmZ0bzM4emJKdTJFS3BKckhsZVdIQ243dGVZeGJoX2p6c2llMTFkRnp4UWxialFvVHo3alJ6Vmw5R01NMmlhZEFsMWFNVkJZc2ZBYVlHQV94eU01NDktMnNscU1UcUZDN1lYbW9TeFRUWGJ5bUJDUHpiN0R0eE8zUGZsY0kxWGhQeGJF",
+      "published": "2026-12-26T08:00:00Z",
+      "summary": "1227 Hardin Avenue, Sarasota, FL 34243 PropertyShark",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -481,6 +589,18 @@
       "published": "2026-12-26T06:51:39Z",
       "summary": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority LEADERSHIP Newspapers",
       "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "5707ccd8ba2cf8c0",
+      "title": "What exactly does a commercial real estate adviser do?",
+      "category": "real_estate_commercial_property",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dbf61cb4457a1e58e338a667d85&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us",
+      "published": "2026-12-26T06:00:00Z",
+      "summary": "After nearly 43 years in this business, I’ve come to appreciate that commercial real estate transactions are rarely just about commercial real estate.",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -673,6 +793,18 @@
       "published": "2026-12-25T23:51:00Z",
       "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
       "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "6bba9d22b93a2bff",
+      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dc25379429fba391d587bfce402&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us",
+      "published": "2026-12-25T22:51:00Z",
+      "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -929,6 +1061,18 @@
       "verification": "unverified"
     },
     {
+      "id": "256e8fb491306471",
+      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dc34573488da58ba881562b4d5a&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
+      "published": "2026-12-23T16:00:00Z",
+      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
+      "discovery_utc": "2026-12-30T19:38:36Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "be6c58ad4bd71a9c",
       "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
       "category": "government_private_contracts",
@@ -1140,7 +1284,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUE4NHF2Mzc3RUtyTF9MdFR0ZGlIZVRjVWJucjNnX0NmWEE2OEJxMmJ5eE1HVXhEZTZWRTVQSWprQXRDcm8xWjRpOUFubVcxUHl5S2lNc2pFNl9UVTlpNWhsNUhOQVAtaGhocGtWazBqbHhrVGRpQmNzOHJ0MjJDRWZCSHkyZw",
       "published": "2026-12-23T14:12:09Z",
       "summary": "Caliper Remanufacturer Nastra’s Plant Closes; Equipment Up for Auction The BRAKE Report",
-      "discovery_utc": "2026-12-30T06:40:38Z",
+      "discovery_utc": "2026-12-30T19:38:36Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1297,150 +1441,6 @@
       "published": "2026-12-22T23:35:00Z",
       "summary": "Shanghai TAS 2027 Connects International Audio Brands with China’s High-End Market audioXpress",
       "discovery_utc": "2026-12-24T14:05:45Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "b2ca0a92c03122e2",
-      "title": "From brothels to water parks: Australia's most unusual commercial properties for sale - CommercialRealEstate.com.au",
-      "category": "real_estate_commercial_property",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTlRpcWxkU3FkV1BVR3lZZUw5cXpvOW9WM0V5aUpZNEdITjc5bC1GdW9ZZ3VPWVFTWkM4OHUxc3ZuLWlCMFRXMHZtb0JsSGFYR2pVZWN6TExxLUdJdl9QUlZEcG90WjNUN0J1SG9MOVgwZzBfa1pMd0ZYMW42NTJIdENaMDIzSjVkNGl0R3EyY3poN0R5Q2k3bA",
-      "published": "2026-12-22T21:58:01Z",
-      "summary": "From brothels to water parks: Australia's most unusual commercial properties for sale CommercialRealEstate.com.au",
-      "discovery_utc": "2026-12-28T06:48:22Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "461a1df4f3da14f3",
-      "title": "Governor Josh Stein Issues Executive Order to Help North Carolina Small Businesses Compete for State Contracts",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b34122442ae4e58b4179e39a0be63c6&url=https%3A%2F%2Fgovernor.nc.gov%2Fnews%2Fpress-releases%2F2026%2F12%2F23%2Fgovernor-josh-stein-issues-executive-order-help-north-carolina-small-businesses-compete-state&c=18399143698267462990&mkt=en-us",
-      "published": "2026-12-22T16:01:00Z",
-      "summary": "Today Governor Josh Stein signed Executive Order 48 to encourage more state government contracting with qualified North Carolina small businesses. Under the executive order, the NC Department of ...",
-      "discovery_utc": "2026-12-29T20:03:39Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "f6f498415c6fa47c",
-      "title": "Governor Josh Stein Issues Executive Order to Help North Carolina Small Businesses Compete for State Contracts",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b32e418a76c4bde925b1cd168de3057&url=https%3A%2F%2Fgovernor.nc.gov%2Fnews%2Fpress-releases%2F2026%2F12%2F23%2Fgovernor-josh-stein-issues-executive-order-help-north-carolina-small-businesses-compete-state&c=18399143698267462990&mkt=en-us",
-      "published": "2026-12-22T16:01:00Z",
-      "summary": "Today Governor Josh Stein signed Executive Order 48 to encourage more state government contracting with qualified North Carolina small businesses. Under the executive order, the NC Department of ...",
-      "discovery_utc": "2026-12-28T22:34:56Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "0489df5efc90e6d1",
-      "title": "Governor Josh Stein Issues Executive Order to Help North Carolina Small Businesses Compete for State Contracts",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b3038363f7e498e8f7a1332e68d345d&url=https%3A%2F%2Fgovernor.nc.gov%2Fnews%2Fpress-releases%2F2026%2F12%2F23%2Fgovernor-josh-stein-issues-executive-order-help-north-carolina-small-businesses-compete-state&c=18399143698267462990&mkt=en-us",
-      "published": "2026-12-22T16:01:00Z",
-      "summary": "Today Governor Josh Stein signed Executive Order 48 to encourage more state government contracting with qualified North Carolina small businesses. Under the executive order, the NC Department of ...",
-      "discovery_utc": "2026-12-26T21:57:02Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "4d141884d45984f3",
-      "title": "Governor Josh Stein Issues Executive Order to Help North Carolina Small Businesses Compete for State Contracts",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2f5869a45f4a48a23dc4211470c811&url=https%3A%2F%2Fgovernor.nc.gov%2Fnews%2Fpress-releases%2F2026%2F12%2F23%2Fgovernor-josh-stein-issues-executive-order-help-north-carolina-small-businesses-compete-state&c=18399143698267462990&mkt=en-us",
-      "published": "2026-12-22T16:01:00Z",
-      "summary": "Today Governor Josh Stein signed Executive Order 48 to encourage more state government contracting with qualified North Carolina small businesses. Under the executive order, the NC Department of ...",
-      "discovery_utc": "2026-12-26T06:02:10Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "9b69f5851e832529",
-      "title": "Governor Josh Stein Issues Executive Order to Help North Carolina Small Businesses Compete for State Contracts",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef5897ac140fa9b7c354f10d6b000&url=https%3A%2F%2Fgovernor.nc.gov%2Fnews%2Fpress-releases%2F2026%2F12%2F23%2Fgovernor-josh-stein-issues-executive-order-help-north-carolina-small-businesses-compete-state&c=18399143698267462990&mkt=en-us",
-      "published": "2026-12-22T16:01:00Z",
-      "summary": "Today Governor Josh Stein signed Executive Order 48 to encourage more state government contracting with qualified North Carolina small businesses. Under the executive order, the NC Department of ...",
-      "discovery_utc": "2026-12-25T23:00:18Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "8cbd3c81f743cf45",
-      "title": "Governor Josh Stein Issues Executive Order to Help North Carolina Small Businesses Compete for State Contracts",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2d26c1b6394de7af632e03512e1a5e&url=https%3A%2F%2Fgovernor.nc.gov%2Fnews%2Fpress-releases%2F2026%2F12%2F23%2Fgovernor-josh-stein-issues-executive-order-help-north-carolina-small-businesses-compete-state&c=18399143698267462990&mkt=en-us",
-      "published": "2026-12-22T16:01:00Z",
-      "summary": "Today Governor Josh Stein signed Executive Order 48 to encourage more state government contracting with qualified North Carolina small businesses. Under the executive order, the NC Department of ...",
-      "discovery_utc": "2026-12-24T14:05:45Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "c8afb649e26145db",
-      "title": "Governor Josh Stein Issues Executive Order to Help North Carolina Small Businesses Compete for State Contracts",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2c53d28df04e18848d9d1c337cea4b&url=https%3A%2F%2Fgovernor.nc.gov%2Fnews%2Fpress-releases%2F2026%2F12%2F23%2Fgovernor-josh-stein-issues-executive-order-help-north-carolina-small-businesses-compete-state&c=18399143698267462990&mkt=en-us",
-      "published": "2026-12-22T16:01:00Z",
-      "summary": "Today Governor Josh Stein signed Executive Order 48 to encourage more state government contracting with qualified North Carolina small businesses. Under the executive order, the NC Department of ...",
-      "discovery_utc": "2026-12-23T23:05:47Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "41611bb2c02d9b0b",
-      "title": "Commercial Real Estate Sales News",
-      "category": "real_estate_commercial_property",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b335e63baec4d95a92bd2d3a6c19c3a&url=https%3A%2F%2Fwww.bizjournals.com%2Fnews%2Fcommercial-real-estate%2Fcommercial-real-estate-sales&c=7768883945062360741&mkt=en-us",
-      "published": "2026-12-22T08:58:00Z",
-      "summary": "Ranked by Rank - 2025 Counties served title premiums, form L Showcase your company news with guaranteed exposure both in print and online Get ready for the annual Columbus Business First Power ...",
-      "discovery_utc": "2026-12-29T07:16:49Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "bba0305ab91dae04",
-      "title": "December 2026 Industrial Report: Strong Construction Activity Despite Challenging Economic Context - CommercialCafe",
-      "category": "real_estate_commercial_property",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcERadEl3RDVrd1FPMjVvUmJKa3A2M1hibVRScmVjWW1GdHdBUGhKekVVLWRTNWRmU09XcmJadVZlVGEwbF8tTmZWRG51LUZraThlcGN2cU9od2lnajE2MEdUY2NZTXF6YjlmazJQdi0",
-      "published": "2026-12-22T08:00:00Z",
-      "summary": "December 2026 Industrial Report: Strong Construction Activity Despite Challenging Economic Context CommercialCafe",
-      "discovery_utc": "2026-12-30T06:40:38Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "c9f3297001308729",
-      "title": "Free Grants and Programs for Small Business - U.S. Chamber of Commerce",
-      "category": "government_private_contracts",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd1JjTnpZT2h6QW9CVUR3R2hwUWdpSS1yZ3FNcDVxckl3em8tM0hBSHFqLVdlSVgyRVNRRGludWt4MzRZdHRPd0N2Uk9kNWIxcTdQaS1vT1J1TEpyTWcyMFFxaHNuQVQwTEdrQ0t6TVBxMlRsaWFDYzRoQ3lLZE1jS0ExQ1Y2OUNocXQzLVhnMA",
-      "published": "2026-12-22T08:00:00Z",
-      "summary": "Free Grants and Programs for Small Business U.S. Chamber of Commerce",
-      "discovery_utc": "2026-12-30T06:40:38Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "96db23b313b1fdc9",
-      "title": "Ainos' Licensing Partner to Deploy AI to Explore New Therapeutic Opportunities for VELDONA(R) Using Decades of Clinical Data - TradingView",
-      "category": "services_partnerships_licensing",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOU0drbkhyb2M0S3lFZmJ6MzZnYWk4WkdyMXlseG1HTWl1eklBYUNobS1OOXBOVkVzLXh2OUU4NV9KVkxhWGM2R0ZTR1FqNnlnb0hOVVVSMXY5Yk50NzIzSEstcE9xZTR2ZXBjVS1LcUlGSi00dzJBMlZFWHplSW8yaTFEMk5FQUVmeXNucS16UHlDR0lsN3BFeHZBaE1zSXptV2FtbzJwUGV5a0xmWWRtZ09zT0RWbVVORGxHX25PTVY4N2tFeExMX3ByeW5XS3U1NmRXaUVLNEVETjlIR2VYMVVEQnpDQTFZVkZqX01qUGVWdV9nLTZQR3ZDSFlhOUJPN2pZdzVWelp0eXNBcFY0",
-      "published": "2026-12-22T03:48:00Z",
-      "summary": "Ainos' Licensing Partner to Deploy AI to Explore New Therapeutic Opportunities for VELDONA(R) Using Decades of Clinical Data TradingView",
-      "discovery_utc": "2026-12-24T23:00:25Z",
       "status": "discovered",
       "verification": "unverified"
     }
