@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-29T20:32:38Z",
+  "last_run_utc": "2026-12-30T19:58:39Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -7,13 +7,55 @@
     "url": "https://payhip.com/reachhigherthanbefore",
     "note": "bot-protection may block automated checks; 403 does not mean the store is down"
   },
-  "headline_count": 16,
+  "headline_count": 19,
   "headlines": [
+    {
+      "source": "GameSpot",
+      "title": "PlayStation Plus Free Games For January 2027 Revealed",
+      "link": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
+      "date": "Wed, 30 Dec 2026 10:19:01 +0000"
+    },
     {
       "source": "GameSpot",
       "title": "Call Of Duty: Modern Warfare 4 Is The Best Far Cry Game Ubisoft Never Made",
       "link": "https://www.gamespot.com/articles/call-of-duty-modern-warfare-4-is-the-best-far-cry-game-ubisoft-never-made/",
       "date": "Mon, 28 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "First PlayStation Plus Games for 2027 Confirmed",
+      "link": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
+      "date": "Wed, 30 Dec 2026 18:22:09 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+      "link": "https://www.ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs",
+      "date": "Wed, 30 Dec 2026 16:46:39 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "Resident Evil Has Ruled Horror Gaming for 30 Years by Always Being Ahead of the Curve",
+      "link": "https://www.ign.com/articles/resident-evil-has-ruled-horror-gaming-for-30-years-by-always-being-ahead-of-the-curve",
+      "date": "Wed, 30 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+      "link": "https://www.ign.com/articles/relationship-level-patch-gta-6",
+      "date": "Wed, 30 Dec 2026 12:20:11 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+      "link": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+      "date": "Wed, 30 Dec 2026 09:36:29 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+      "link": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+      "date": "Tue, 29 Dec 2026 23:22:11 +0000"
     },
     {
       "source": "IGN",
@@ -26,48 +68,6 @@
       "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
       "link": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
       "date": "Tue, 29 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway",
-      "link": "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
-      "date": "Tue, 29 Dec 2026 13:49:33 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "'I Took One Picture' \u2014 GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
-      "link": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
-      "date": "Tue, 29 Dec 2026 10:18:43 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
-      "link": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
-      "date": "Tue, 29 Dec 2026 00:02:58 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
-      "link": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
-      "date": "Mon, 28 Dec 2026 18:14:43 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "What to Expect from PlayStation in 2027",
-      "link": "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027",
-      "date": "Mon, 28 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
-      "link": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
-      "date": "Sun, 27 Dec 2026 23:28:33 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "What to Expect From Xbox in 2027",
-      "link": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
-      "date": "Sun, 27 Dec 2026 17:00:00 +0000"
     }
   ]
 }
