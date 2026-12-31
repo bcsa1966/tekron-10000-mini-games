@@ -1,6 +1,6 @@
 # Tekron Nexus Deal Desk - Outreach Drafts
 
-Generated (UTC): 2026-12-30T19:38:47Z
+Generated (UTC): 2026-12-31T06:36:19Z
 
 ## Rules (mandatory)
 
@@ -60,7 +60,24 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 3. Peer to Peer Network (OTC:PTOP) Enters Preliminary Discussions With Executive of Major Global Trade Show Technology Company, Unveils Aggressive Four-Pillar Growth Strategy for 2...
+### 3. PTOP Unveils MOBICARD 2027 Four-Pillar Growth Strategy - ACCESS Newswire
+- Category: Services Partnerships Licensing
+- Source link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNGU4aDRWVDd0VGRZWERvclc4b0NyOXQ0TU5KR3dFdkdzVERsX21YUUU5UzMxeHFTcVV4ZU5CRW5meEt5d1liejFrMzJ2WlZ2R0x2azdxNUNlaklhTTBHbU9DU0NyTVphRmFIQzZ2cGpnbE1rdEVBZnY5Zld2bnV4WjBtMUw0aDR0UngtTnFPQTJPTmd3REt1VWRzZFo0dkp4QlhQd0RJSlBjUDlJMU5WZ0kzMGVTR1JFaV9iRE5HempUT3RjdGJvTnRSdDR5c2dnV2paWWFWdVBwTWhVX3RHOVJfUHo
+
+Draft:
+
+Hi [Name/Team],
+
+I'm reaching out from Tekron Nexus. We came across the public listing/update "PTOP Unveils MOBICARD 2027 Four-Pillar Growth Strategy - ACCESS Newswire" (https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNGU4aDRWVDd0VGRZWERvclc4b0NyOXQ0TU5KR3dFdkdzVERsX21YUUU5UzMxeHFTcVV4ZU5CRW5meEt5d1liejFrMzJ2WlZ2R0x2azdxNUNlaklhTTBHbU9DU0NyTVphRmFIQzZ2cGpnbE1rdEVBZnY5Zld2bnV4WjBtMUw0aDR0UngtTnFPQTJPTmd3REt1VWRzZFo0dkp4QlhQd0RJSlBjUDlJMU5WZ0kzMGVTR1JFaV9iRE5HempUT3RjdGJvTnRSdDR5c2dnV2paWWFWdVBwTWhVX3RHOVJfUHo) and wanted to confirm whether it is still active and open to a qualified introduction.
+
+If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
+
+If helpful, please reply with the right point of contact and preferred next step.
+
+Regards,
+Tekron Nexus
+
+### 4. Peer to Peer Network (OTC:PTOP) Enters Preliminary Discussions With Executive of Major Global Trade Show Technology Company, Unveils Aggressive Four-Pillar Growth Strategy for 2...
 - Category: Services Partnerships Licensing
 - Source link: https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUy1iZEdvclZFMlgzdFFnUy1yRHZ1YnZOdVZjcVNHeEZhVlFGN0FqMUlFMklvbVBUYmZuZlRrVUJBMTdURW5za1p4UGdhaUdTUkNrZG1vaEhMTFRLWFZJM19qOG9nWEVXNXNiTFlfQVBzT1NSRXVYYS11QkpjbXdfUllOT2dWbm1XRThJRzVSdWxxSWVxXzdMVDF3eUtNNlRyUEFJWkNYUDVMZEgxLVRXWVNkcERvbkR6SmpFTUluaUxjdVpjajFldkJYSzZ0WENhQ2tlVy1ZNERsbG1KR2JWNFlwSnBRQWpSaXFoSDR0Wm1tVVhv
 
@@ -77,7 +94,24 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 4. Where investors see opportunity in commercial real estate in 2027
+### 5. Where investors see opportunity in commercial real estate in 2027
+- Category: Real Estate Commercial Property
+- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b35f7dad3f4458fb7bcf39ad9a373c3&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
+
+Draft:
+
+Hi [Name/Team],
+
+I'm reaching out from Tekron Nexus. We came across the public listing/update "Where investors see opportunity in commercial real estate in 2027" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b35f7dad3f4458fb7bcf39ad9a373c3&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
+
+If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
+
+If helpful, please reply with the right point of contact and preferred next step.
+
+Regards,
+Tekron Nexus
+
+### 6. Where investors see opportunity in commercial real estate in 2027
 - Category: Real Estate Commercial Property
 - Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dbf61cb4457a1e58e338a667d85&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
 
@@ -94,7 +128,7 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 5. Manufacturers seek stronger local participation in Dangote’s $68b expansion plan - The Guardian Nigeria News
+### 7. Manufacturers seek stronger local participation in Dangote’s $68b expansion plan - The Guardian Nigeria News
 - Category: Manufacturers Distributors Suppliers
 - Source link: https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUU3YlRNUVhyaFRuZVZ3QXYxelhPdklEYmM3b1BQR2l0WVV5anpBWUpLUUlaQmE3ZS1HOFVuZnI3UkRUbEZkVnNfWklVX2FOUFFZT2RUNFFXaTdhTG5qOXJLNVRNSEJGNmRiVTZqa3pBTGNWS3FnUTFJVk1EUWpUU3VLcmhnVGRvY0UyMEdCRTRUbkR6cEIxTU92dDZsbXgzclZmdWF3WkZORVRHR0dwSlFSUW9oMFBiaFI2TTJWaS01OUM0
 
@@ -111,7 +145,7 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 6. Industrial warehouse space was in demand in Rock County in 2026 - Beloit Daily News
+### 8. Industrial warehouse space was in demand in Rock County in 2026 - Beloit Daily News
 - Category: Real Estate Commercial Property
 - Source link: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcDJIUVVuOW5TVG5ma2RhSTlaT0QzWHVnX0l5WnVvQVNPWWZHYjA1N2kxRDVYN2VKSVJaU1NMYjVmQmpyNGZOa1hGU21aZDlBbG5sQXBjMmt3cG5SU2J6Q2liQnFBOTJjWFB3am1rWjJKTDJrbDZEUWY5eDUtS01mZ055WlZKNnlCVk9NeEhKcUp0RWk3dzNQdGJSZjMwUktDZmFjQ01SbmpyeFJfeHpWWThjSWtlRlhwMkxaM09ON3JjOGctaDQwOUUyRE5OcTJQckx1eVhXMU5DVkhYZWoxSG5sSjJ1NnZ0VmpIZEZUejg0Y3dEOHRj
 
@@ -128,7 +162,7 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 7. Small Businesses in Federal Contracting: Programs, Opportunities and Challenges - ExecutiveGov
+### 9. Small Businesses in Federal Contracting: Programs, Opportunities and Challenges - ExecutiveGov
 - Category: Government Private Contracts
 - Source link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1FiaGFGMzFGN0MwMTlSZXRrVlJITWRnTjBNWTdJVW9COGliUEVxQlJlS1RrM2NCYmRQRloyQ0hyRUlBVlpFeXpzdTc0V3B6ZktQTnZUTUhfSWNRQ0JidjZ1X3hWNG41MVpBOGM0dE91NXVXQi1jdTFFVkd4RmxpQ1hZQVRHYVFQX0xiNmVuWWZfeG0zZldqSThKU0ZLaldoVXBCSkpMWEtLbUhj
 
@@ -145,7 +179,7 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 8. Governor Stein Signs Order to Expand State Contracting Opportunities For Small Businesses - WHKY
+### 10. Governor Stein Signs Order to Expand State Contracting Opportunities For Small Businesses - WHKY
 - Category: Government Private Contracts
 - Source link: https://news.google.com/rss/articles/CBMinwFBVV95cUxObG1ZNTNoRFFjcXBpdUdRRE81QWs5V2t3V015UEluQUw2X0w4aUIxOGVDRkJjX25aMDNpWkNFNUxoTnFxQ25ZbjljWUg5M1RsVlU5cHdDOV8wRlhXb090Vi0weU1kODN5SzhUeEdQbWdwUldQdXA5TWFyUmpVczl6a21RRjkzTEhfdzJsLUd5eEtzUXlJdXYyMzI1MG9CUDA
 
@@ -154,40 +188,6 @@ Draft:
 Hi [Name/Team],
 
 I'm reaching out from Tekron Nexus. We came across the public listing/update "Governor Stein Signs Order to Expand State Contracting Opportunities For Small Businesses - WHKY" (https://news.google.com/rss/articles/CBMinwFBVV95cUxObG1ZNTNoRFFjcXBpdUdRRE81QWs5V2t3V015UEluQUw2X0w4aUIxOGVDRkJjX25aMDNpWkNFNUxoTnFxQ25ZbjljWUg5M1RsVlU5cHdDOV8wRlhXb090Vi0weU1kODN5SzhUeEdQbWdwUldQdXA5TWFyUmpVczl6a21RRjkzTEhfdzJsLUd5eEtzUXlJdXYyMzI1MG9CUDA) and wanted to confirm whether it is still active and open to a qualified introduction.
-
-If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
-
-If helpful, please reply with the right point of contact and preferred next step.
-
-Regards,
-Tekron Nexus
-
-### 9. Yuma company offers border-region resellers a local source for wholesale merchandise
-- Category: Wholesale Bulk Inventory
-- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dbe592f4ee8af5c203a28af7715&url=https%3A%2F%2Fwww.thedesertreview.com%2Fbusiness%2Fyuma-company-offers-border-region-resellers-a-local-source-for-wholesale-merchandise%2Farticle_0902e862-c044-456c-9871-1e52e1a6f7ca.html&c=5448211571737226379&mkt=en-us
-
-Draft:
-
-Hi [Name/Team],
-
-I'm reaching out from Tekron Nexus. We came across the public listing/update "Yuma company offers border-region resellers a local source for wholesale merchandise" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dbe592f4ee8af5c203a28af7715&url=https%3A%2F%2Fwww.thedesertreview.com%2Fbusiness%2Fyuma-company-offers-border-region-resellers-a-local-source-for-wholesale-merchandise%2Farticle_0902e862-c044-456c-9871-1e52e1a6f7ca.html&c=5448211571737226379&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
-
-If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
-
-If helpful, please reply with the right point of contact and preferred next step.
-
-Regards,
-Tekron Nexus
-
-### 10. Yuma company offers border-region resellers a local source for wholesale merchandise
-- Category: Wholesale Bulk Inventory
-- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b34a768660c4490b60eb6f0ab425398&url=https%3A%2F%2Fwww.thedesertreview.com%2Fbusiness%2Fyuma-company-offers-border-region-resellers-a-local-source-for-wholesale-merchandise%2Farticle_0902e862-c044-456c-9871-1e52e1a6f7ca.html&c=5448211571737226379&mkt=en-us
-
-Draft:
-
-Hi [Name/Team],
-
-I'm reaching out from Tekron Nexus. We came across the public listing/update "Yuma company offers border-region resellers a local source for wholesale merchandise" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b34a768660c4490b60eb6f0ab425398&url=https%3A%2F%2Fwww.thedesertreview.com%2Fbusiness%2Fyuma-company-offers-border-region-resellers-a-local-source-for-wholesale-merchandise%2Farticle_0902e862-c044-456c-9871-1e52e1a6f7ca.html&c=5448211571737226379&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
 
 If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
 
