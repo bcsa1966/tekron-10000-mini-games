@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-30T19:58:39Z",
+  "last_run_utc": "2026-12-31T20:18:34Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -11,15 +11,39 @@
   "headlines": [
     {
       "source": "GameSpot",
+      "title": "GTA 6 Surpasses Skyrim And Witcher 3 With A Reported 65 Million Copies Sold In 2026",
+      "link": "https://www.gamespot.com/gallery/top-10-best-selling-video-games-of-all-time/2900-4814/",
+      "date": "Fri, 08 May 2026 12:22:00 +0000"
+    },
+    {
+      "source": "GameSpot",
+      "title": "GTA 6 Somehow Reminded Me Of Nintendo\u2019s Weirdest 2026 Game",
+      "link": "https://www.gamespot.com/articles/gta-6-somehow-reminded-me-of-nintendos-weirdest-2026-game/",
+      "date": "Wed, 30 Dec 2026 22:00:00 +0000"
+    },
+    {
+      "source": "GameSpot",
       "title": "PlayStation Plus Free Games For January 2027 Revealed",
       "link": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
       "date": "Wed, 30 Dec 2026 10:19:01 +0000"
     },
     {
-      "source": "GameSpot",
-      "title": "Call Of Duty: Modern Warfare 4 Is The Best Far Cry Game Ubisoft Never Made",
-      "link": "https://www.gamespot.com/articles/call-of-duty-modern-warfare-4-is-the-best-far-cry-game-ubisoft-never-made/",
-      "date": "Mon, 28 Dec 2026 16:00:00 +0000"
+      "source": "IGN",
+      "title": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+      "link": "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
+      "date": "Thu, 31 Dec 2026 15:39:26 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "My Friend Died Before GTA 6. Now I\u2019m Playing for Both of Us",
+      "link": "https://www.ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us",
+      "date": "Thu, 31 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "IGN",
+      "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+      "link": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+      "date": "Thu, 31 Dec 2026 11:02:48 +0000"
     },
     {
       "source": "IGN",
@@ -44,30 +68,6 @@
       "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
       "link": "https://www.ign.com/articles/relationship-level-patch-gta-6",
       "date": "Wed, 30 Dec 2026 12:20:11 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
-      "link": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
-      "date": "Wed, 30 Dec 2026 09:36:29 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
-      "link": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
-      "date": "Tue, 29 Dec 2026 23:22:11 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' \u2014 Soulja Boy Is Vibe Coding His Own Official AI Video Game",
-      "link": "https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
-      "date": "Tue, 29 Dec 2026 15:20:13 +0000"
-    },
-    {
-      "source": "IGN",
-      "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
-      "link": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
-      "date": "Tue, 29 Dec 2026 15:00:00 +0000"
     }
   ]
 }
