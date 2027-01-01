@@ -1,6 +1,6 @@
 # Tekron Nexus Deal Desk - Outreach Drafts
 
-Generated (UTC): 2026-12-31T19:56:33Z
+Generated (UTC): 2027-01-01T07:04:38Z
 
 ## Rules (mandatory)
 
@@ -113,6 +113,23 @@ Tekron Nexus
 
 ### 6. Where investors see opportunity in commercial real estate in 2027
 - Category: Real Estate Commercial Property
+- Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b374ffe49324f82a89cea343c9b97e2&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
+
+Draft:
+
+Hi [Name/Team],
+
+I'm reaching out from Tekron Nexus. We came across the public listing/update "Where investors see opportunity in commercial real estate in 2027" (http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b374ffe49324f82a89cea343c9b97e2&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us) and wanted to confirm whether it is still active and open to a qualified introduction.
+
+If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
+
+If helpful, please reply with the right point of contact and preferred next step.
+
+Regards,
+Tekron Nexus
+
+### 7. Where investors see opportunity in commercial real estate in 2027
+- Category: Real Estate Commercial Property
 - Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b36b3694d8849c49d9a95a165d31adc&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
 
 Draft:
@@ -128,7 +145,7 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 7. Where investors see opportunity in commercial real estate in 2027
+### 8. Where investors see opportunity in commercial real estate in 2027
 - Category: Real Estate Commercial Property
 - Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b35f7dad3f4458fb7bcf39ad9a373c3&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
 
@@ -145,7 +162,7 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 8. Where investors see opportunity in commercial real estate in 2027
+### 9. Where investors see opportunity in commercial real estate in 2027
 - Category: Real Estate Commercial Property
 - Source link: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dbf61cb4457a1e58e338a667d85&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
 
@@ -162,7 +179,7 @@ If helpful, please reply with the right point of contact and preferred next step
 Regards,
 Tekron Nexus
 
-### 9. Manufacturers seek stronger local participation in Dangote’s $68b expansion plan - The Guardian Nigeria News
+### 10. Manufacturers seek stronger local participation in Dangote’s $68b expansion plan - The Guardian Nigeria News
 - Category: Manufacturers Distributors Suppliers
 - Source link: https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUU3YlRNUVhyaFRuZVZ3QXYxelhPdklEYmM3b1BQR2l0WVV5anpBWUpLUUlaQmE3ZS1HOFVuZnI3UkRUbEZkVnNfWklVX2FOUFFZT2RUNFFXaTdhTG5qOXJLNVRNSEJGNmRiVTZqa3pBTGNWS3FnUTFJVk1EUWpUU3VLcmhnVGRvY0UyMEdCRTRUbkR6cEIxTU92dDZsbXgzclZmdWF3WkZORVRHR0dwSlFSUW9oMFBiaFI2TTJWaS01OUM0
 
@@ -171,23 +188,6 @@ Draft:
 Hi [Name/Team],
 
 I'm reaching out from Tekron Nexus. We came across the public listing/update "Manufacturers seek stronger local participation in Dangote’s $68b expansion plan - The Guardian Nigeria News" (https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUU3YlRNUVhyaFRuZVZ3QXYxelhPdklEYmM3b1BQR2l0WVV5anpBWUpLUUlaQmE3ZS1HOFVuZnI3UkRUbEZkVnNfWklVX2FOUFFZT2RUNFFXaTdhTG5qOXJLNVRNSEJGNmRiVTZqa3pBTGNWS3FnUTFJVk1EUWpUU3VLcmhnVGRvY0UyMEdCRTRUbkR6cEIxTU92dDZsbXgzclZmdWF3WkZORVRHR0dwSlFSUW9oMFBiaFI2TTJWaS01OUM0) and wanted to confirm whether it is still active and open to a qualified introduction.
-
-If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
-
-If helpful, please reply with the right point of contact and preferred next step.
-
-Regards,
-Tekron Nexus
-
-### 10. Industrial warehouse space was in demand in Rock County in 2026 - Beloit Daily News
-- Category: Real Estate Commercial Property
-- Source link: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcDJIUVVuOW5TVG5ma2RhSTlaT0QzWHVnX0l5WnVvQVNPWWZHYjA1N2kxRDVYN2VKSVJaU1NMYjVmQmpyNGZOa1hGU21aZDlBbG5sQXBjMmt3cG5SU2J6Q2liQnFBOTJjWFB3am1rWjJKTDJrbDZEUWY5eDUtS01mZ055WlZKNnlCVk9NeEhKcUp0RWk3dzNQdGJSZjMwUktDZmFjQ01SbmpyeFJfeHpWWThjSWtlRlhwMkxaM09ON3JjOGctaDQwOUUyRE5OcTJQckx1eVhXMU5DVkhYZWoxSG5sSjJ1NnZ0VmpIZEZUejg0Y3dEOHRj
-
-Draft:
-
-Hi [Name/Team],
-
-I'm reaching out from Tekron Nexus. We came across the public listing/update "Industrial warehouse space was in demand in Rock County in 2026 - Beloit Daily News" (https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcDJIUVVuOW5TVG5ma2RhSTlaT0QzWHVnX0l5WnVvQVNPWWZHYjA1N2kxRDVYN2VKSVJaU1NMYjVmQmpyNGZOa1hGU21aZDlBbG5sQXBjMmt3cG5SU2J6Q2liQnFBOTJjWFB3am1rWjJKTDJrbDZEUWY5eDUtS01mZ055WlZKNnlCVk9NeEhKcUp0RWk3dzNQdGJSZjMwUktDZmFjQ01SbmpyeFJfeHpWWThjSWtlRlhwMkxaM09ON3JjOGctaDQwOUUyRE5OcTJQckx1eVhXMU5DVkhYZWoxSG5sSjJ1NnZ0VmpIZEZUejg0Y3dEOHRj) and wanted to confirm whether it is still active and open to a qualified introduction.
 
 If so, we can share the basics of a potential fit after confirming details. We work on a written fee agreement before any introduction and keep outreach factual and limited.
 

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T19:56:33Z",
+  "generated_utc": "2027-01-01T07:04:38Z",
   "disclaimer": "Discovered public leads only. Not verified deals. No outreach sent automatically.",
   "count": 120,
   "warnings": [],
@@ -36,7 +36,7 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLU1mMkktU3lNckFwZE05bGRWT0dMampoSUZ1cFRPSlQ0Zk1tamNTb3QtZGFoVm1nNF9uZFZmampfMWZuT2x4S2V1Q1JxVDRFMEJyNmlxRVlsMHpEaE9HMUs0ZHNOOWx1OWFVdWdzRmM3eTlZM0FzY0JOalpMQ0s5V3JDb2RRY1FaSlc0X2JtaGl4MG14anYw0gGWAUFVX3lxTE9hMmlnUUVuS3Vha0ZQbEFFcnlKS0FKRFN5RlhGa182NTdwTG13VjlfVnZTeFNUZXNYOFRodGQ5d0pZZDQ0MEpRa21XR19CZzZMbjl4eVVUakpwVlVVX0VGejEyejFfUWprWnZjV1RVVnFIUUw5R0FxTDhQa0Y1c3BfOXY5NGRPNXZXOW4xQmp1SC1YSVlpdw",
       "published": "2026-12-30T17:09:00Z",
       "summary": "Africa must move beyond business introductions to actual trade Modern Ghana",
-      "discovery_utc": "2026-12-31T19:56:22Z",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -61,6 +61,18 @@
       "published": "2026-12-30T14:00:00Z",
       "summary": "Peer to Peer Network (OTC:PTOP) Enters Preliminary Discussions With Executive of Major Global Trade Show Technology Company, Unveils Aggressive Four-Pillar Growth Strategy for 2027 Business Insider",
       "discovery_utc": "2026-12-30T19:38:36Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "04a30d0aa58602ba",
+      "title": "Where investors see opportunity in commercial real estate in 2027",
+      "category": "real_estate_commercial_property",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b374ffe49324f82a89cea343c9b97e2&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us",
+      "published": "2026-12-30T06:46:16Z",
+      "summary": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -132,7 +144,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1FiaGFGMzFGN0MwMTlSZXRrVlJITWRnTjBNWTdJVW9COGliUEVxQlJlS1RrM2NCYmRQRloyQ0hyRUlBVlpFeXpzdTc0V3B6ZktQTnZUTUhfSWNRQ0JidjZ1X3hWNG41MVpBOGM0dE91NXVXQi1jdTFFVkd4RmxpQ1hZQVRHYVFQX0xiNmVuWWZfeG0zZldqSThKU0ZLaldoVXBCSkpMWEtLbUhj",
       "published": "2026-12-29T22:49:52Z",
       "summary": "Small Businesses in Federal Contracting: Programs, Opportunities and Challenges ExecutiveGov",
-      "discovery_utc": "2026-12-31T19:56:22Z",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -145,6 +157,30 @@
       "published": "2026-12-29T13:34:07Z",
       "summary": "Governor Stein Signs Order to Expand State Contracting Opportunities For Small Businesses WHKY",
       "discovery_utc": "2026-12-31T19:56:22Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "272e3462645e1684",
+      "title": "Yuma company offers border-region resellers a local source for wholesale merchandise",
+      "category": "wholesale_bulk_inventory",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b374ffcf6d84a45a08fa3288bedd6cc&url=https%3A%2F%2Fwww.thedesertreview.com%2Fbusiness%2Fyuma-company-offers-border-region-resellers-a-local-source-for-wholesale-merchandise%2Farticle_0902e862-c044-456c-9871-1e52e1a6f7ca.html&c=5448211571737226379&mkt=en-us",
+      "published": "2026-12-29T11:40:00Z",
+      "summary": "SOL Trading Group sells overstock, returns and liquidation goods by the pallet and bulk lot to buyers in Arizona, California, Baja California and Sonora.",
+      "discovery_utc": "2027-01-01T07:04:27Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "602a49cb083f17c9",
+      "title": "Yuma wholesaler offers liquidation goods by pallet and bulk lot",
+      "category": "wholesale_bulk_inventory",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b374ffcf6d84a45a08fa3288bedd6cc&url=https%3A%2F%2Fwww.thedesertreview.com%2Fbusiness%2Fyuma-wholesaler-offers-liquidation-goods-by-pallet-and-bulk-lot%2Farticle_0902e862-c044-456c-9871-1e52e1a6f7ca.html&c=2684383467858862059&mkt=en-us",
+      "published": "2026-12-29T11:40:00Z",
+      "summary": "SOL Trading Group sells overstock, returns and liquidation goods by the pallet and bulk lot to buyers in Arizona, California, Baja California and Sonora.",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -252,7 +288,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN2hjZW0zU1p5c3FReEJZMUp1T18yYmNvbkpUazhKZGR2eE41N1Y2SEdDT3N4VXQ0NVRkSHNxMTNqVG5hcnhsZ2lxZVdCaWRjcDNxWWZqWnNkc1YzcDZ3TkhaNHd6NFpxcmdGMFQxWVByamp0eHU5S2dlVy1UWXNETkNjRlVja0p5NGo3LXB3LWtlYnE0dUFkN3FMMnFIRDBjVzd1V1dTQWJ3MWx4S29iZ3Y2UmUzcVhPQlJCdWI5OFJSczVFc0d3dDlUTnV1MnA1RGtEbjVJVnN4R2hn",
       "published": "2026-12-29T06:40:59Z",
       "summary": "Gov. Stein issues executive order to help small businesses in N.C. compete for state contracts Iredell Free News",
-      "discovery_utc": "2026-12-31T19:56:22Z",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -264,7 +300,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnVwelBqaWtyR2NucWxlQzZsMEZwbUNmR3p3Z0Q5LS1zeG5yS0RrbE91OEFJeEh4Z2k1V1VSR3ZCS3dMWjRxaEgzUm9Gd3N4NHlzaWZfV080YXFkb2VxVUFwTWZrWFh4VHQtbG52YmtJMlgzeGhBaTJGUzdPcnAwSXhyQ3lMNkFycXU1UGNTcklsNEFtenhGRGNtN2RlcGJoUmRfOGJHREh4WWcyc0VGMjZ4TlBsQ2VvbHR5eGpXUHNPWEIyV2xyUTZB",
       "published": "2026-12-29T00:33:55Z",
       "summary": "Texas small businesses could regain access to state contracting opportunities under incoming comptroller KHOU",
-      "discovery_utc": "2026-12-31T19:56:22Z",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -289,6 +325,18 @@
       "published": "2026-12-28T18:15:00Z",
       "summary": "Taiwan's SynCore Biotechnology Launches Three-Pronged Transformation; Fish-Derived Extracellular Vesicle FECV-01 Eyed for Dual-Track Commercialization finance.biggo.com",
       "discovery_utc": "2026-12-29T20:03:39Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "d50c85992020a45c",
+      "title": "Texas small businesses could regain access to state contracting opportunities under incoming comptroller",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b3750029fa04a0db69be7a184e66063&url=https%3A%2F%2Fwww.khou.com%2Farticle%2Fnews%2Fpolitics%2Ftexas-small-businesses-hub-program-comptroller%2F285-8ab56363-7efd-45b6-98ee-680027975c85&c=8583982432851197560&mkt=en-us",
+      "published": "2026-12-28T16:32:00Z",
+      "summary": "Thousands of Texas businesses could regain access to state contracting opportunities as the incoming comptroller plans to restore the HUB program.",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -360,7 +408,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWHdoWk8ybGd3X0xwcEtObXBDd1dEV3FsOEN5R2t5aDYwMU5pWUZUQjJXVUYyc3g3N3d2SXc5VE82Y2NiUDNxMnBaVl9SRUJzaU01SEJQQ1dkem1vMXMzc1dPM3ZXd3puSi1uRDJKY1ZsdVMyeWhKZk5qTDFMWEhtb05FZw",
       "published": "2026-12-28T15:46:26Z",
       "summary": "Airbnb Eyes Deals With Primary Ticket Sellers and Resale Marketplaces TicketNews",
-      "discovery_utc": "2026-12-31T19:56:22Z",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -408,7 +456,19 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR1BTd2FYZkV6QUxpSGVuQ1ZqVU1QY2ljVGowdkRhOEVvclRtdnl6dllHcE9GU01rWHpQQjBjSUNFc1hLa2VLSjRVdHZQS3VRMFJZLVpIRE1zZng0V3VVS2laWDF1NnBzQmQtNHpjb1lTekNwV2djY2psM2Q4MWpZV3lpMVh1Y1hRNGlYWGZMbEZGaTVSZDZFNlJyUUN6aHY0SmE4YnJpQUNzdw",
       "published": "2026-12-28T12:42:28Z",
       "summary": "How to buy wholesale from China to Singapore [2027] WorldFirst",
-      "discovery_utc": "2026-12-31T19:56:22Z",
+      "discovery_utc": "2027-01-01T07:04:27Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "e5ecc23910b7c4f2",
+      "title": "ANTA and 741 Enter into Landmark Global Strategic Partnership",
+      "category": "services_partnerships_licensing",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b375005421a487a8795ef705efa9fc2&url=https%3A%2F%2Fwww.marketscreener.com%2Fnews%2Fanta-and-741-enter-into-landmark-global-strategic-partnership-ce7959dbd180f422&c=8720950568245550483&mkt=en-us",
+      "published": "2026-12-28T08:05:00Z",
+      "summary": "The partnership establishes a hybrid business model spanning product development, brand collaboration, intellectual property licensing, marketing investment and shared commercial opportunities. The ...",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -461,6 +521,18 @@
       "verification": "unverified"
     },
     {
+      "id": "4f603a9448ee6011",
+      "title": "Top 10 Best Trade Finance Platforms in India in 2027",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b375004e35f48f3ad44e130a5f7db66&url=https%3A%2F%2Fwww.inventiva.co.in%2Ftrends%2Ftop-10-best-trade-finance-platforms-in-india-in-2027%2F&c=10962582220128430240&mkt=en-us",
+      "published": "2026-12-28T04:52:00Z",
+      "summary": "Vayana Network is one of India's prominent digital supply chain finance platforms, connecting businesses, financial institutions and MSMEs through ...",
+      "discovery_utc": "2027-01-01T07:04:27Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "8d33cc35f823e795",
       "title": "Top 10 Best Trade Finance Platforms in India in 2027",
       "category": "import_export",
@@ -505,6 +577,18 @@
       "published": "2026-12-27T23:39:00Z",
       "summary": "Some Nigerian business owners have attributed their inability to secure government contracts to complicated procurement procedures, inadequate information, financial constraints, ...",
       "discovery_utc": "2026-12-28T22:34:56Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "f6877f3001650edf",
+      "title": "Ludhiana Industry Seeks Stronger Export Support as India Expands Global Trade Pacts",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b375004e35f48f3ad44e130a5f7db66&url=https%3A%2F%2Fwww.siliconindia.com%2Fnews%2Fludhiana-industry-seeks-stronger-export-support-as-india-expands-global-trade-pacts-nwid-56117.html&c=1612810036588515581&mkt=en-us",
+      "published": "2026-12-27T20:41:00Z",
+      "summary": "Ludhiana's industrial sector is seeking stronger export infrastructure as India expands its Free Trade Agreements (FTAs) ...",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -577,6 +661,18 @@
       "published": "2026-12-27T20:41:00Z",
       "summary": "Ludhiana's industrial sector is seeking stronger export infrastructure as India expands its Free Trade Agreements (FTAs) ...",
       "discovery_utc": "2026-12-28T06:48:22Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "02404dc18ab296bd",
+      "title": "SBA Terminates 111 8(a) Firms and Suspends 250 More from Sole-Source Contracting: What Government Contractors Need to Know",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b3750029fa04a0db69be7a184e66063&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Fsba-terminates-111-8-a-firms-and-6535273%2F&c=9235154126326466104&mkt=en-us",
+      "published": "2026-12-27T16:00:00Z",
+      "summary": "The U.S. Small Business Administration (SBA) has announced a significant enforcement action affecting hundreds of participants in its 8(a) ...",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -684,7 +780,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM0cwdzJFajhjOEtfSlhjRWVSUjU2aENnUjlfYlFTZTJFbU0tSjY0TTlmV3lNRXNoMk1lOUpPZlJCa05wYmZ0bzM4emJKdTJFS3BKckhsZVdIQ243dGVZeGJoX2p6c2llMTFkRnp4UWxialFvVHo3alJ6Vmw5R01NMmlhZEFsMWFNVkJZc2ZBYVlHQV94eU01NDktMnNscU1UcUZDN1lYbW9TeFRUWGJ5bUJDUHpiN0R0eE8zUGZsY0kxWGhQeGJF",
       "published": "2026-12-26T08:00:00Z",
       "summary": "1227 Hardin Avenue, Sarasota, FL 34243 PropertyShark",
-      "discovery_utc": "2026-12-31T19:56:22Z",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -857,6 +953,18 @@
       "verification": "unverified"
     },
     {
+      "id": "dc5f3c414647d66a",
+      "title": "Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b375004e35f48f3ad44e130a5f7db66&url=https%3A%2F%2Fwww.usatoday.com%2Fpress-release%2Fstory%2F63392%2Fube-proof-shares-seven-checks-for-buyers-of-philippine-ube-powder%2F&c=8138929674519546513&mkt=en-us",
+      "published": "2026-12-26T01:09:00Z",
+      "summary": "Ube Proof’s seven-point framework brings these considerations into a single procurement process, helping professional buyers examine product specifications, supporting records, application ...",
+      "discovery_utc": "2027-01-01T07:04:27Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "2c0b669655a0e3c5",
       "title": "Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder",
       "category": "import_export",
@@ -973,6 +1081,18 @@
       "published": "2026-12-25T23:51:00Z",
       "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
       "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "f168267342998f3a",
+      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b375001e777410fbca6625cae81becf&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us",
+      "published": "2026-12-25T22:51:00Z",
+      "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
+      "discovery_utc": "2027-01-01T07:04:27Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1265,6 +1385,18 @@
       "verification": "unverified"
     },
     {
+      "id": "c7d6ce14ed7b3c00",
+      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b3750029fa04a0db69be7a184e66063&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
+      "published": "2026-12-23T16:00:00Z",
+      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
+      "discovery_utc": "2027-01-01T07:04:27Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "ac75871fbaaf7b09",
       "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
       "category": "government_private_contracts",
@@ -1309,138 +1441,6 @@
       "published": "2026-12-23T16:00:00Z",
       "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
       "discovery_utc": "2026-12-30T06:40:38Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "7aebc943ded4f6d9",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b34122442ae4e58b4179e39a0be63c6&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-29T20:03:39Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "5f4be47839cbaf7c",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b335e67c0d1477b9a294f35cfdfbbd6&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-29T07:16:49Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "42cc351aea6baa30",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b32063d6ada447dae9fff6e291ea606&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-28T06:48:22Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "7618d8f0bfa963c2",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b318fd697134810921dbd1957c51a13&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-27T22:23:10Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "c564530b76276c71",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b311281957145d5bf6767f61a8b726d&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-27T13:28:25Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "8d4fa7186724d8c3",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b30a7ff3fd546dcb2c2df0d75c284a7&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-27T05:54:00Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "0fe94fb9ce818bd5",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2fbe32daf94f9296090c7683cf8866&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-26T13:16:26Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "4fa64fba8b6ff7f7",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2f5869a45f4a48a23dc4211470c811&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-26T06:02:10Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "de152be66a4d6003",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef5897ac140fa9b7c354f10d6b000&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-25T23:00:18Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "0326a2b55ba9ce6d",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e775d8d1e4c85983c3b7d3d3a8260&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-25T14:01:57Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "5056d63ece8e9743",
-      "title": "Fort Lauderdale And Broward County To Host Government Contracting Workshop For Local Businesses",
-      "category": "government_private_contracts",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2e09e5580e494b86912db838636d38&url=https%3A%2F%2Fwww.caribbeannationalweekly.com%2Fposts%2Ffort-lauderdale-and-broward-county-to-host-government-contracting-workshop-for-local-businesses&c=16254193118163639617&mkt=en-us",
-      "published": "2026-12-23T16:00:00Z",
-      "summary": "Small business owners, entrepreneurs and local contractors will have an opportunity to gain insight into the public procurement process.",
-      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     }

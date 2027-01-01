@@ -1,6 +1,6 @@
 # Tekron Nexus Deal Desk - Daily Report
 
-Generated (UTC): 2026-12-31T19:56:33Z
+Generated (UTC): 2027-01-01T07:04:38Z
 
 ## Status
 
@@ -11,12 +11,12 @@ Generated (UTC): 2026-12-31T19:56:33Z
 ## Counts by Category
 
 - Commercial Industrial Equipment: 1
-- Government Private Contracts: 38
-- Import Export: 22
-- Manufacturers Distributors Suppliers: 33
-- Real Estate Commercial Property: 14
-- Services Partnerships Licensing: 5
-- Wholesale Bulk Inventory: 7
+- Government Private Contracts: 30
+- Import Export: 25
+- Manufacturers Distributors Suppliers: 34
+- Real Estate Commercial Property: 15
+- Services Partnerships Licensing: 6
+- Wholesale Bulk Inventory: 9
 
 ## Top 10 Opportunities (Unverified)
 
@@ -48,28 +48,28 @@ Generated (UTC): 2026-12-31T19:56:33Z
 6. **Where investors see opportunity in commercial real estate in 2027**
    - Category: Real Estate Commercial Property
    - Source: bing_news | Published: 2026-12-30T06:46:16Z
-   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b36b3694d8849c49d9a95a165d31adc&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
+   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b374ffe49324f82a89cea343c9b97e2&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
    - Summary: CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.
 7. **Where investors see opportunity in commercial real estate in 2027**
    - Category: Real Estate Commercial Property
    - Source: bing_news | Published: 2026-12-30T06:46:16Z
-   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b35f7dad3f4458fb7bcf39ad9a373c3&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
+   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b36b3694d8849c49d9a95a165d31adc&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
    - Summary: CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.
 8. **Where investors see opportunity in commercial real estate in 2027**
    - Category: Real Estate Commercial Property
    - Source: bing_news | Published: 2026-12-30T06:46:16Z
+   - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b35f7dad3f4458fb7bcf39ad9a373c3&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
+   - Summary: CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.
+9. **Where investors see opportunity in commercial real estate in 2027**
+   - Category: Real Estate Commercial Property
+   - Source: bing_news | Published: 2026-12-30T06:46:16Z
    - URL: http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dbf61cb4457a1e58e338a667d85&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us
    - Summary: CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.
-9. **Manufacturers seek stronger local participation in Dangote’s $68b expansion plan - The Guardian Nigeria News**
+10. **Manufacturers seek stronger local participation in Dangote’s $68b expansion plan - The Guardian Nigeria News**
    - Category: Manufacturers Distributors Suppliers
    - Source: google_news | Published: 2026-12-30T03:00:59Z
    - URL: https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUU3YlRNUVhyaFRuZVZ3QXYxelhPdklEYmM3b1BQR2l0WVV5anpBWUpLUUlaQmE3ZS1HOFVuZnI3UkRUbEZkVnNfWklVX2FOUFFZT2RUNFFXaTdhTG5qOXJLNVRNSEJGNmRiVTZqa3pBTGNWS3FnUTFJVk1EUWpUU3VLcmhnVGRvY0UyMEdCRTRUbkR6cEIxTU92dDZsbXgzclZmdWF3WkZORVRHR0dwSlFSUW9oMFBiaFI2TTJWaS01OUM0
    - Summary: Manufacturers seek stronger local participation in Dangote’s $68b expansion plan The Guardian Nigeria News
-10. **Industrial warehouse space was in demand in Rock County in 2026 - Beloit Daily News**
-   - Category: Real Estate Commercial Property
-   - Source: google_news | Published: 2026-12-30T00:00:00Z
-   - URL: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcDJIUVVuOW5TVG5ma2RhSTlaT0QzWHVnX0l5WnVvQVNPWWZHYjA1N2kxRDVYN2VKSVJaU1NMYjVmQmpyNGZOa1hGU21aZDlBbG5sQXBjMmt3cG5SU2J6Q2liQnFBOTJjWFB3am1rWjJKTDJrbDZEUWY5eDUtS01mZ055WlZKNnlCVk9NeEhKcUp0RWk3dzNQdGJSZjMwUktDZmFjQ01SbmpyeFJfeHpWWThjSWtlRlhwMkxaM09ON3JjOGctaDQwOUUyRE5OcTJQckx1eVhXMU5DVkhYZWoxSG5sSjJ1NnZ0VmpIZEZUejg0Y3dEOHRj
-   - Summary: Industrial warehouse space was in demand in Rock County in 2026 Beloit Daily News
 
 ## Operating Notes
 
