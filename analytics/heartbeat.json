@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-31T20:18:34Z",
+  "last_run_utc": "2027-01-01T20:36:37Z",
   "payhip": {
     "status": "blocked",
     "reachable": null,
@@ -7,7 +7,7 @@
     "url": "https://payhip.com/reachhigherthanbefore",
     "note": "bot-protection may block automated checks; 403 does not mean the store is down"
   },
-  "headline_count": 19,
+  "headline_count": 18,
   "headlines": [
     {
       "source": "GameSpot",
