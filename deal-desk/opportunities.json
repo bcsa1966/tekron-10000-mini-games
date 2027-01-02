@@ -1,9 +1,21 @@
 {
-  "generated_utc": "2027-01-01T19:56:34Z",
+  "generated_utc": "2027-01-02T06:35:27Z",
   "disclaimer": "Discovered public leads only. Not verified deals. No outreach sent automatically.",
   "count": 120,
   "warnings": [],
   "opportunities": [
+    {
+      "id": "55039c59762bf4ab",
+      "title": "January 2027 Government & NGO Tenders in Nigeria - MSME Africa",
+      "category": "government_private_contracts",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSkRfTC1WbVJlcVA3VnZVTER0YlVjTmJmNk1iNXR0eUpCU2FhbE81WmFSb1R3QUdjSHJQRHNLZjNHXzl2NHc3OW5INmVJbVFILXBTaXJFVzF0VHd6eWdKSHpnZ2R4cm5hcE8yUGtOaDBHOGpMck1MWHhIZllzN0N4MXl5akRhdWdxQm9uMEl2OEFCQ0x6cTJCQlVzcXZ5U25tVU5NeDEwWGY4dUxraXpCNjVtM21GeEhRSXUtd0JqcGZmcDNmTVAyaU5kMnhqQXdoenhpZzhIcmcwbV9sTlE",
+      "published": "2027-01-01T22:37:58Z",
+      "summary": "January 2027 Government & NGO Tenders in Nigeria MSME Africa",
+      "discovery_utc": "2027-01-02T06:35:15Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
     {
       "id": "c2136f991bca64f0",
       "title": "Africa must move beyond trade liberalisation: The African continental business connectivity and conversion framework for building a functional continental market - Modern Ghana",
@@ -12,7 +24,19 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0l2TFlZOHNNa1FobjhkckpzczlqdWplLVBwbHJ2SWI2MHpoWkM0TDE4V3MtX25YQnpSQTdOdEtwdEJoMERRem1yb2ZTZDk0Zm0yMnNoMkxBc1lRdlR3UWxLRGp0Vk90YzFmVE54a0ZmYmFpYUt2YlotYzFfVG5aTVVNVl9QZldYaV82Tld4bXBXM2tC0gGTAUFVX3lxTE8yck9XZDV1WHNvYXBHV0pNQ2c5VUFDNGJVVmxoV2xaeDRTcGRhRVFVUUZKckR1d3lTMWNuQjM4a3h4T2ItaVVtd3ZUYUFJS0dpQ1dVbWwxS2lleXRBQ1FON3FsTENhTkU2TF9WYW9RZEZ6bzg5TDdtdWtuNUtHTWxPLU9tM1JKNENUOENpNjh1NTJVQQ",
       "published": "2027-01-01T12:24:00Z",
       "summary": "Africa must move beyond trade liberalisation: The African continental business connectivity and conversion framework for building a functional continental market Modern Ghana",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "8fbd2b25e45c29a7",
+      "title": "Gear change in defence manufacturing: AMCA deal puts private sector in the cockpit",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aac51a4436e8df1591b532d4853&url=https%3A%2F%2Fwww.msn.com%2Fen-in%2Fmoney%2Fgeneral%2Fgear-change-in-defence-manufacturing-amca-deal-puts-private-sector-in-the-cockpit%2Far-AA2kJLt3&c=15925709331578831980&mkt=en-us",
+      "published": "2027-01-01T09:31:49Z",
+      "summary": "India has selected a private consortium to manufacture, test and certify prototypes for the AMCA fighter programme. The defence research agency will retain design ownership, while the consortium will ...",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -24,7 +48,7 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcGdGeDBOZjhLd25WZlNiN3JHNkZVY3lIelg4T1N3SDFjdXdOVEw5ZEs5R0xuZGpzcmJkQ1QxclFTaFRyNTk1ZFFYdFJSc003LV9ISHZYSkVEQ0IxdTBPNFEtN3JFeEdSeDUwV2Z0bmJuZ2dlbTV6SHBUbW9LWHVPS3Y4UGpGb0FMdnRUWF9IZFQ4Tm00c0tR",
       "published": "2027-01-01T09:00:00Z",
       "summary": "7 notable commercial real estate sale listings in 2027 Business Observer",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -36,7 +60,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT29icWQwUWphQ05seDZsS3NjUzV0UWpTeFRNZ3k0NG9mU0haOEc5VUJvTVlPOVJOeEo4OHpUVmRJRlF3akZaMzRpd2FIM1RTUjBtTDR3NGFhemxDWDc2eVU5NHVzYUNHaFprOEV6UkJBcElDMGozSXRCWHlhU3VGaXdITkdHNExVUzRzaWppaUNLeGhyOGVQcTE2eXozT2VXVlZTY19oMTZHU1VxaXhPalBfR2M1VHRfcHY0",
       "published": "2026-12-31T13:12:00Z",
       "summary": "EU's Russian LNG Ban: 4 Energy Stocks That Could Benefit in 2027 TradingView",
-      "discovery_utc": "2026-12-31T19:56:22Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -48,19 +72,19 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMTRKaWlYT0FSRG9nUDNkdDFlZUJUR3RZY3FaT0pUMTVULXY3eDVNT1Y4M3JvQ1lfMFowM1o2S2FzTWZYbVJJS2RMUEd6OXd3VU9WRVlBSlgxbUxkbnBPay16aDNZczhuMkFFbFFZbzVvSVhsWWoxYVA5dkJIRnhxY1EzcW1sR3paeEhPZ3ZCazQ3d2IzcFNJcjI2N053bF9rXzJUNlpEQ1RQM3loVDBJRE9KajdqdzBfUnd5bF9NWQ",
       "published": "2026-12-31T00:07:18Z",
       "summary": "Variante internacional 1420, Pucón, Cautín, Araucanía, Cautin, Araucania Industrial/Warehouse for Sale Realtor.com",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
     {
       "id": "40f69c6555243b6e",
-      "title": "How a Cerberus Company Won a $10 Billion US Army Helicopter Contract - Bloomberg",
+      "title": "How a Cerberus Company Won a $10 Billion US Army Helicopter Contract - Bloomberg.com",
       "category": "government_private_contracts",
       "source": "google_news",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY29zVXphQkJYMXgzZVpNaHR0QkRtWkgtUll5T2VjeEd5YllkRF82SFJ6SWNvVW1wMkllUy1iemRjQjJLUmJXcWZCN2VGcWxLQ0NEWnkxWjBUblB0bnJUcExsZnVSR29iSmdMaHVOWWJTNDhicThrbm1oRWs5d1BsYmVJSDBrOXRWbVg3eE1DZVV6emVoQWNOclBqQ3NNbzNEcGJQRDREZS1GM0VFeVVCS3lpRQ",
       "published": "2026-12-30T22:00:22Z",
-      "summary": "How a Cerberus Company Won a $10 Billion US Army Helicopter Contract Bloomberg",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "summary": "How a Cerberus Company Won a $10 Billion US Army Helicopter Contract Bloomberg.com",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -84,7 +108,7 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLU1mMkktU3lNckFwZE05bGRWT0dMampoSUZ1cFRPSlQ0Zk1tamNTb3QtZGFoVm1nNF9uZFZmampfMWZuT2x4S2V1Q1JxVDRFMEJyNmlxRVlsMHpEaE9HMUs0ZHNOOWx1OWFVdWdzRmM3eTlZM0FzY0JOalpMQ0s5V3JDb2RRY1FaSlc0X2JtaGl4MG14anYw0gGWAUFVX3lxTE9hMmlnUUVuS3Vha0ZQbEFFcnlKS0FKRFN5RlhGa182NTdwTG13VjlfVnZTeFNUZXNYOFRodGQ5d0pZZDQ0MEpRa21XR19CZzZMbjl4eVVUakpwVlVVX0VGejEyejFfUWprWnZjV1RVVnFIUUw5R0FxTDhQa0Y1c3BfOXY5NGRPNXZXOW4xQmp1SC1YSVlpdw",
       "published": "2026-12-30T17:09:00Z",
       "summary": "Africa must move beyond business introductions to actual trade Modern Ghana",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -96,7 +120,7 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNGU4aDRWVDd0VGRZWERvclc4b0NyOXQ0TU5KR3dFdkdzVERsX21YUUU5UzMxeHFTcVV4ZU5CRW5meEt5d1liejFrMzJ2WlZ2R0x2azdxNUNlaklhTTBHbU9DU0NyTVphRmFIQzZ2cGpnbE1rdEVBZnY5Zld2bnV4WjBtMUw0aDR0UngtTnFPQTJPTmd3REt1VWRzZFo0dkp4QlhQd0RJSlBjUDlJMU5WZ0kzMGVTR1JFaV9iRE5HempUT3RjdGJvTnRSdDR5c2dnV2paWWFWdVBwTWhVX3RHOVJfUHo",
       "published": "2026-12-30T14:00:00Z",
       "summary": "PTOP Unveils MOBICARD 2027 Four-Pillar Growth Strategy ACCESS Newswire",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -109,6 +133,18 @@
       "published": "2026-12-30T14:00:00Z",
       "summary": "Peer to Peer Network (OTC:PTOP) Enters Preliminary Discussions With Executive of Major Global Trade Show Technology Company, Unveils Aggressive Four-Pillar Growth Strategy for 2027 Business Insider",
       "discovery_utc": "2026-12-30T19:38:36Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "34e4be54f5375e6b",
+      "title": "Where investors see opportunity in commercial real estate in 2027",
+      "category": "real_estate_commercial_property",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aa70e3344e583bc18dbde5734b1&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Fmarkets%2Fwhere-investors-see-opportunity-in-commercial-real-estate-in-2027%2Far-AA2kC2Qf&c=10174490602746489376&mkt=en-us",
+      "published": "2026-12-30T06:46:16Z",
+      "summary": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -180,7 +216,7 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUU3YlRNUVhyaFRuZVZ3QXYxelhPdklEYmM3b1BQR2l0WVV5anpBWUpLUUlaQmE3ZS1HOFVuZnI3UkRUbEZkVnNfWklVX2FOUFFZT2RUNFFXaTdhTG5qOXJLNVRNSEJGNmRiVTZqa3pBTGNWS3FnUTFJVk1EUWpUU3VLcmhnVGRvY0UyMEdCRTRUbkR6cEIxTU92dDZsbXgzclZmdWF3WkZORVRHR0dwSlFSUW9oMFBiaFI2TTJWaS01OUM0",
       "published": "2026-12-30T03:00:59Z",
       "summary": "Manufacturers seek stronger local participation in Dangote’s $68b expansion plan The Guardian Nigeria News",
-      "discovery_utc": "2026-12-31T19:56:22Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -204,7 +240,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1FiaGFGMzFGN0MwMTlSZXRrVlJITWRnTjBNWTdJVW9COGliUEVxQlJlS1RrM2NCYmRQRloyQ0hyRUlBVlpFeXpzdTc0V3B6ZktQTnZUTUhfSWNRQ0JidjZ1X3hWNG41MVpBOGM0dE91NXVXQi1jdTFFVkd4RmxpQ1hZQVRHYVFQX0xiNmVuWWZfeG0zZldqSThKU0ZLaldoVXBCSkpMWEtLbUhj",
       "published": "2026-12-29T22:49:52Z",
       "summary": "Small Businesses in Federal Contracting: Programs, Opportunities and Challenges ExecutiveGov",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -216,7 +252,31 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObG1ZNTNoRFFjcXBpdUdRRE81QWs5V2t3V015UEluQUw2X0w4aUIxOGVDRkJjX25aMDNpWkNFNUxoTnFxQ25ZbjljWUg5M1RsVlU5cHdDOV8wRlhXb090Vi0weU1kODN5SzhUeEdQbWdwUldQdXA5TWFyUmpVczl6a21RRjkzTEhfdzJsLUd5eEtzUXlJdXYyMzI1MG9CUDA",
       "published": "2026-12-29T13:34:07Z",
       "summary": "Governor Stein Signs Order to Expand State Contracting Opportunities For Small Businesses WHKY",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "fbbc97909b05e78e",
+      "title": "Yuma wholesaler offers liquidation goods by pallet and bulk lot",
+      "category": "wholesale_bulk_inventory",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aa66d1c4af5a0d7c7194025d97a&url=https%3A%2F%2Fwww.thedesertreview.com%2Fbusiness%2Fyuma-wholesaler-offers-liquidation-goods-by-pallet-and-bulk-lot%2Farticle_0902e862-c044-456c-9871-1e52e1a6f7ca.html&c=2684383467858862059&mkt=en-us",
+      "published": "2026-12-29T11:40:00Z",
+      "summary": "SOL Trading Group sells overstock, returns and liquidation goods by the pallet and bulk lot to buyers in Arizona, California, Baja California and Sonora.",
+      "discovery_utc": "2027-01-02T06:35:15Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "8c05bd961341f7c7",
+      "title": "Yuma company offers border-region resellers a local source for wholesale merchandise",
+      "category": "wholesale_bulk_inventory",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aa66d1c4af5a0d7c7194025d97a&url=https%3A%2F%2Fwww.thedesertreview.com%2Fbusiness%2Fyuma-company-offers-border-region-resellers-a-local-source-for-wholesale-merchandise%2Farticle_0902e862-c044-456c-9871-1e52e1a6f7ca.html&c=5448211571737226379&mkt=en-us",
+      "published": "2026-12-29T11:40:00Z",
+      "summary": "SOL Trading Group sells overstock, returns and liquidation goods by the pallet and bulk lot to buyers in Arizona, California, Baja California and Sonora.",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -372,7 +432,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN2hjZW0zU1p5c3FReEJZMUp1T18yYmNvbkpUazhKZGR2eE41N1Y2SEdDT3N4VXQ0NVRkSHNxMTNqVG5hcnhsZ2lxZVdCaWRjcDNxWWZqWnNkc1YzcDZ3TkhaNHd6NFpxcmdGMFQxWVByamp0eHU5S2dlVy1UWXNETkNjRlVja0p5NGo3LXB3LWtlYnE0dUFkN3FMMnFIRDBjVzd1V1dTQWJ3MWx4S29iZ3Y2UmUzcVhPQlJCdWI5OFJSczVFc0d3dDlUTnV1MnA1RGtEbjVJVnN4R2hn",
       "published": "2026-12-29T06:40:59Z",
       "summary": "Gov. Stein issues executive order to help small businesses in N.C. compete for state contracts Iredell Free News",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -384,7 +444,7 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnVwelBqaWtyR2NucWxlQzZsMEZwbUNmR3p3Z0Q5LS1zeG5yS0RrbE91OEFJeEh4Z2k1V1VSR3ZCS3dMWjRxaEgzUm9Gd3N4NHlzaWZfV080YXFkb2VxVUFwTWZrWFh4VHQtbG52YmtJMlgzeGhBaTJGUzdPcnAwSXhyQ3lMNkFycXU1UGNTcklsNEFtenhGRGNtN2RlcGJoUmRfOGJHREh4WWcyc0VGMjZ4TlBsQ2VvbHR5eGpXUHNPWEIyV2xyUTZB",
       "published": "2026-12-29T00:33:55Z",
       "summary": "Texas small businesses could regain access to state contracting opportunities under incoming comptroller KHOU",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -409,6 +469,18 @@
       "published": "2026-12-28T18:15:00Z",
       "summary": "Taiwan's SynCore Biotechnology Launches Three-Pronged Transformation; Fish-Derived Extracellular Vesicle FECV-01 Eyed for Dual-Track Commercialization finance.biggo.com",
       "discovery_utc": "2026-12-29T20:03:39Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "9656411ce41b9b31",
+      "title": "Texas small businesses could regain access to state contracting opportunities under incoming comptroller",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aab898749e1a207b663bfe6ac9a&url=https%3A%2F%2Fwww.khou.com%2Farticle%2Fnews%2Fpolitics%2Ftexas-small-businesses-hub-program-comptroller%2F285-8ab56363-7efd-45b6-98ee-680027975c85&c=8583982432851197560&mkt=en-us",
+      "published": "2026-12-28T16:32:00Z",
+      "summary": "Thousands of Texas businesses could regain access to state contracting opportunities as the incoming comptroller plans to restore the HUB program.",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -552,7 +624,19 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR1BTd2FYZkV6QUxpSGVuQ1ZqVU1QY2ljVGowdkRhOEVvclRtdnl6dllHcE9GU01rWHpQQjBjSUNFc1hLa2VLSjRVdHZQS3VRMFJZLVpIRE1zZng0V3VVS2laWDF1NnBzQmQtNHpjb1lTekNwV2djY2psM2Q4MWpZV3lpMVh1Y1hRNGlYWGZMbEZGaTVSZDZFNlJyUUN6aHY0SmE4YnJpQUNzdw",
       "published": "2026-12-28T12:42:28Z",
       "summary": "How to buy wholesale from China to Singapore [2027] WorldFirst",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "65d3b06ff8642039",
+      "title": "ANTA and 741 Enter into Landmark Global Strategic Partnership",
+      "category": "services_partnerships_licensing",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aae03f640e680fe59cbb97bf2c1&url=https%3A%2F%2Fwww.marketscreener.com%2Fnews%2Fanta-and-741-enter-into-landmark-global-strategic-partnership-ce7959dbd180f422&c=8720950568245550483&mkt=en-us",
+      "published": "2026-12-28T08:05:00Z",
+      "summary": "The partnership establishes a hybrid business model spanning product development, brand collaboration, intellectual property licensing, marketing investment and shared commercial opportunities. The ...",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -629,6 +713,18 @@
       "verification": "unverified"
     },
     {
+      "id": "d1b0e0949300bee7",
+      "title": "Top 10 Best Trade Finance Platforms in India in 2027",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aae156b404fb25ea5037758e48a&url=https%3A%2F%2Fwww.inventiva.co.in%2Ftrends%2Ftop-10-best-trade-finance-platforms-in-india-in-2027%2F&c=10962582220128430240&mkt=en-us",
+      "published": "2026-12-28T04:52:00Z",
+      "summary": "Vayana Network is one of India's prominent digital supply chain finance platforms, connecting businesses, financial institutions and MSMEs through ...",
+      "discovery_utc": "2027-01-02T06:35:15Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "1d921dc8ef21e322",
       "title": "Top 10 Best Trade Finance Platforms in India in 2027",
       "category": "import_export",
@@ -697,6 +793,18 @@
       "published": "2026-12-27T23:39:00Z",
       "summary": "Some Nigerian business owners have attributed their inability to secure government contracts to complicated procurement procedures, inadequate information, financial constraints, ...",
       "discovery_utc": "2026-12-28T22:34:56Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "6d9365887ad6fd37",
+      "title": "Ludhiana Industry Seeks Stronger Export Support as India Expands Global Trade Pacts",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aae156b404fb25ea5037758e48a&url=https%3A%2F%2Fwww.siliconindia.com%2Fnews%2Fludhiana-industry-seeks-stronger-export-support-as-india-expands-global-trade-pacts-nwid-56117.html&c=1612810036588515581&mkt=en-us",
+      "published": "2026-12-27T20:41:00Z",
+      "summary": "Ludhiana's industrial sector is seeking stronger export infrastructure as India expands its Free Trade Agreements (FTAs) ...",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -793,6 +901,18 @@
       "published": "2026-12-27T20:41:00Z",
       "summary": "Ludhiana's industrial sector is seeking stronger export infrastructure as India expands its Free Trade Agreements (FTAs) ...",
       "discovery_utc": "2026-12-28T06:48:22Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "7d82dadd1b861295",
+      "title": "SBA Terminates 111 8(a) Firms and Suspends 250 More from Sole-Source Contracting: What Government Contractors Need to Know",
+      "category": "government_private_contracts",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aab898749e1a207b663bfe6ac9a&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Fsba-terminates-111-8-a-firms-and-6535273%2F&c=9235154126326466104&mkt=en-us",
+      "published": "2026-12-27T16:00:00Z",
+      "summary": "The U.S. Small Business Administration (SBA) has announced a significant enforcement action affecting hundreds of participants in its 8(a) ...",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -924,7 +1044,7 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM0cwdzJFajhjOEtfSlhjRWVSUjU2aENnUjlfYlFTZTJFbU0tSjY0TTlmV3lNRXNoMk1lOUpPZlJCa05wYmZ0bzM4emJKdTJFS3BKckhsZVdIQ243dGVZeGJoX2p6c2llMTFkRnp4UWxialFvVHo3alJ6Vmw5R01NMmlhZEFsMWFNVkJZc2ZBYVlHQV94eU01NDktMnNscU1UcUZDN1lYbW9TeFRUWGJ5bUJDUHpiN0R0eE8zUGZsY0kxWGhQeGJF",
       "published": "2026-12-26T08:00:00Z",
       "summary": "1227 Hardin Avenue, Sarasota, FL 34243 PropertyShark",
-      "discovery_utc": "2027-01-01T19:56:24Z",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -997,6 +1117,18 @@
       "published": "2026-12-26T06:51:39Z",
       "summary": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority LEADERSHIP Newspapers",
       "discovery_utc": "2026-12-26T13:16:26Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "2feb3de92e79ecb7",
+      "title": "What exactly does a commercial real estate adviser do?",
+      "category": "real_estate_commercial_property",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aa70e3344e583bc18dbde5734b1&url=https%3A%2F%2Fwww.ocregister.com%2F2026%2F12%2F26%2Fwhat-exactly-does-a-commercial-real-estate-adviser-do%2F&c=4212691056222588616&mkt=en-us",
+      "published": "2026-12-26T06:00:00Z",
+      "summary": "After nearly 43 years in this business, I’ve come to appreciate that commercial real estate transactions are rarely just about commercial real estate.",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1105,6 +1237,18 @@
       "published": "2026-12-26T06:00:00Z",
       "summary": "After nearly 43 years in this business, I’ve come to appreciate that commercial real estate transactions are rarely just about commercial real estate.",
       "discovery_utc": "2026-12-26T21:57:02Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
+      "id": "a05b02a1be53d256",
+      "title": "Ube Proof Shares Seven Checks for Buyers of Philippine Ube Powder",
+      "category": "import_export",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aae156b404fb25ea5037758e48a&url=https%3A%2F%2Fwww.usatoday.com%2Fpress-release%2Fstory%2F63392%2Fube-proof-shares-seven-checks-for-buyers-of-philippine-ube-powder%2F&c=8138929674519546513&mkt=en-us",
+      "published": "2026-12-26T01:09:00Z",
+      "summary": "Ube Proof’s seven-point framework brings these considerations into a single procurement process, helping professional buyers examine product specifications, supporting records, application ...",
+      "discovery_utc": "2027-01-02T06:35:15Z",
       "status": "discovered",
       "verification": "unverified"
     },
@@ -1241,6 +1385,18 @@
       "verification": "unverified"
     },
     {
+      "id": "13805f0d0b035a88",
+      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
+      "category": "manufacturers_distributors_suppliers",
+      "source": "bing_news",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b389aaae6734176bc21f5007dde52eb&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us",
+      "published": "2026-12-25T22:51:00Z",
+      "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
+      "discovery_utc": "2027-01-02T06:35:15Z",
+      "status": "discovered",
+      "verification": "unverified"
+    },
+    {
       "id": "e64e43f007a833b5",
       "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
       "category": "manufacturers_distributors_suppliers",
@@ -1285,162 +1441,6 @@
       "published": "2026-12-25T22:51:00Z",
       "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
       "discovery_utc": "2026-12-31T06:36:07Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "6bba9d22b93a2bff",
-      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b355dc25379429fba391d587bfce402&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us",
-      "published": "2026-12-25T22:51:00Z",
-      "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
-      "discovery_utc": "2026-12-30T19:38:36Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "e367c2cce46a65c9",
-      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b34a76c5c03445faa99c46d0b9e8d05&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us",
-      "published": "2026-12-25T22:51:00Z",
-      "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
-      "discovery_utc": "2026-12-30T06:40:38Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "bc40e6b2e7f40aad",
-      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b341222b4e24d3c84170651830b08f7&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us",
-      "published": "2026-12-25T22:51:00Z",
-      "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
-      "discovery_utc": "2026-12-29T20:03:39Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "a8920a22e9187c64",
-      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b335e66662d4d429202c8a6e9104092&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us",
-      "published": "2026-12-25T22:51:00Z",
-      "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
-      "discovery_utc": "2026-12-29T07:16:49Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "5e6d07d69e308162",
-      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b32e417fe0c4b65819eb78df6ee229e&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us",
-      "published": "2026-12-25T22:51:00Z",
-      "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
-      "discovery_utc": "2026-12-28T22:34:56Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "d0eb3e0582c26365",
-      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b31127f56aa457c92b1083f16a74f61&url=https%3A%2F%2Fleadership.ng%2Fdangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority%2F&c=10277644591238685867&mkt=en-us",
-      "published": "2026-12-25T22:51:00Z",
-      "summary": "Dangote Group’s $150 billion Vision 2030: Version 2.0 has received the backing of manufacturers, with local suppliers seeking priority in its implementation to deepen indigenous participation in ...",
-      "discovery_utc": "2026-12-27T13:28:25Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "0631fd397de33569",
-      "title": "25 years on, China's WTO journey continues to boost global ties",
-      "category": "import_export",
-      "source": "bing_news",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&tid=6b2ef58a1c1d42dca783133e1f6c4258&url=https%3A%2F%2Fwww.chinadaily.com.cn%2Fa%2F202612%2F25%2FWS6b2dcca1e4b03ebf851a45e1.html&c=7348148503739317130&mkt=en-us",
-      "published": "2026-12-25T01:53:00Z",
-      "summary": "An aerial photo captures container operations at Lianyungang Port in East China's Jiangsu province on Nov 20. SI WEI/FOR CHINA DAILY . BEIJING — South African agricultural enter ...",
-      "discovery_utc": "2026-12-25T23:00:18Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "1b595b9b4b739941",
-      "title": "Trade strategy overhaul sought - The Express Tribune",
-      "category": "import_export",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ET2VZcFcwNElfenlGUC1VZ1dETGRYMXVXNUtqbXV0NkNjQlBlZmRySU95U3FBSEtlYkFwaHJmekVjb0oxSDZqd1NqMjJzcGQwNnhXRnlta0xDMG5Mc25qN2NMMlc2cGxfN3BuaXNXZWQ2RzFZb0HSAX5BVV95cUxPMDlvcHFyZzNqUzVCWk94TEVFNlBRVjR0Umd2cDhibDFYYXByYW1ha3BzY2N4WXBjeC0yOXZwampuWWtrQ2UzODlmczVVeHQwbHl4MTBZWkN5bkdiN29ycld2MVQ4UFc5NEFaZ3hHN0dKdmJsbkxiZnl2bVhHV1E",
-      "published": "2026-12-24T22:06:04Z",
-      "summary": "Trade strategy overhaul sought The Express Tribune",
-      "discovery_utc": "2026-12-28T06:48:22Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "ba54dc01e96212b1",
-      "title": "Africa’s expensive skies: The hidden economic cost of disconnected African markets - Modern Ghana",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTZGa2ZnZnU5ZVJVNFhreklnNGhUdlpPNWd5aDR6R21UNEVYUU9VRWVCZUhxRk0zYmlQaDlGM3cxOGwtMF9mWDFjczhGQXBhOV9NVXV5cXFVbWpERERNR0pwRzJKQjVUSWIyeTY4TUlPR1J1WWlBc0k1eGFGN18zdkJTN0JIYnFjYzRxclBTLWVaaUF6YXRpVXVR0gGYAUFVX3lxTFBjWWFzeFppaVVmSUMtWndDVHJ3RG5DVV9sQWVtbGdFSHdkT2ItWTVxLVVFZzYxX0Iyd0RJNnlFRGZhbWN1eXFUdTJGaUsxM0Fsc3RMMk5HWkpnOXZPeTB0Y3NHS3J0akNBNVVSSGVnTnVsTXdmbzZZdGVzbkgtWG5OVkhLSEM0Mjk3M1dTZS1WdFItQjIxdmFj",
-      "published": "2026-12-24T15:59:00Z",
-      "summary": "Africa’s expensive skies: The hidden economic cost of disconnected African markets Modern Ghana",
-      "discovery_utc": "2026-12-25T23:00:18Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "bfc1796ab16bd98f",
-      "title": "Milokssy Resto Identifies the Caribbean as Entertainment’s Next Growth Opportunity in Fifth Global Media’s 2027 Outlook - Cincinnati Enquirer",
-      "category": "services_partnerships_licensing",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQM1lRTEMxWGYwUFNDVHQxbUdMak1ndmtGUmtodmtTdVBSaXhKZFlRSndEQkRTc2N6YkU4clphaVI1QWZiR3psSHY4U0Q5SUEtVkh1ZmEyMjQ2WGVpb2g1VFA2eFZHckZleUF1ZTlVaEQ4aUE4VlB0SjFfM0VEQjV4YTRYZ01CU3FOaVZXSGdOUUJEUUltOEdYNVdSaHEtUmxsNVZjWW02SWswV2gwdGZVd2R6ejhSQ3IyTzRpcm5iQ0JUdHgtYW9lbTNPTDZiMmQ1VWNoYWhfbnJNQWE4OXluMXhselFIYUNlVnBIOWVJUXVfc0FhWmw5dTYzQUdlQkg2aHc",
-      "published": "2026-12-24T15:53:04Z",
-      "summary": "Milokssy Resto Identifies the Caribbean as Entertainment’s Next Growth Opportunity in Fifth Global Media’s 2027 Outlook Cincinnati Enquirer",
-      "discovery_utc": "2026-12-25T06:14:54Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "64fbb41c3929fcd0",
-      "title": "Empire Merchants Plans to End New York Wine and Spirits Distribution by February 28 - Vinetur",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHFiWHhrbFlsVlhBeGVOZTg2R1NoenBwbHByTlRzTjF1Q2Zrb19DYWtFZlpoeHh5TUp6QklpZlRpU0h4WFdHcC1sSHFmbHZfYXp0QjNxSzZyWG1KY2N3WTI1WVN0TmQzbGg3S0xFZGU3NTg3dFdzcDNMM2hZTG9adElUcE9yZHc2SmhrSWlCN21EREZDSjNwQlVwcllmLVhUZVNQUV9IS0J2Vjd2dW5TMXdpZm9IVUl0aXpqNkpiWEhKUHEtT0tjTE9B0gHPAUFVX3lxTE02Q3p4TkhQdkwwMlpKR21GOW1ESjYwZUF2ZE1CbVN6cE5ZNmRBWGdWb3hQdHJqeFVLR0h1S0E1MW1GZ0s5aXloNVo1T2FSRmllMWhFd0FoQnNtV3FfaVROTnA4MV9sNGR0WWlZNHU5YTM1bVhiNWNray12VHNKYkZFcFBHUzRpRXNUSlBJMVA4emR6OHBjc3A4N0drTlBxT2hOUWRfWnR6NjlTTnpGWkNmR3VkTXdqSjFMdFZkVGpYS1NtRmg4UmJaeS1RbURabw",
-      "published": "2026-12-24T13:45:29Z",
-      "summary": "Empire Merchants Plans to End New York Wine and Spirits Distribution by February 28 Vinetur",
-      "discovery_utc": "2026-12-27T22:23:10Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "86413a2f4d778852",
-      "title": "Dubai Distributor of Red Bull, Nutella and Global Consumer Brands Eyes Ethiopian Market - Birr Metrics",
-      "category": "import_export",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1JPVWtEell1UkQyd3FMNTg4S1drLTRGVlVwT3NBREx2SE5nZWM1NXBfVTVsRFlkQWFNYlE0MG9YdXRnSVNZdC1zVG42SUpNaFRDbjFseWtOLVRpc2s2NzdQRDZlOF9vUXlUWTg4VkVZQmlnQ1FOS1c1X2VJU2dLWmlyYzRkNmdvZTV2bFVyR1EwdFBKaU01aExaZkVNUTBERmxVTXpmaDRQUTYwd2htaA",
-      "published": "2026-12-24T13:00:52Z",
-      "summary": "Dubai Distributor of Red Bull, Nutella and Global Consumer Brands Eyes Ethiopian Market Birr Metrics",
-      "discovery_utc": "2026-12-29T07:16:49Z",
-      "status": "discovered",
-      "verification": "unverified"
-    },
-    {
-      "id": "790854ce93cf336f",
-      "title": "China Best DMU Flakes Supplier for Textile Chemical Applications - EIN Presswire",
-      "category": "manufacturers_distributors_suppliers",
-      "source": "google_news",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3VlbTRRbXRsRWtUMTdOanN6Yjk5eF9kSlNQQkphdVF6MGV5bTd6d2ZkUmJuT2lLVjNxUHJpb0tKb3ZZeFJBTkN4TG00U19ldDU4cFRKWGhqUUV4bmVLa0VDZlBGSXQ2R1V6c0M3czdaQURxUHR2QUpRVmpSVEExT25CMnNMNXl3d3BGdWtGMVRka1cyYWV0bzJDVGpjQ21kRE1YR3ZkM0lSc0xhVmEyRw",
-      "published": "2026-12-24T09:03:00Z",
-      "summary": "China Best DMU Flakes Supplier for Textile Chemical Applications EIN Presswire",
-      "discovery_utc": "2026-12-25T06:14:54Z",
       "status": "discovered",
       "verification": "unverified"
     }
